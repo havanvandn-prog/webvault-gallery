@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thử Nghiệm 3 Phương Án Chọn Ngành — Trạm Kiểm Duyệt Mẫu</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #070709;
+      --bg-surface: #101014;
+      --bg-card: #121217;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(255, 255, 255, 0.22);
+      --accent: #ff3b30;
+      --accent-glow: rgba(255, 59, 48, 0.25);
+      --success: #01a915;
+      --success-glow: rgba(1, 169, 21, 0.25);
+      --text-main: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --text-dim: #71717a;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* THANH CHỌN 3 PHƯƠNG ÁN THỬ NGHIỆM */
+    .demo-switcher-bar {
+      background: linear-gradient(90deg, #161622, #121826, #161622);
+      border-bottom: 1px solid rgba(59, 130, 246, 0.35);
+      padding: 10px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 90;
+    }
+    .demo-switcher-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .demo-switcher-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .demo-pill-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #60a5fa;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .demo-mode-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .demo-mode-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #d4d4d8;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+    .demo-mode-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+    }
+    .demo-mode-btn.active {
+      background: #2563eb;
+      border-color: #3b82f6;
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+    }
+    .demo-mode-desc {
+      font-size: 12px;
+      color: #93c5fd;
+    }
+
+    /* HEADER STAGING */
+    .staging-header {
+      background: rgba(16, 16, 20, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+    }
+    .staging-header-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .staging-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .staging-badge {
+      background: linear-gradient(135deg, #ff3b30, #ff6b5b);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .staging-title h1 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .staging-title p {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .staging-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+    .btn-approve-all {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.15);
+      color: #fff;
+    }
+    .btn-sync-hub {
+      background: linear-gradient(135deg, #01a915, #018f12);
+      color: #fff;
+      box-shadow: 0 4px 14px var(--success-glow);
+    }
+    .btn-view-hub {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--border);
+      color: var(--text-muted);
+    }
+
+    /* COMMON TAG BUTTON */
+    .staging-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 13px;
+      border-radius: 20px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      user-select: none;
+      font-family: inherit;
+    }
+    .staging-tab-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+    .staging-tab-btn.active {
+      background: #ff3b30;
+      color: #fff;
+      border-color: #ff3b30;
+      box-shadow: 0 4px 14px rgba(255, 59, 48, 0.35);
+    }
+    .tab-badge {
+      background: rgba(0, 0, 0, 0.28);
+      padding: 1px 7px;
+      border-radius: 10px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .staging-tab-btn.active .tab-badge {
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+    }
+    .tag-new-dot {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: rgba(34, 197, 94, 0.16);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+    }
+    .staging-tab-btn.active .tag-new-dot {
+      background: rgba(255, 255, 255, 0.22);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    /* ======================================================
+       PHƯƠNG ÁN 1: THANH GỌN + POPOVER BẢNG 4 CỘT TÌM NHANH
+       ====================================================== */
+    .p1-bar {
+      background: rgba(14, 14, 18, 0.96);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      position: relative;
+      z-index: 45;
+    }
+    .p1-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .p1-quick-list {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      flex: 1;
+      min-width: 0;
+    }
+    .p1-more-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 15px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-family: inherit;
+      transition: all 0.2s ease;
+    }
+    .p1-more-btn:hover,
+    .p1-more-btn.open {
+      background: rgba(59, 130, 246, 0.2);
+      border-color: rgba(59, 130, 246, 0.55);
+      color: #93c5fd;
+    }
+
+    .p1-popover {
+      display: none;
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1180px, calc(100vw - 32px));
+      background: #14141a;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72);
+      padding: 16px;
+      z-index: 70;
+    }
+    .p1-popover.open {
+      display: block;
+    }
+    .p1-popover-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .p1-search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+    }
+    .p1-search-input {
+      width: 100%;
+      background: #0b0b0f;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fff;
+      font-size: 13px;
+      padding: 9px 14px 9px 36px;
+      border-radius: 10px;
+      outline: none;
+      font-family: inherit;
+    }
+    .p1-search-input:focus {
+      border-color: #3b82f6;
+    }
+    .p1-search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-dim);
+      font-size: 13px;
+      pointer-events: none;
+    }
+    .p1-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      max-height: 410px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .p1-grid-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+    .p1-grid-item:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+    .p1-grid-item.active {
+      background: rgba(255, 59, 48, 0.16);
+      border-color: #ff3b30;
+      color: #fff;
+    }
+    .p1-item-name {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .p1-item-meta {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+      font-size: 11px;
+    }
+    .p1-item-approved {
+      color: #4ade80;
+      font-weight: 700;
+    }
+
+    /* ======================================================
+       PHƯƠNG ÁN 3: DẢI TAG MỞ RỘNG / THU GỌN
+       ====================================================== */
+    .p3-bar {
+      background: rgba(14, 14, 18, 0.96);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      position: relative;
+      z-index: 44;
+    }
+    .p3-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .p3-tags-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      flex-wrap: nowrap;
+    }
+    .p3-tags-wrap.expanded {
+      flex-wrap: wrap;
+      max-height: 290px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .p3-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 20px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-family: inherit;
+    }
+    .p3-toggle-btn:hover {
+      background: rgba(59, 130, 246, 0.25);
+      color: #fff;
+    }
+
+    /* ======================================================
+       BỐ CỤC CHÍNH (CHUNG + PHƯƠNG ÁN 2 SIDEBAR)
+       ====================================================== */
+    .workspace-shell {
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 18px 24px 48px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      flex: 1;
+    }
+
+    .p2-sidebar {
+      width: 280px;
+      flex-shrink: 0;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      position: sticky;
+      top: 72px;
+      max-height: calc(100vh - 92px);
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .p2-sidebar.visible {
+      display: flex;
+    }
+    .p2-sidebar.collapsed {
+      display: none;
+    }
+    .p2-sidebar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 800;
+      color: #fff;
+      padding: 2px 4px;
+    }
+    .p2-search {
+      width: 100%;
+      background: #08080b;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #fff;
+      font-size: 12.5px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      outline: none;
+      font-family: inherit;
+    }
+    .p2-search:focus {
+      border-color: #3b82f6;
+    }
+    .p2-list {
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding-right: 2px;
+    }
+    .p2-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+    .p2-item:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+    }
+    .p2-item.active {
+      background: rgba(255, 59, 48, 0.16);
+      border-color: rgba(255, 59, 48, 0.55);
+      color: #fff;
+    }
+    .p2-item-left {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* MAIN CONTENT */
+    .main-area {
+      flex: 1;
+      min-width: 0;
+    }
+    .counter-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .counter-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .counter-left strong {
+      color: #fff;
+    }
+    .p2-toggle-sidebar-btn {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .p2-toggle-sidebar-btn.visible {
+      display: inline-flex;
+    }
+    .hint-pill {
+      font-size: 12px;
+      color: #fca5a5;
+      background: rgba(255, 59, 48, 0.1);
+      border: 1px solid rgba(255, 59, 48, 0.25);
+      padding: 5px 12px;
+      border-radius: 8px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 16px;
+    }
+    .sample-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .sample-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+    .sample-card.approved {
+      border-color: rgba(1, 169, 21, 0.7);
+      box-shadow: 0 0 0 1px rgba(1, 169, 21, 0.25);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 12px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+    }
+    .card-thumb {
+      aspect-ratio: 16 / 10;
+      background: #0b0b0f;
+      overflow: hidden;
+    }
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+    .card-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .card-niche-pill {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(255, 59, 48, 0.14);
+      color: #fca5a5;
+    }
+    .card-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .card-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .card-approve-btn {
+      margin-top: 4px;
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+    .card-approve-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+    .sample-card.approved .card-approve-btn {
+      background: rgba(1, 169, 21, 0.2);
+      border-color: #01a915;
+      color: #4ade80;
+    }
+
+    @media (max-width: 1024px) {
+      .p1-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .p2-sidebar {
+        width: 240px;
+      }
+    }
+    @media (max-width: 768px) {
+      .demo-switcher-bar, .staging-header, .p1-bar, .p3-bar {
+        padding: 10px 14px;
+      }
+      .workspace-shell {
+        padding: 14px;
+        flex-direction: column;
+      }
+      .p1-grid {
+        grid-template-columns: 1fr;
+      }
+      .p2-sidebar.visible {
+        width: 100%;
+        position: static;
+        max-height: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- THANH CHUYỂN ĐỔI 3 PHƯƠNG ÁN -->
+  <div class="demo-switcher-bar">
+    <div class="demo-switcher-inner">
+      <div class="demo-switcher-left">
+        <span class="demo-pill-label">Bản Thử Nghiệm UI</span>
+        <div class="demo-mode-tabs">
+          <button class="demo-mode-btn active" data-mode="1" onclick="setDemoMode(1)">Phương án 1: Thanh gọn + Bảng tìm nhanh</button>
+          <button class="demo-mode-btn" data-mode="2" onclick="setDemoMode(2)">Phương án 2: Sidebar trái</button>
+          <button class="demo-mode-btn" data-mode="3" onclick="setDemoMode(3)">Phương án 3: Dải tag Mở rộng / Thu gọn</button>
+        </div>
+      </div>
+      <span class="demo-mode-desc" id="demoModeDesc">Chỉ hiện 5 ngành mới nhất + nút mở bảng 40 ngành có tìm kiếm.</span>
+    </div>
+  </div>
+
+  <!-- HEADER GIẢ LẬP TRẠM DUYỆT MẪU -->
+  <header class="staging-header">
+    <div class="staging-header-inner">
+      <div class="staging-brand">
+        <span class="staging-badge">Kiểm Duyệt Nháp</span>
+        <div class="staging-title">
+          <h1>Trạm Thẩm Định Mẫu Website Đa Ngành</h1>
+          <p>Dùng thử trực tiếp 3 cách chọn ngành — bấm chọn mẫu để xem tiến độ cập nhật</p>
+        </div>
+      </div>
+      <div class="staging-actions">
+        <button class="btn btn-approve-all" onclick="toggleApproveVisible()">Chọn Hết Ngành Này</button>
+        <button class="btn btn-sync-hub">✓ Sao Chép Danh Sách Duyệt (<span id="totalApprovedCount">0</span>)</button>
+        <a href="web_nhap_staging.html" class="btn btn-view-hub">Quay lại trang chính ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PHƯƠNG ÁN 1 BAR -->
+  <nav class="p1-bar" id="p1Bar">
+    <div class="p1-inner">
+      <div class="p1-quick-list" id="p1QuickList"></div>
+      <button class="p1-more-btn" id="p1MoreBtn" onclick="toggleP1Popover()">
+        <span>📂 Tất cả ngành (40)</span>
+        <span id="p1MoreArrow">▾</span>
+      </button>
+    </div>
+
+    <div class="p1-popover" id="p1Popover">
+      <div class="p1-popover-top">
+        <div class="p1-search-wrap">
+          <span class="p1-search-icon">🔍</span>
+          <input type="text" class="p1-search-input" id="p1SearchInput" placeholder="Gõ tên ngành để tìm nhanh (vd: nhà hàng, saas, nha khoa, bđs)..." oninput="renderP1Grid()">
+        </div>
+        <button class="btn btn-view-hub" onclick="toggleP1Popover(false)">Đóng (Esc)</button>
+      </div>
+      <div class="p1-grid" id="p1Grid"></div>
+    </div>
+  </nav>
+
+  <!-- PHƯƠNG ÁN 3 BAR -->
+  <nav class="p3-bar" id="p3Bar" style="display:none;">
+    <div class="p3-inner">
+      <div class="p3-tags-wrap" id="p3TagsWrap"></div>
+      <button class="p3-toggle-btn" id="p3ToggleBtn" onclick="toggleP3Expand()">
+        <span id="p3ToggleText">Xem hết 40 ngành ▾</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- SHELL CHÍNH (CÓ SIDEBAR CHO PHƯƠNG ÁN 2) -->
+  <div class="workspace-shell">
+    <aside class="p2-sidebar" id="p2Sidebar">
+      <div class="p2-sidebar-head">
+        <span>Danh Sách 40 Ngành</span>
+        <span style="color:#4ade80; font-size:11px;">Mới nhất ở trên</span>
+      </div>
+      <input type="text" class="p2-search" id="p2SearchInput" placeholder="🔍 Tìm nhanh ngành..." oninput="renderP2List()">
+      <div class="p2-list" id="p2List"></div>
+    </aside>
+
+    <main class="main-area">
+      <div class="counter-strip">
+        <div class="counter-left">
+          <button class="p2-toggle-sidebar-btn" id="p2ToggleBtn" onclick="toggleP2Sidebar()">☰ Ẩn/Hiện Danh Sách Ngành</button>
+          <span>Chủ đề đang xem: <strong id="currentTopicLabel">BĐS Dự Án</strong> • Đang chọn <strong style="color:#4ade80;" id="topicProgress">0</strong> / <span id="topicTotal">17</span> mẫu</span>
+        </div>
+        <span class="hint-pill">💡 Bấm nút "+ Thêm Mẫu" ở card bên dưới để test tiến độ</span>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid"></div>
+    </main>
+  </div>
+
+  <script>
+    // DỮ LIỆU 40 NGÀNH THẬT (SẮP XẾP MỚI NHẤT LÊN ĐẦU)
+    const TOPICS = [
+      { id: 'all', icon: '⚡', name: 'Tất Cả Nháp', count: 742, isNew: false },
+      { id: 'bat-dong-san-du-an', icon: '🏙️', name: 'BĐS Dự Án', count: 17, isNew: true },
+      { id: 'phan-mem-saas', icon: '🚀', name: 'Phần Mềm & SaaS', count: 16, isNew: true },
+      { id: 'doanh-nghiep-b2b', icon: '🏢', name: 'Doanh Nghiệp B2B', count: 20, isNew: true },
+      { id: 'khoa-hoc-online-lms', icon: '🎓', name: 'Khóa Học Online & LMS', count: 16, isNew: true },
+      { id: 'nha-hang-am-thuc', icon: '🍽️', name: 'Nhà Hàng & Đặt Tiệc', count: 17, isNew: true },
+      { id: 've-sinh-chuyen-nha', icon: '🚚', name: 'Vệ Sinh & Chuyển Nhà', count: 18, isNew: false },
+      { id: 'sua-chua-dien-lanh', icon: '🔧', name: 'Điện Lạnh & Sửa Nhà', count: 14, isNew: false },
+      { id: 'qua-tang-hoa-tuoi', icon: '🎁', name: 'Quà Tặng & Hoa Tươi', count: 16, isNew: false },
+      { id: 'me-va-be', icon: '🍼', name: 'Mẹ & Bé', count: 19, isNew: false },
+      { id: 'gia-dung-thiet-bi-bep', icon: '🍳', name: 'Gia Dụng & Thiết Bị Bếp', count: 18, isNew: false },
+      { id: 'dien-may-cong-nghe', icon: '💻', name: 'Điện Máy & Công Nghệ', count: 20, isNew: false },
+      { id: 'thoi-trang-giay-dep', icon: '👗', name: 'Thời Trang & Giày Dép', count: 20, isNew: false },
+      { id: 'my-pham-tpcn', icon: '💄', name: 'Mỹ Phẩm & TPCN', count: 20, isNew: false },
+      { id: 'phong-kham-y-te', icon: '🏥', name: 'Phòng Khám & Y Tế', count: 20, isNew: false },
+      { id: 'spa-tham-my-vien', icon: '💆‍♀️', name: 'Spa & Thẩm Mỹ Viện', count: 20, isNew: false },
+      { id: 'nha-khoa', icon: '🦷', name: 'Nha Khoa & Trồng Răng', count: 20, isNew: false },
+      { id: 'vat-lieu-xay-dung', icon: '🧱', name: 'Vật Liệu Xây Dựng', count: 20, isNew: false },
+      { id: 'moi-gioi-nha-dat-cho-thue', icon: '🏘️', name: 'Môi Giới Nhà Đất & Cho Thuê', count: 20, isNew: false },
+      { id: 'xay-dung', icon: '🏗️', name: 'Mảng Xây Dựng', count: 40, isNew: false },
+      { id: 'trung-tam-tieng-anh-dep', icon: '🏫', name: 'Tiếng Anh (Bố Cục Đẹp)', count: 20, isNew: false },
+      { id: 'banh-mi-quoc-te', icon: '🥖', name: 'Bánh Mì Quốc Tế', count: 20, isNew: false },
+      { id: 'khach-san', icon: '🏨', name: 'Khách Sạn & Resort', count: 20, isNew: false },
+      { id: 'landing-page-oto-mercedes', icon: '🚗', name: 'LP Mercedes & Ô Tô', count: 20, isNew: false },
+      { id: 'noi-that-sang-trong', icon: '✨', name: 'Nội Thất Sang Trọng', count: 10, isNew: false },
+      { id: 'noi-that', icon: '🛋️', name: 'Nội Thất', count: 20, isNew: false },
+      { id: 'phong-thuy', icon: '☯️', name: 'Phong Thủy', count: 20, isNew: false },
+      { id: 'phong-kham-thu-y', icon: '🐾', name: 'Phòng Khám Thú Y', count: 20, isNew: false },
+      { id: 'website-coupon-ma-giam-gia', icon: '🎟️', name: 'Coupon & Săn Deal', count: 20, isNew: false },
+      { id: 'landing-page-lap-mang', icon: '🎯', name: 'Landing Page Lắp Mạng', count: 20, isNew: false },
+      { id: 'lap-mang-fpt', icon: '🌐', name: 'Lắp Mạng FPT', count: 20, isNew: false },
+      { id: 'cafe-va-banh-mi', icon: '☕', name: 'Cafe & Bánh Mì', count: 20, isNew: false },
+      { id: 'trung-tam-anh-ngu', icon: '🎓', name: 'Trung Tâm Anh Ngữ', count: 20, isNew: false },
+      { id: 'ban-may-anh', icon: '📷', name: 'Máy Chụp Ảnh', count: 1, isNew: false },
+      { id: 'mua-ban-oto-cu', icon: '🚗', name: 'Mua Bán Xe Ô Tô Cũ', count: 20, isNew: false },
+      { id: 'du-hoc-dinh-cu-my', icon: '🎓', name: 'Du Học & Định Cư Mỹ', count: 20, isNew: false },
+      { id: 'phong-tap-fitness', icon: '🏋️', name: 'Phòng Tập Fitness', count: 20, isNew: false },
+      { id: 'ban-dong-ho', icon: '⌚', name: 'Bán Đồng Hồ', count: 20, isNew: false },
+      { id: 'decor-su-kien', icon: '🎪', name: 'Decor Sự Kiện', count: 20, isNew: false },
+      { id: 'tiec-cuoi', icon: '💍', name: 'Tiệc Cưới', count: 20, isNew: false }
+    ];
+
+    const SAMPLE_IMAGES = [
+      'Kho_Anh_Webp/24kara_com_thumb.webp',
+      'Kho_Anh_Webp/25fit_com_thumb.webp',
+      'Kho_Anh_Webp/7799wedding_vn_thumb.webp',
+      'Kho_Anh_Webp/advancegym_com_vn_thumb.webp'
+    ];
+
+    let demoMode = 1;
+    let currentTopic = 'bat-dong-san-du-an';
+    let p1Open = false;
+    let p3Expanded = false;
+    let p2Collapsed = false;
+    const approvedByTopic = {}; // { topicId: Set(['1','2']) }
+
+    function normalizeVi(str) {
+      return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+    }
+
+    function getApprovedCount(topicId) {
+      if (topicId === 'all') {
+        return Object.values(approvedByTopic).reduce((sum, s) => sum + s.size, 0);
+      }
+      return approvedByTopic[topicId] ? approvedByTopic[topicId].size : 0;
+    }
+
+    function setDemoMode(mode) {
+      demoMode = mode;
+      document.querySelectorAll('.demo-mode-btn').forEach(btn => {
+        btn.classList.toggle('active', Number(btn.dataset.mode) === mode);
+      });
+
+      const descs = {
+        1: 'Chỉ hiện 5 ngành mới nhất + nút mở bảng 40 ngành có tìm kiếm.',
+        2: 'Đưa 40 ngành sang cột trái cuộn dọc + ô tìm kiếm, có nút ẩn/hiện cột.',
+        3: 'Mặc định gọn 1 hàng, bấm "Xem hết 40 ngành" để bung nhiều dòng chọn nhanh.'
+      };
+      document.getElementById('demoModeDesc').textContent = descs[mode];
+
+      document.getElementById('p1Bar').style.display = mode === 1 ? 'block' : 'none';
+      document.getElementById('p3Bar').style.display = mode === 3 ? 'block' : 'none';
+      document.getElementById('p2Sidebar').classList.toggle('visible', mode === 2);
+      document.getElementById('p2ToggleBtn').classList.toggle('visible', mode === 2);
+
+      if (mode !== 1) toggleP1Popover(false);
+      renderAllNavs();
+    }
+
+    function selectTopic(topicId) {
+      currentTopic = topicId;
+      if (p1Open) toggleP1Popover(false);
+      if (demoMode === 3 && p3Expanded) toggleP3Expand(false);
+      renderAllNavs();
+      renderCards();
+    }
+
+    function toggleP1Popover(force) {
+      p1Open = typeof force === 'boolean' ? force : !p1Open;
+      document.getElementById('p1Popover').classList.toggle('open', p1Open);
+      document.getElementById('p1MoreBtn').classList.toggle('open', p1Open);
+      document.getElementById('p1MoreArrow').textContent = p1Open ? '▴' : '▾';
+      if (p1Open) {
+        renderP1Grid();
+        setTimeout(() => document.getElementById('p1SearchInput').focus(), 20);
+      }
+    }
+
+    function toggleP3Expand(force) {
+      p3Expanded = typeof force === 'boolean' ? force : !p3Expanded;
+      document.getElementById('p3TagsWrap').classList.toggle('expanded', p3Expanded);
+      document.getElementById('p3ToggleText').textContent = p3Expanded ? 'Thu gọn ▴' : 'Xem hết 40 ngành ▾';
+    }
+
+    function toggleP2Sidebar() {
+      p2Collapsed = !p2Collapsed;
+      document.getElementById('p2Sidebar').classList.toggle('collapsed', p2Collapsed);
+    }
+
+    function renderAllNavs() {
+      // 1. Phương án 1: Thanh nhanh (Tất cả + 5 ngành mới nhất + ngành đang chọn nếu nằm ngoài top 5)
+      const topQuick = TOPICS.slice(0, 6);
+      const activeObj = TOPICS.find(t => t.id === currentTopic);
+      if (activeObj && !topQuick.some(t => t.id === activeObj.id)) {
+        topQuick.push(activeObj);
+      }
+      document.getElementById('p1QuickList').innerHTML = topQuick.map(t => {
+        const app = getApprovedCount(t.id);
+        const badge = app > 0 ? `${app}/${t.count}` : t.count;
+        return `
+          <button class="staging-tab-btn ${t.id === currentTopic ? 'active' : ''}" onclick="selectTopic('${t.id}')">
+            <span>${t.icon}</span> ${t.name}
+            ${t.isNew ? '<span class="tag-new-dot">Mới</span>' : ''}
+            <span class="tab-badge">${badge}</span>
+          </button>
+        `;
+      }).join('');
+
+      if (p1Open) renderP1Grid();
+
+      // 2. Phương án 2: Sidebar
+      renderP2List();
+
+      // 3. Phương án 3: Dải tag (đưa ngành đang chọn lên ngay sau top mới nếu đang thu gọn để dễ thấy)
+      document.getElementById('p3TagsWrap').innerHTML = TOPICS.map(t => {
+        const app = getApprovedCount(t.id);
+        const badge = app > 0 ? `${app}/${t.count}` : t.count;
+        return `
+          <button class="staging-tab-btn ${t.id === currentTopic ? 'active' : ''}" onclick="selectTopic('${t.id}')">
+            <span>${t.icon}</span> ${t.name}
+            ${t.isNew ? '<span class="tag-new-dot">Mới</span>' : ''}
+            <span class="tab-badge">${badge}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderP1Grid() {
+      const q = normalizeVi(document.getElementById('p1SearchInput').value.trim());
+      const list = TOPICS.filter(t => !q || normalizeVi(t.name).includes(q));
+      document.getElementById('p1Grid').innerHTML = list.map(t => {
+        const app = getApprovedCount(t.id);
+        return `
+          <button class="p1-grid-item ${t.id === currentTopic ? 'active' : ''}" onclick="selectTopic('${t.id}')">
+            <span class="p1-item-name">
+              <span>${t.icon}</span>
+              <span>${t.name}</span>
+              ${t.isNew ? '<span class="tag-new-dot">Mới</span>' : ''}
+            </span>
+            <span class="p1-item-meta">
+              ${app > 0 ? `<span class="p1-item-approved">${app}/</span>` : ''}
+              <span>${t.count}</span>
+            </span>
+          </button>
+        `;
+      }).join('') || '<div style="grid-column:1/-1;color:#71717a;padding:14px;text-align:center;">Không tìm thấy ngành phù hợp.</div>';
+    }
+
+    function renderP2List() {
+      const q = normalizeVi(document.getElementById('p2SearchInput').value.trim());
+      const list = TOPICS.filter(t => !q || normalizeVi(t.name).includes(q));
+      document.getElementById('p2List').innerHTML = list.map(t => {
+        const app = getApprovedCount(t.id);
+        return `
+          <button class="p2-item ${t.id === currentTopic ? 'active' : ''}" onclick="selectTopic('${t.id}')">
+            <span class="p2-item-left">
+              <span>${t.icon}</span>
+              <span style="overflow:hidden;text-overflow:ellipsis;">${t.name}</span>
+              ${t.isNew ? '<span class="tag-new-dot">Mới</span>' : ''}
+            </span>
+            <span class="tab-badge">${app > 0 ? `${app}/${t.count}` : t.count}</span>
+          </button>
+        `;
+      }).join('') || '<div style="color:#71717a;padding:12px;font-size:12px;">Không có kết quả.</div>';
+    }
+
+    function toggleCardApprove(cardId) {
+      const targetTopic = currentTopic === 'all' ? 'bat-dong-san-du-an' : currentTopic;
+      if (!approvedByTopic[targetTopic]) approvedByTopic[targetTopic] = new Set();
+      if (approvedByTopic[targetTopic].has(cardId)) {
+        approvedByTopic[targetTopic].delete(cardId);
+      } else {
+        approvedByTopic[targetTopic].add(cardId);
+      }
+      renderAllNavs();
+      renderCards();
+    }
+
+    function toggleApproveVisible() {
+      const targetTopic = currentTopic === 'all' ? 'bat-dong-san-du-an' : currentTopic;
+      if (!approvedByTopic[targetTopic]) approvedByTopic[targetTopic] = new Set();
+      const allSelected = [1, 2, 3, 4].every(i => approvedByTopic[targetTopic].has(String(i)));
+      if (allSelected) {
+        approvedByTopic[targetTopic].clear();
+      } else {
+        [1, 2, 3, 4].forEach(i => approvedByTopic[targetTopic].add(String(i)));
+      }
+      renderAllNavs();
+      renderCards();
+    }
+
+    function renderCards() {
+      const topic = TOPICS.find(t => t.id === currentTopic) || TOPICS[1];
+      const targetTopic = currentTopic === 'all' ? 'bat-dong-san-du-an' : currentTopic;
+      const set = approvedByTopic[targetTopic] || new Set();
+
+      document.getElementById('currentTopicLabel').textContent = topic.name;
+      document.getElementById('topicProgress').textContent = getApprovedCount(currentTopic);
+      document.getElementById('topicTotal').textContent = topic.count;
+      document.getElementById('totalApprovedCount').textContent = getApprovedCount('all');
+
+      const cards = [1, 2, 3, 4].map((num, idx) => {
+        const isApproved = set.has(String(num));
+        return `
+          <div class="sample-card ${isApproved ? 'approved' : ''}">
+            <div class="card-top">
+              <span>mau-minh-hoa-${num}.vn</span>
+              <span>Mẫu demo #0${num}</span>
+            </div>
+            <div class="card-thumb">
+              <img src="${SAMPLE_IMAGES[idx]}" alt="Mẫu minh họa ${num}">
+            </div>
+            <div class="card-body">
+              <span class="card-niche-pill">${topic.icon} ${topic.name}</span>
+              <div class="card-title">Mẫu giao diện ${topic.name} #0${num}</div>
+              <div class="card-desc">Card minh họa để anh test thao tác chuyển ngành và theo dõi số lượng đã chọn trên 3 phương án.</div>
+              <button class="card-approve-btn" onclick="toggleCardApprove('${num}')">
+                ${isApproved ? '✓ Đã Chọn Duyệt (Bấm để bỏ)' : '+ Thêm Mẫu Này Để Đồng Bộ'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('cardsGrid').innerHTML = cards;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && p1Open) toggleP1Popover(false);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (p1Open && !e.target.closest('#p1Popover') && !e.target.closest('#p1MoreBtn')) {
+        toggleP1Popover(false);
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setDemoMode(1);
+      renderCards();
+    });
+  </script>
+</body>
+</html>

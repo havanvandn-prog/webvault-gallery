@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bản Nháp 3 Phương Án Tag "Đã Từng Copy" — WebVault</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #070709;
+      --bg-surface: #101014;
+      --bg-card: #121217;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(255, 255, 255, 0.22);
+      --accent: #ff3b30;
+      --accent-glow: rgba(255, 59, 48, 0.25);
+      --success: #01a915;
+      --text-main: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --text-dim: #71717a;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      overflow-x: clip;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(16, 16, 20, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo-badge {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, #ff3b30, #ff6b5b);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      color: #fff;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .header-title h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .header-title p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .toolbar-btn:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: var(--border-hover);
+    }
+
+    .toolbar-btn.primary {
+      background: rgba(74, 222, 128, 0.14);
+      border-color: rgba(74, 222, 128, 0.35);
+      color: #4ade80;
+    }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px 28px 64px;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .option-column {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-meta-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .option-meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .option-code {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #4ade80;
+      background: rgba(74, 222, 128, 0.12);
+      border: 1px solid rgba(74, 222, 128, 0.25);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .option-code.alt {
+      color: #a1a1aa;
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .option-meta-box h2 {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .option-meta-box p {
+      margin: 4px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* WEBSITE CARD (CHUẨN WEBVAULT DARK ZEIT) */
+    .website-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      transition: all 0.25s ease;
+    }
+
+    .website-card:hover {
+      border-color: var(--border-hover);
+      box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.7), 0 0 24px -6px var(--accent-glow);
+    }
+
+    .card-browser-bar {
+      background: #16161d;
+      border-bottom: 1px solid var(--border);
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+    }
+
+    .pitch-checkbox {
+      accent-color: var(--success);
+      width: 14px;
+      height: 14px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .browser-dots {
+      display: flex;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .b-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+    .b-dot.red { background: #ff5f56; }
+    .b-dot.yellow { background: #ffbd2e; }
+    .b-dot.green { background: #27c93f; }
+
+    .browser-url-pill {
+      flex: 1;
+      min-width: 0;
+      margin-left: 4px;
+      background: #0d0d12;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 4px;
+      font-size: 11px;
+      color: var(--text-dim);
+      padding: 2px 8px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-decoration: none;
+    }
+
+    /* THUMBNAIL */
+    .card-thumbnail-box {
+      position: relative;
+      height: 230px;
+      background: #000;
+      overflow: hidden;
+    }
+
+    .card-thumb-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .file-size-tag {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(16, 16, 20, 0.85);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #4ade80;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    /* CARD BODY */
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .badge-vibe {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: rgba(255, 59, 48, 0.12);
+      color: #ff6e66;
+      border: 1px solid rgba(255, 59, 48, 0.2);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-location {
+      font-size: 11px;
+      color: var(--text-dim);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.3;
+      margin: 0;
+    }
+
+    .card-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0 0 16px;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-actions-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .btn-action {
+      padding: 11px 12px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-fb-image {
+      background: linear-gradient(135deg, #ff3b30, #ff6b5b);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(255, 59, 48, 0.35);
+      border: none;
+      font-weight: 700;
+    }
+
+    .btn-fb-image:hover {
+      background: linear-gradient(135deg, #ff4f45, #ff7a6b);
+      transform: translateY(-1px);
+    }
+
+    .btn-view-full {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: #fff;
+    }
+
+    .btn-open-web {
+      grid-column: span 2;
+      background: #1877f2;
+      color: #fff;
+      border: none;
+      font-weight: 700;
+    }
+
+    /* ======================================================
+       3 KIỂU HIỂN THỊ TAG "ĐÃ TỪNG COPY"
+       ====================================================== */
+
+    /* PHƯƠNG ÁN 1: PILL NHỎ TRÊN THANH BROWSER BAR */
+    .copied-tag-bar {
+      display: none;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      background: rgba(1, 169, 21, 0.16);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+      color: #4ade80;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .is-copied .copied-tag-bar {
+      display: inline-flex;
+    }
+    .copied-tag-bar:hover {
+      background: rgba(1, 169, 21, 0.28);
+    }
+
+    /* PHƯƠNG ÁN 2: TAG KÍNH MỜ GÓC TRÊN TRÁI THUMBNAIL */
+    .copied-tag-thumb {
+      display: none;
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      align-items: center;
+      gap: 4px;
+      background: rgba(16, 16, 20, 0.88);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(74, 222, 128, 0.45);
+      color: #4ade80;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 5px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+      cursor: pointer;
+    }
+    .is-copied .copied-tag-thumb {
+      display: inline-flex;
+    }
+
+    /* PHƯƠNG ÁN 3: CẠNH TIÊU ĐỀ + ĐỔI TRẠNG THÁI NÚT COPY */
+    .copied-tag-title {
+      display: none;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      background: rgba(74, 222, 128, 0.12);
+      border: 1px solid rgba(74, 222, 128, 0.32);
+      color: #4ade80;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .is-copied .copied-tag-title {
+      display: inline-flex;
+    }
+
+    .opt3-card.is-copied .btn-fb-image {
+      background: rgba(1, 169, 21, 0.18);
+      border: 1px solid rgba(74, 222, 128, 0.4);
+      color: #4ade80;
+      box-shadow: none;
+    }
+    .opt3-card.is-copied .btn-fb-image:hover {
+      background: rgba(1, 169, 21, 0.28);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1f1f28;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 500;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.22s ease;
+      pointer-events: none;
+      z-index: 99;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1120px) {
+      .compare-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-header, .container {
+        padding-left: 14px;
+        padding-right: 14px;
+      }
+      .card-actions-grid {
+        gap: 6px;
+      }
+      .btn-action {
+        padding: 10px 6px;
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="page-header">
+  <div class="brand-row">
+    <div class="brand-logo-badge">W</div>
+    <div class="header-title">
+      <h1>WebVault — Bản Nháp Duyệt 3 Phương Án Tag "Đã Từng Copy"</h1>
+      <p>Bấm nút <b>Copy Ảnh FB</b> để test gắn nhãn • Bấm trực tiếp vào tag <b>✓ Đã copy</b> để bỏ đánh dấu</p>
+    </div>
+  </div>
+  <div class="toolbar-actions">
+    <button class="toolbar-btn primary" onclick="setAllCopied(true)">Bật trạng thái Đã Copy (Cả 3)</button>
+    <button class="toolbar-btn" onclick="setAllCopied(false)">Reset về Chưa Copy</button>
+  </div>
+</header>
+
+<main class="container">
+  <div class="compare-grid">
+
+    <!-- PHƯƠNG ÁN 1 -->
+    <section class="option-column">
+      <div class="option-meta-box">
+        <div class="option-meta-top">
+          <h2>Phương án 1: Thanh địa chỉ đầu card</h2>
+          <span class="option-code">Khuyên dùng</span>
+        </div>
+        <p>Tag <b>✓ Đã copy</b> nằm gọn bên phải URL. Không che ảnh, không làm phình card.</p>
+      </div>
+
+      <article class="website-card is-copied" id="card-opt1" data-opt="1">
+        <div class="card-browser-bar">
+          <input type="checkbox" class="pitch-checkbox" title="Chọn vào gói gửi khách">
+          <div class="browser-dots">
+            <span class="b-dot red"></span>
+            <span class="b-dot yellow"></span>
+            <span class="b-dot green"></span>
+          </div>
+          <a href="https://dropincafe.com.vn/" target="_blank" rel="noopener noreferrer" class="browser-url-pill">
+            https://dropincafe.com.vn/
+          </a>
+          <span class="copied-tag-bar" onclick="unmarkCopied('card-opt1')" title="Đã từng copy ảnh FB — Nhấp để bỏ đánh dấu">
+            ✓ Đã copy
+          </span>
+        </div>
+
+        <div class="card-thumbnail-box">
+          <img src="Kho_Anh_Webp/dropincafe_com_vn_thumb.webp" class="card-thumb-img" alt="Drop In Cafe">
+          <span class="file-size-tag">146.6 KB WebP</span>
+        </div>
+
+        <div class="card-body">
+          <div class="card-meta-row">
+            <span class="badge-vibe">Cafe Hiện Đại</span>
+            <span class="card-location">38 Quán Sứ, Hà Nội</span>
+          </div>
+          <div class="card-title-row">
+            <h3 class="card-title">44. Drop In Cafe</h3>
+          </div>
+          <p class="card-desc">Không gian cafe máy lạnh kết hợp bánh mì giòn nóng ngay trung tâm Hà Nội. Menu làm nổi bật các dòng bánh mì pate chà bông, cà phê trứng.</p>
+          <div class="card-actions-grid">
+            <button class="btn-action btn-fb-image" onclick="simulateCopy('card-opt1', 'Drop In Cafe')">
+              Copy Ảnh FB
+            </button>
+            <button class="btn-action btn-view-full" onclick="showToast('Mở popup xem ảnh ở mức 40%')">
+              Xem Ảnh Full
+            </button>
+            <a href="https://dropincafe.com.vn/" target="_blank" rel="noopener noreferrer" class="btn-action btn-open-web">
+              Truy cập Website ↗
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- PHƯƠNG ÁN 2 -->
+    <section class="option-column">
+      <div class="option-meta-box">
+        <div class="option-meta-top">
+          <h2>Phương án 2: Góc trên trái ảnh</h2>
+          <span class="option-code alt">Dễ nhìn khi cuộn</span>
+        </div>
+        <p>Tag kính mờ đối xứng với badge <b>WebP</b> ở góc dưới phải. Nổi bật khi lướt nhanh.</p>
+      </div>
+
+      <article class="website-card is-copied" id="card-opt2" data-opt="2">
+        <div class="card-browser-bar">
+          <input type="checkbox" class="pitch-checkbox" title="Chọn vào gói gửi khách">
+          <div class="browser-dots">
+            <span class="b-dot red"></span>
+            <span class="b-dot yellow"></span>
+            <span class="b-dot green"></span>
+          </div>
+          <a href="https://banhmigac.com/" target="_blank" rel="noopener noreferrer" class="browser-url-pill">
+            https://banhmigac.com/
+          </a>
+        </div>
+
+        <div class="card-thumbnail-box">
+          <img src="Kho_Anh_Webp/banhmigac_com_thumb.webp" class="card-thumb-img" alt="Bánh Mì Gác">
+          <span class="copied-tag-thumb" onclick="unmarkCopied('card-opt2')" title="Đã từng copy ảnh FB — Nhấp để bỏ đánh dấu">
+            ✓ Đã copy
+          </span>
+          <span class="file-size-tag">80.1 KB WebP</span>
+        </div>
+
+        <div class="card-body">
+          <div class="card-meta-row">
+            <span class="badge-vibe">Trẻ Trung, Đường Phố</span>
+            <span class="card-location">1P Đinh Liệt, Hà Nội</span>
+          </div>
+          <div class="card-title-row">
+            <h3 class="card-title">45. Bánh Mì Gác</h3>
+          </div>
+          <p class="card-desc">Mô hình tiệm bánh mì & cafe đặc sản phố cổ Hà Nội. Menu nổi bật với Bánh Mì Thập Cẩm Hà Nội, Bánh Mì Bò Nướng Lá Lốt.</p>
+          <div class="card-actions-grid">
+            <button class="btn-action btn-fb-image" onclick="simulateCopy('card-opt2', 'Bánh Mì Gác')">
+              Copy Ảnh FB
+            </button>
+            <button class="btn-action btn-view-full" onclick="showToast('Mở popup xem ảnh ở mức 40%')">
+              Xem Ảnh Full
+            </button>
+            <a href="https://banhmigac.com/" target="_blank" rel="noopener noreferrer" class="btn-action btn-open-web">
+              Truy cập Website ↗
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- PHƯƠNG ÁN 3 -->
+    <section class="option-column">
+      <div class="option-meta-box">
+        <div class="option-meta-top">
+          <h2>Phương án 3: Cạnh tên &amp; trên nút</h2>
+          <span class="option-code alt">Gắn với nút bấm</span>
+        </div>
+        <p>Tag nằm cạnh tiêu đề web, đồng thời nút <b>Copy Ảnh FB</b> dịu màu thành <b>✓ Copy lại FB</b>.</p>
+      </div>
+
+      <article class="website-card opt3-card is-copied" id="card-opt3" data-opt="3">
+        <div class="card-browser-bar">
+          <input type="checkbox" class="pitch-checkbox" title="Chọn vào gói gửi khách">
+          <div class="browser-dots">
+            <span class="b-dot red"></span>
+            <span class="b-dot yellow"></span>
+            <span class="b-dot green"></span>
+          </div>
+          <a href="https://banconghanoi.com/" target="_blank" rel="noopener noreferrer" class="browser-url-pill">
+            https://banconghanoi.com/
+          </a>
+        </div>
+
+        <div class="card-thumbnail-box">
+          <img src="Kho_Anh_Webp/banconghanoi_com_thumb.webp" class="card-thumb-img" alt="Bancông Hanoi">
+          <span class="file-size-tag">160.2 KB WebP</span>
+        </div>
+
+        <div class="card-body">
+          <div class="card-meta-row">
+            <span class="badge-vibe">Sang Trọng, Hoài Cổ</span>
+            <span class="card-location">Số 2 Đinh Liệt, Hà Nội</span>
+          </div>
+          <div class="card-title-row">
+            <h3 class="card-title">46. Bancông Hanoi</h3>
+            <span class="copied-tag-title" onclick="unmarkCopied('card-opt3')" title="Đã từng copy ảnh FB — Nhấp để bỏ đánh dấu">
+              ✓ Đã copy
+            </span>
+          </div>
+          <p class="card-desc">Biệt thự Pháp cổ phong cách Đông Dương. Website kể câu chuyện di sản, menu kết hợp cafe, trà thảo mộc cùng các món bánh mì bơ Pháp.</p>
+          <div class="card-actions-grid">
+            <button class="btn-action btn-fb-image" id="btn-opt3" onclick="simulateCopy('card-opt3', 'Bancông Hanoi')">
+              ✓ Copy lại FB
+            </button>
+            <button class="btn-action btn-view-full" onclick="showToast('Mở popup xem ảnh ở mức 40%')">
+              Xem Ảnh Full
+            </button>
+            <a href="https://banconghanoi.com/" target="_blank" rel="noopener noreferrer" class="btn-action btn-open-web">
+              Truy cập Website ↗
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  </div>
+</main>
+
+<div class="toast" id="toastBox">Thông báo</div>
+
+<script>
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toastBox');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
+  }
+
+  function simulateCopy(cardId, name) {
+    const card = document.getElementById(cardId);
+    if (!card) return;
+    card.classList.add('is-copied');
+    if (cardId === 'card-opt3') {
+      document.getElementById('btn-opt3').textContent = '✓ Copy lại FB';
+    }
+    showToast(`✓ Đã copy ảnh FB của ${name} và gán nhãn "Đã copy"`);
+  }
+
+  function unmarkCopied(cardId) {
+    const card = document.getElementById(cardId);
+    if (!card) return;
+    card.classList.remove('is-copied');
+    if (cardId === 'card-opt3') {
+      document.getElementById('btn-opt3').textContent = 'Copy Ảnh FB';
+    }
+    showToast('Đã bỏ nhãn "Đã copy" trên card này');
+  }
+
+  function setAllCopied(active) {
+    ['card-opt1', 'card-opt2', 'card-opt3'].forEach(id => {
+      const card = document.getElementById(id);
+      if (!card) return;
+      card.classList.toggle('is-copied', active);
+    });
+    document.getElementById('btn-opt3').textContent = active ? '✓ Copy lại FB' : 'Copy Ảnh FB';
+    showToast(active ? 'Đang hiển thị trạng thái Đã Copy trên cả 3 phương án' : 'Đã reset cả 3 card về trạng thái Chưa Copy');
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,4036 @@
+{
+  "index": {
+    "1440x900": {
+      "main": {
+        "vw": 1440,
+        "vh": 900,
+        "docScrollW": 1440,
+        "bodyScrollW": 1440,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 3,
+        "cardWidths": [
+          356,
+          356,
+          356
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 65
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "1280x800": {
+      "main": {
+        "vw": 1280,
+        "vh": 800,
+        "docScrollW": 1280,
+        "bodyScrollW": 1280,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 2,
+        "cardWidths": [
+          466,
+          466,
+          466
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 65
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "1024x768": {
+      "main": {
+        "vw": 1024,
+        "vh": 768,
+        "docScrollW": 1024,
+        "bodyScrollW": 1024,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 2,
+        "cardWidths": [
+          361,
+          361,
+          361
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 65
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "768x1024": {
+      "main": {
+        "vw": 768,
+        "vh": 1024,
+        "docScrollW": 768,
+        "bodyScrollW": 768,
+        "overflowX": false,
+        "overflowingCount": 1,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 808,
+            "vw": 768
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 359,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 794,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 243,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 243,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 243,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "tag": "button",
+            "text": "Copy FB",
+            "cls": "btn-action btn-fb-image",
+            "w": 354,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "Ảnh Full",
+            "cls": "btn-action btn-view-full",
+            "w": 354,
+            "h": 34
+          },
+          {
+            "tag": "a",
+            "text": "Truy cập Web ↗",
+            "cls": "btn-action btn-open-web",
+            "w": 714,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "searchInput",
+            "fontSize": 13
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          740,
+          740,
+          740
+        ],
+        "sidebarVisible": false,
+        "mobileCatVisible": false,
+        "headerH": 105
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 808,
+            "vw": 768
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 794,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 243,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 243,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 243,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ]
+      }
+    },
+    "430x932": {
+      "main": {
+        "vw": 430,
+        "vh": 932,
+        "docScrollW": 430,
+        "bodyScrollW": 430,
+        "overflowX": false,
+        "overflowingCount": 1,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 470,
+            "vw": 430
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 359,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 456,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 130,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 130,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 130,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "tag": "button",
+            "text": "Copy FB",
+            "cls": "btn-action btn-fb-image",
+            "w": 185,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "Ảnh Full",
+            "cls": "btn-action btn-view-full",
+            "w": 185,
+            "h": 34
+          },
+          {
+            "tag": "a",
+            "text": "Truy cập Web ↗",
+            "cls": "btn-action btn-open-web",
+            "w": 376,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "searchInput",
+            "fontSize": 13
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          402,
+          402,
+          402
+        ],
+        "sidebarVisible": false,
+        "mobileCatVisible": false,
+        "headerH": 105
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 470,
+            "vw": 430
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 456,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 130,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 130,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 130,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ]
+      }
+    },
+    "390x844": {
+      "main": {
+        "vw": 390,
+        "vh": 844,
+        "docScrollW": 390,
+        "bodyScrollW": 390,
+        "overflowX": false,
+        "overflowingCount": 1,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 430,
+            "vw": 390
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 359,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 416,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 117,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 117,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 117,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "tag": "button",
+            "text": "Copy FB",
+            "cls": "btn-action btn-fb-image",
+            "w": 165,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "Ảnh Full",
+            "cls": "btn-action btn-view-full",
+            "w": 165,
+            "h": 34
+          },
+          {
+            "tag": "a",
+            "text": "Truy cập Web ↗",
+            "cls": "btn-action btn-open-web",
+            "w": 336,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "searchInput",
+            "fontSize": 13
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          362,
+          362,
+          362
+        ],
+        "sidebarVisible": false,
+        "mobileCatVisible": false,
+        "headerH": 105
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 430,
+            "vw": 390
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 416,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 117,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 117,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 117,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ]
+      }
+    },
+    "375x812": {
+      "main": {
+        "vw": 375,
+        "vh": 812,
+        "docScrollW": 375,
+        "bodyScrollW": 375,
+        "overflowX": false,
+        "overflowingCount": 1,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 415,
+            "vw": 375
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 359,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 401,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 112,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 112,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 112,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "tag": "button",
+            "text": "Copy FB",
+            "cls": "btn-action btn-fb-image",
+            "w": 158,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "Ảnh Full",
+            "cls": "btn-action btn-view-full",
+            "w": 158,
+            "h": 34
+          },
+          {
+            "tag": "a",
+            "text": "Truy cập Web ↗",
+            "cls": "btn-action btn-open-web",
+            "w": 321,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "searchInput",
+            "fontSize": 13
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          347,
+          347,
+          347
+        ],
+        "sidebarVisible": false,
+        "mobileCatVisible": false,
+        "headerH": 105
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 415,
+            "vw": 375
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 401,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 112,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 112,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 112,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ]
+      }
+    },
+    "360x800": {
+      "main": {
+        "vw": 360,
+        "vh": 800,
+        "docScrollW": 360,
+        "bodyScrollW": 360,
+        "overflowX": false,
+        "overflowingCount": 1,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 400,
+            "vw": 360
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 359,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 386,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 110,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 105,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 105,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "tag": "button",
+            "text": "Copy FB",
+            "cls": "btn-action btn-fb-image",
+            "w": 150,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "Ảnh Full",
+            "cls": "btn-action btn-view-full",
+            "w": 150,
+            "h": 34
+          },
+          {
+            "tag": "a",
+            "text": "Truy cập Web ↗",
+            "cls": "btn-action btn-open-web",
+            "w": 306,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "searchInput",
+            "fontSize": 13
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          },
+          {
+            "issue": "input-font-lt-16px",
+            "id": "",
+            "fontSize": 13.3333
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          332,
+          332,
+          332
+        ],
+        "sidebarVisible": false,
+        "mobileCatVisible": false,
+        "headerH": 105
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [
+          {
+            "tag": "input",
+            "cls": "search-input",
+            "id": "searchInput",
+            "left": 14,
+            "right": 400,
+            "vw": 360
+          },
+          {
+            "tag": "button",
+            "cls": "zoom-pill-mode-btn",
+            "id": "btnModeFit",
+            "left": 257,
+            "right": 366,
+            "vw": 360
+          }
+        ],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "input",
+            "text": "Tìm theo tên thương hiệu, tên ",
+            "cls": "search-input",
+            "w": 386,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Copy Link (88)",
+            "cls": "btn btn-copy-all",
+            "w": 110,
+            "h": 31
+          },
+          {
+            "tag": "a",
+            "text": "Duyệt Nháp",
+            "cls": "btn btn-secondary",
+            "w": 105,
+            "h": 35
+          },
+          {
+            "tag": "button",
+            "text": "Gói Khách",
+            "cls": "btn btn-pitch",
+            "w": 105,
+            "h": 31
+          },
+          {
+            "tag": "button",
+            "text": "Copy All Link (88)",
+            "cls": "badge-stat btn-copy-stat",
+            "w": 145,
+            "h": 27
+          },
+          {
+            "tag": "input",
+            "text": "",
+            "cls": "pitch-checkbox",
+            "w": 14,
+            "h": 14
+          }
+        ]
+      }
+    }
+  },
+  "staging": {
+    "1440x900": {
+      "main": {
+        "vw": 1440,
+        "vh": 900,
+        "docScrollW": 1440,
+        "bodyScrollW": 1440,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 3,
+        "cardWidths": [
+          352,
+          352,
+          352
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 71
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "1280x800": {
+      "main": {
+        "vw": 1280,
+        "vh": 800,
+        "docScrollW": 1280,
+        "bodyScrollW": 1280,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 3,
+        "cardWidths": [
+          299,
+          299,
+          299
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 123
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "1024x768": {
+      "main": {
+        "vw": 1024,
+        "vh": 768,
+        "docScrollW": 1024,
+        "bodyScrollW": 1024,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 2,
+        "cardWidths": [
+          329,
+          329,
+          329
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 123
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "768x1024": {
+      "main": {
+        "vw": 768,
+        "vh": 1024,
+        "docScrollW": 768,
+        "bodyScrollW": 768,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 54,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 710,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 707,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 707,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🚀\nPhần Mềm & SaaS\nMới\n16",
+            "cls": "staging-tab-btn",
+            "w": 707,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏢\nDoanh Nghiệp B2B\nMới\n20",
+            "cls": "staging-tab-btn",
+            "w": 707,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🎓\nKhóa Học Online & LMS\nMới\n1",
+            "cls": "staging-tab-btn",
+            "w": 707,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🍽️\nNhà Hàng & Đặt Tiệc\nMới\n17",
+            "cls": "staging-tab-btn",
+            "w": 707,
+            "h": 34
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "sidebarTopicSearch",
+            "fontSize": 12.5
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          736,
+          736,
+          736
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 119
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 710,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 707,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 707,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "430x932": {
+      "main": {
+        "vw": 430,
+        "vh": 932,
+        "docScrollW": 430,
+        "bodyScrollW": 430,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 54,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 372,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 369,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 369,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🚀\nPhần Mềm & SaaS\nMới\n16",
+            "cls": "staging-tab-btn",
+            "w": 369,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏢\nDoanh Nghiệp B2B\nMới\n20",
+            "cls": "staging-tab-btn",
+            "w": 369,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🎓\nKhóa Học Online & LMS\nMới\n1",
+            "cls": "staging-tab-btn",
+            "w": 369,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🍽️\nNhà Hàng & Đặt Tiệc\nMới\n17",
+            "cls": "staging-tab-btn",
+            "w": 369,
+            "h": 34
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "sidebarTopicSearch",
+            "fontSize": 12.5
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          398,
+          398,
+          398
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 245
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "⛶ Vừa màn hình",
+            "cls": "zoom-pill-mode-btn active",
+            "height": 49,
+            "width": 66
+          },
+          {
+            "text": "100% Chi tiết",
+            "cls": "zoom-pill-mode-btn",
+            "height": 46,
+            "width": 57
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 372,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 369,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 369,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "390x844": {
+      "main": {
+        "vw": 390,
+        "vh": 844,
+        "docScrollW": 390,
+        "bodyScrollW": 390,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 54,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 332,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 329,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 329,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🚀\nPhần Mềm & SaaS\nMới\n16",
+            "cls": "staging-tab-btn",
+            "w": 329,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏢\nDoanh Nghiệp B2B\nMới\n20",
+            "cls": "staging-tab-btn",
+            "w": 329,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🎓\nKhóa Học Online & LMS\nMới\n1",
+            "cls": "staging-tab-btn",
+            "w": 329,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🍽️\nNhà Hàng & Đặt Tiệc\nMới\n17",
+            "cls": "staging-tab-btn",
+            "w": 329,
+            "h": 34
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "sidebarTopicSearch",
+            "fontSize": 12.5
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          358,
+          358,
+          358
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 263
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "⛶ Vừa màn hình",
+            "cls": "zoom-pill-mode-btn active",
+            "height": 49,
+            "width": 66
+          },
+          {
+            "text": "100% Chi tiết",
+            "cls": "zoom-pill-mode-btn",
+            "height": 46,
+            "width": 57
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 332,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 329,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 329,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "375x812": {
+      "main": {
+        "vw": 375,
+        "vh": 812,
+        "docScrollW": 375,
+        "bodyScrollW": 375,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 54,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 317,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 314,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 314,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🚀\nPhần Mềm & SaaS\nMới\n16",
+            "cls": "staging-tab-btn",
+            "w": 314,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏢\nDoanh Nghiệp B2B\nMới\n20",
+            "cls": "staging-tab-btn",
+            "w": 314,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🎓\nKhóa Học Online & LMS\nMới\n1",
+            "cls": "staging-tab-btn",
+            "w": 314,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🍽️\nNhà Hàng & Đặt Tiệc\nMới\n17",
+            "cls": "staging-tab-btn",
+            "w": 314,
+            "h": 34
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "sidebarTopicSearch",
+            "fontSize": 12.5
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          343,
+          343,
+          343
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 263
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "⛶ Vừa màn hình",
+            "cls": "zoom-pill-mode-btn active",
+            "height": 49,
+            "width": 66
+          },
+          {
+            "text": "100% Chi tiết",
+            "cls": "zoom-pill-mode-btn",
+            "height": 46,
+            "width": 57
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 317,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 314,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 314,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "360x800": {
+      "main": {
+        "vw": 360,
+        "vh": 800,
+        "docScrollW": 360,
+        "bodyScrollW": 360,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 54,
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 302,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 299,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 299,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🚀\nPhần Mềm & SaaS\nMới\n16",
+            "cls": "staging-tab-btn",
+            "w": 299,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏢\nDoanh Nghiệp B2B\nMới\n20",
+            "cls": "staging-tab-btn",
+            "w": 299,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🎓\nKhóa Học Online & LMS\nMới\n1",
+            "cls": "staging-tab-btn",
+            "w": 299,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🍽️\nNhà Hàng & Đặt Tiệc\nMới\n17",
+            "cls": "staging-tab-btn",
+            "w": 299,
+            "h": 34
+          }
+        ],
+        "inputIssues": [
+          {
+            "issue": "input-font-lt-16px",
+            "id": "sidebarTopicSearch",
+            "fontSize": 12.5
+          }
+        ],
+        "gridCols": 1,
+        "cardWidths": [
+          328,
+          328,
+          328
+        ],
+        "sidebarVisible": true,
+        "mobileCatVisible": false,
+        "headerH": 263
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "⛶ Vừa màn hình",
+            "cls": "zoom-pill-mode-btn active",
+            "height": 49,
+            "width": 66
+          },
+          {
+            "text": "100% Chi tiết",
+            "cls": "zoom-pill-mode-btn",
+            "height": 46,
+            "width": 57
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "Chọn Hết 17 Mẫu Này",
+            "cls": "btn btn-approve-all",
+            "w": 153,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "Sao Chép Danh Sách Duyệt (\n0\n)",
+            "cls": "btn btn-sync-hub",
+            "w": 240,
+            "h": 32
+          },
+          {
+            "tag": "a",
+            "text": "Mở Thư Viện Chính WebVault ↗",
+            "cls": "btn btn-view-hub",
+            "w": 211,
+            "h": 36
+          },
+          {
+            "tag": "input",
+            "text": "🔍 Tìm nhanh ngành...",
+            "cls": "sidebar-search-input",
+            "w": 302,
+            "h": 33
+          },
+          {
+            "tag": "button",
+            "text": "⚡\nTất Cả Nháp\n581",
+            "cls": "staging-tab-btn",
+            "w": 299,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "🏙️\nBĐS Dự Án\nMới\n17",
+            "cls": "staging-tab-btn active",
+            "w": 299,
+            "h": 34
+          }
+        ]
+      }
+    }
+  }
+}

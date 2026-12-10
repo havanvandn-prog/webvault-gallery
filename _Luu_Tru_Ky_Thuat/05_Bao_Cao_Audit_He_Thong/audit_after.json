@@ -1,0 +1,826 @@
+{
+  "index": {
+    "1440x900": {
+      "main": {
+        "vw": 1440,
+        "vh": 900,
+        "docScrollW": 1440,
+        "bodyScrollW": 1440,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 3,
+        "cardWidths": [
+          356,
+          356,
+          356
+        ],
+        "headerH": 65
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "1280x800": {
+      "main": {
+        "vw": 1280,
+        "vh": 800,
+        "docScrollW": 1280,
+        "bodyScrollW": 1280,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 2,
+        "cardWidths": [
+          466,
+          466,
+          466
+        ],
+        "headerH": 65
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "1024x768": {
+      "main": {
+        "vw": 1024,
+        "vh": 768,
+        "docScrollW": 1024,
+        "bodyScrollW": 1024,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 2,
+        "cardWidths": [
+          361,
+          361,
+          361
+        ],
+        "headerH": 61
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "768x1024": {
+      "main": {
+        "vw": 768,
+        "vh": 1024,
+        "docScrollW": 768,
+        "bodyScrollW": 768,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 2,
+        "cardWidths": [
+          362,
+          362,
+          362
+        ],
+        "headerH": 159
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "−",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          },
+          {
+            "text": "+",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "⛶ 100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 292,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "📄 Vừa khung",
+            "cls": "zoom-pill-mode-btn",
+            "w": 301,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "430x932": {
+      "main": {
+        "vw": 430,
+        "vh": 932,
+        "docScrollW": 430,
+        "bodyScrollW": 430,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 1,
+        "cardWidths": [
+          402,
+          402,
+          402
+        ],
+        "headerH": 159
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "−",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          },
+          {
+            "text": "+",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "⛶ 100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 123,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "📄 Vừa khung",
+            "cls": "zoom-pill-mode-btn",
+            "w": 132,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "390x844": {
+      "main": {
+        "vw": 390,
+        "vh": 844,
+        "docScrollW": 390,
+        "bodyScrollW": 390,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 1,
+        "cardWidths": [
+          362,
+          362,
+          362
+        ],
+        "headerH": 159
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "−",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          },
+          {
+            "text": "+",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "⛶ 100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 103,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "📄 Vừa khung",
+            "cls": "zoom-pill-mode-btn",
+            "w": 112,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "375x812": {
+      "main": {
+        "vw": 375,
+        "vh": 812,
+        "docScrollW": 375,
+        "bodyScrollW": 375,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 1,
+        "cardWidths": [
+          347,
+          347,
+          347
+        ],
+        "headerH": 159
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "−",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          },
+          {
+            "text": "+",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "⛶ 100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 101,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "📄 Vừa khung",
+            "cls": "zoom-pill-mode-btn",
+            "w": 110,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "360x800": {
+      "main": {
+        "vw": 360,
+        "vh": 800,
+        "docScrollW": 360,
+        "bodyScrollW": 360,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 1,
+        "cardWidths": [
+          332,
+          332,
+          332
+        ],
+        "headerH": 159
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [
+          {
+            "text": "−",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          },
+          {
+            "text": "+",
+            "cls": "zoom-btn",
+            "height": 34,
+            "width": 34
+          }
+        ],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 34,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "⛶ 100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 93,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "📄 Vừa khung",
+            "cls": "zoom-pill-mode-btn",
+            "w": 103,
+            "h": 34
+          }
+        ]
+      }
+    }
+  },
+  "staging": {
+    "1440x900": {
+      "main": {
+        "vw": 1440,
+        "vh": 900,
+        "docScrollW": 1440,
+        "bodyScrollW": 1440,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 3,
+        "cardWidths": [
+          352,
+          352,
+          352
+        ],
+        "headerH": 71
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "1280x800": {
+      "main": {
+        "vw": 1280,
+        "vh": 800,
+        "docScrollW": 1280,
+        "bodyScrollW": 1280,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 3,
+        "cardWidths": [
+          299,
+          299,
+          299
+        ],
+        "headerH": 123
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "1024x768": {
+      "main": {
+        "vw": 1024,
+        "vh": 768,
+        "docScrollW": 1024,
+        "bodyScrollW": 1024,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 2,
+        "cardWidths": [
+          329,
+          329,
+          329
+        ],
+        "headerH": 123
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": []
+      }
+    },
+    "768x1024": {
+      "main": {
+        "vw": 768,
+        "vh": 1024,
+        "docScrollW": 768,
+        "bodyScrollW": 768,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 2,
+        "cardWidths": [
+          362,
+          362,
+          362
+        ],
+        "headerH": 155
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "⛶ Vừa khung",
+            "cls": "zoom-pill-mode-btn active",
+            "w": 128,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 112,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "430x932": {
+      "main": {
+        "vw": 430,
+        "vh": 932,
+        "docScrollW": 430,
+        "bodyScrollW": 430,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 1,
+        "cardWidths": [
+          402,
+          402,
+          402
+        ],
+        "headerH": 160
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "⛶ Vừa khung",
+            "cls": "zoom-pill-mode-btn active",
+            "w": 128,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 112,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "390x844": {
+      "main": {
+        "vw": 390,
+        "vh": 844,
+        "docScrollW": 390,
+        "bodyScrollW": 390,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 1,
+        "cardWidths": [
+          362,
+          362,
+          362
+        ],
+        "headerH": 160
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "⛶ Vừa khung",
+            "cls": "zoom-pill-mode-btn active",
+            "w": 111,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 95,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "375x812": {
+      "main": {
+        "vw": 375,
+        "vh": 812,
+        "docScrollW": 375,
+        "bodyScrollW": 375,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 1,
+        "cardWidths": [
+          347,
+          347,
+          347
+        ],
+        "headerH": 160
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "⛶ Vừa khung",
+            "cls": "zoom-pill-mode-btn active",
+            "w": 104,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 87,
+            "h": 34
+          }
+        ]
+      }
+    },
+    "360x800": {
+      "main": {
+        "vw": 360,
+        "vh": 800,
+        "docScrollW": 360,
+        "bodyScrollW": 360,
+        "overflowX": false,
+        "overflowingCount": 0,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsCount": 0,
+        "smallTouchTargetsSample": [],
+        "inputIssues": [],
+        "gridCols": 1,
+        "cardWidths": [
+          332,
+          332,
+          332
+        ],
+        "headerH": 160
+      },
+      "lightbox": {
+        "overflowX": false,
+        "overflowingSample": [],
+        "wrappedButtons": [],
+        "smallTouchTargetsSample": [
+          {
+            "tag": "button",
+            "text": "−",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "+",
+            "cls": "zoom-btn",
+            "w": 32,
+            "h": 32
+          },
+          {
+            "tag": "button",
+            "text": "⛶ Vừa khung",
+            "cls": "zoom-pill-mode-btn active",
+            "w": 96,
+            "h": 34
+          },
+          {
+            "tag": "button",
+            "text": "100% Web",
+            "cls": "zoom-pill-mode-btn",
+            "w": 80,
+            "h": 34
+          }
+        ]
+      }
+    }
+  },
+  "interactions": {
+    "index_mobile": {
+      "drawer_open": true,
+      "drawer_closed_after_select": true,
+      "active_label": "Sự Kiện & Activation",
+      "pitch_overflowX": false,
+      "pitch_overflowingCount": 0,
+      "pitch_wrappedButtons": []
+    },
+    "staging_mobile": {
+      "collapsed_initial": true,
+      "opened_after_click": true,
+      "open_overflowX": false,
+      "open_overflowingCount": 0,
+      "collapsed_after_pick": true
+    }
+  }
+}

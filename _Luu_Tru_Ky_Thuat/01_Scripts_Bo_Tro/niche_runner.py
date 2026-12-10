@@ -358,35 +358,54 @@ def run_capture(config_path, max_workers=3, max_capture=26):
     make_contact_sheets(passed, prefix)
 
 
-def patch_build_multi_staging(industry, tab_emoji, tab_label, badge_id, topic_full_name, total_count):
+def patch_build_multi_staging(industry, tab_emoji, tab_label, badge_id, topic_full_name, total_count, topic_count=30):
     with open(BUILD_SCRIPT, "r", encoding="utf-8") as f:
         code = f.read()
 
+    # Check if build_multi_staging.py stores template as a single-line escaped Python string
+    is_escaped = "template = '<!DOCTYPE html>\\n" in code
+    nl = "\\n" if is_escaped else "\n"
+    q = "\\'" if is_escaped else "'"
+
     if f'data-industry="{industry}"' not in code:
         code = re.sub(r'(<button class="staging-tab-btn) active(" data-industry=")', r'\1\2', code)
-        all_btn_pattern = r'(<button class="staging-tab-btn" data-industry="all" onclick="filterStagingTopic\(\'all\'\)">[\s\S]*?</button>)'
-        new_tab = (
-            f'\\1\n      <button class="staging-tab-btn active" data-industry="{industry}" onclick="filterStagingTopic(\'{industry}\')">\n'
-            f'        <span>{tab_emoji}</span> {tab_label} <span class="tab-badge" id="{badge_id}">20</span>\n'
-            f'      </button>'
+        all_marker = f'<button class="staging-tab-btn" data-industry="all" onclick="filterStagingTopic({q}all{q})">'
+        idx_all = code.find(all_marker)
+        if idx_all != -1:
+            end_btn = code.find("</button>", idx_all)
+            if end_btn != -1:
+                insert_pos = end_btn + len("</button>")
+                new_tab = (
+                    f'{nl}      <button class="staging-tab-btn active" data-industry="{industry}" onclick="filterStagingTopic({q}{industry}{q})">{nl}'
+                    f'        <span>{tab_emoji}</span> {tab_label} <span class="tab-badge" id="{badge_id}">{topic_count}</span>{nl}'
+                    f'      </button>'
+                )
+                code = code[:insert_pos] + new_tab + code[insert_pos:]
+
+        esc_q = re.escape(q)
+        code = re.sub(
+            rf"let currentTopic = {esc_q}[^{esc_q}]+{esc_q};",
+            lambda _: f"let currentTopic = {q}{industry}{q};",
+            code,
+            count=1,
         )
-        code = re.sub(all_btn_pattern, new_tab, code, count=1)
+        code = re.sub(
+            rf"const indParam = params\.get\({esc_q}industry{esc_q}\) \|\| params\.get\({esc_q}topic{esc_q}\) \|\| {esc_q}[^{esc_q}]+{esc_q};",
+            lambda _: f"const indParam = params.get({q}industry{q}) || params.get({q}topic{q}) || {q}{industry}{q};",
+            code,
+            count=1,
+        )
 
-        code = re.sub(r"let currentTopic = '[^']+';", f"let currentTopic = '{industry}';", code, count=1)
-        code = re.sub(r"const indParam = params\.get\('industry'\) \|\| params\.get\('topic'\) \|\| '[^']+';",
-                      f"const indParam = params.get('industry') || params.get('topic') || '{industry}';", code, count=1)
-
+        safe_topic_name = topic_full_name.replace("'", "")
         code = code.replace(
             "const topicMapName = {",
-            f"const topicMapName = {{\n      '{industry}': '{topic_full_name}',",
-            1
+            f"const topicMapName = {{{nl}      {q}{industry}{q}: {q}{safe_topic_name}{q},",
+            1,
         )
 
-        code = code.replace(
-            "if (document.getElementById('badgeAll')) document.getElementById('badgeAll').textContent = CANDIDATES.length;",
-            f"if (document.getElementById('badgeAll')) document.getElementById('badgeAll').textContent = CANDIDATES.length;\n    if (document.getElementById('{badge_id}')) document.getElementById('{badge_id}').textContent = CANDIDATES.filter(c => c.industry === '{industry}').length;",
-            1
-        )
+        badge_all_line = f"if (document.getElementById({q}badgeAll{q})) document.getElementById({q}badgeAll{q}).textContent = CANDIDATES.length;"
+        new_badge_line = f"if (document.getElementById({q}{badge_id}{q})) document.getElementById({q}{badge_id}{q}).textContent = CANDIDATES.filter(c => c.industry === {q}{industry}{q}).length;"
+        code = code.replace(badge_all_line, f"{badge_all_line}{nl}    {new_badge_line}", 1)
 
     code = re.sub(r'(<span class="tab-badge" id="badgeAll">)\d+(</span>)', rf'\g<1>{total_count}\g<2>', code, count=1)
 
@@ -458,6 +477,7 @@ def run_publish(config_path, selected_slugs):
         badge_id=cfg["badge_id"],
         topic_full_name=cfg["topic_full_name"],
         total_count=len(merged),
+        topic_count=len(selected_items),
     )
 
     res = subprocess.run([sys.executable, BUILD_SCRIPT], capture_output=True, text=True, encoding="utf-8")
@@ -481,10 +501,21 @@ def run_publish(config_path, selected_slugs):
         page = b.new_page(viewport={"width": 1440, "height": 900})
         page.on("pageerror", lambda e: errors.append(str(e)))
         page.goto(f"http://127.0.0.1:{port}/web_nhap_staging.html?industry={industry}", wait_until="networkidle")
+        page.evaluate("""async () => {
+            document.querySelectorAll('.card-thumb-img').forEach(img => { img.loading = 'eager'; });
+            for (let y = 0; y <= document.body.scrollHeight; y += 600) {
+                window.scrollTo(0, y);
+                await new Promise(r => setTimeout(r, 80));
+            }
+            window.scrollTo(0, 0);
+            await Promise.all(Array.from(document.querySelectorAll('.card-thumb-img')).map(img =>
+                img.complete ? Promise.resolve() : new Promise(res => { img.onload = res; img.onerror = res; setTimeout(res, 2000); })
+            ));
+        }""")
         cards = page.locator(".staging-card").count()
         active_ind = page.locator(".staging-tab-btn.active").get_attribute("data-industry")
         broken_imgs = page.evaluate("""() => Array.from(document.querySelectorAll('.card-thumb-img')).filter(img => !img.complete || img.naturalWidth === 0).map(img => img.src)""")
-        print(f"[+] Playwright Verify: Cards={cards} | Active={active_ind} | JS_Err={len(errors)} | Broken_Img={len(broken_imgs)}", flush=True)
+        print(f"[+] Playwright Verify: Cards={cards} | Active={active_ind} | JS_Err={len(errors)} | Broken_Img={len(broken_imgs)} {broken_imgs}", flush=True)
         assert cards == len(selected_items) and active_ind == industry and len(errors) == 0 and len(broken_imgs) == 0, "Playwright verification failed!"
         b.close()
     httpd.shutdown()

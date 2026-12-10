@@ -1415,61 +1415,61 @@
           <span>Tất Cả Danh Mục</span>
           <span class="nav-count" id="countAll">103</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('su-kien', this)">
-          <span>Sự Kiện & Activation</span>
-          <span class="nav-count">20</span>
+        <li class="nav-item" onclick="setIndustry('gaming-gear-ban-phim-chuot', this)">
+          <span>Bàn Phím & Chuột Gaming</span>
+          <span class="nav-count">14</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('du-lich', this)">
-          <span>Du Lịch & Tour Du Lịch</span>
-          <span class="nav-count">3</span>
+        <li class="nav-item" onclick="setIndustry('oto-xe-sang-lexus', this)">
+          <span>Ô Tô Xe Sang & Lexus</span>
+          <span class="nav-count">5</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('du-hoc-dinh-cu-my', this)">
-          <span>Du Học & Định Cư Mỹ</span>
-          <span class="nav-count">12</span>
+        <li class="nav-item" onclick="setIndustry('khach-san', this)">
+          <span>Khách Sạn & Resort</span>
+          <span class="nav-count">6</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('mua-ban-oto-cu', this)">
-          <span>Mua Bán Xe Ô Tô Cũ</span>
-          <span class="nav-count">7</span>
+        <li class="nav-item" onclick="setIndustry('logistics-xnk', this)">
+          <span>Logistics & Xuất Nhập Khẩu</span>
+          <span class="nav-count">11</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('ban-may-anh', this)">
-          <span>Máy Chụp Ảnh & Nhiếp Ảnh</span>
-          <span class="nav-count">1</span>
+        <li class="nav-item" onclick="setIndustry('xay-dung', this)">
+          <span>Xây Dựng & Tổng Thầu</span>
+          <span class="nav-count">2</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('cafe-va-banh-mi', this)">
-          <span>Cafe & Bánh Mì (F&B)</span>
+        <li class="nav-item" onclick="setIndustry('du-an-thuc-te', this)">
+          <span>Dự Án Thực Tế</span>
+          <span class="nav-count">5</span>
+        </li>
+        <li class="nav-item" onclick="setIndustry('landing-page-oto-mercedes', this)">
+          <span>LP Mercedes & Ô Tô</span>
           <span class="nav-count">5</span>
         </li>
         <li class="nav-item" onclick="setIndustry('noi-that', this)">
           <span>Kiến Trúc & Nội Thất</span>
           <span class="nav-count">7</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('landing-page-oto-mercedes', this)">
-          <span>LP Mercedes & Ô Tô</span>
+        <li class="nav-item" onclick="setIndustry('cafe-va-banh-mi', this)">
+          <span>Cafe & Bánh Mì (F&B)</span>
           <span class="nav-count">5</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('du-an-thuc-te', this)">
-          <span>Dự Án Thực Tế</span>
-          <span class="nav-count">5</span>
+        <li class="nav-item" onclick="setIndustry('ban-may-anh', this)">
+          <span>Máy Chụp Ảnh & Nhiếp Ảnh</span>
+          <span class="nav-count">1</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('xay-dung', this)">
-          <span>Xây Dựng & Tổng Thầu</span>
-          <span class="nav-count">2</span>
+        <li class="nav-item" onclick="setIndustry('mua-ban-oto-cu', this)">
+          <span>Mua Bán Xe Ô Tô Cũ</span>
+          <span class="nav-count">7</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('logistics-xnk', this)">
-          <span>Logistics & Xuất Nhập Khẩu</span>
-          <span class="nav-count">11</span>
+        <li class="nav-item" onclick="setIndustry('du-hoc-dinh-cu-my', this)">
+          <span>Du Học & Định Cư Mỹ</span>
+          <span class="nav-count">12</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('khach-san', this)">
-          <span>Khách Sạn & Resort</span>
-          <span class="nav-count">6</span>
+        <li class="nav-item" onclick="setIndustry('du-lich', this)">
+          <span>Du Lịch & Tour Du Lịch</span>
+          <span class="nav-count">3</span>
         </li>
-        <li class="nav-item" onclick="setIndustry('oto-xe-sang-lexus', this)">
-          <span>Ô Tô Xe Sang & Lexus</span>
-          <span class="nav-count">5</span>
-        </li>
-        <li class="nav-item" onclick="setIndustry('gaming-gear-ban-phim-chuot', this)">
-          <span>Bàn Phím & Chuột Gaming</span>
-          <span class="nav-count">14</span>
+        <li class="nav-item" onclick="setIndustry('su-kien', this)">
+          <span>Sự Kiện & Activation</span>
+          <span class="nav-count">20</span>
         </li>
         <li class="nav-item" style="opacity: 0.45; cursor: not-allowed;" title="Sắp nạp dữ liệu">
           <span>Bất Động Sản</span>
@@ -3869,10 +3869,24 @@
       return true;
     });
 
+    let industryRank = null;
+    if (currentIndustry === 'all') {
+      const industryOrder = [];
+      for (let i = WEBSITES_DATA.length - 1; i >= 0; i--) {
+        const ind = WEBSITES_DATA[i].industry;
+        if (!industryOrder.includes(ind)) industryOrder.push(ind);
+      }
+      industryRank = Object.fromEntries(industryOrder.map((ind, idx) => [ind, idx]));
+    }
+
     return filtered.sort((a, b) => {
       const aCopied = copiedFbIds.has(String(a.id)) ? 1 : 0;
       const bCopied = copiedFbIds.has(String(b.id)) ? 1 : 0;
-      return bCopied - aCopied;
+      if (bCopied !== aCopied) return bCopied - aCopied;
+      if (industryRank) {
+        return (industryRank[a.industry] ?? 999) - (industryRank[b.industry] ?? 999);
+      }
+      return 0;
     });
   }
 

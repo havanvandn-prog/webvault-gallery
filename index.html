@@ -245,7 +245,7 @@
       background: #181820;
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 9px 14px 9px 38px;
+      padding: 9px 36px 9px 38px;
       font-size: 13px;
       color: #fff;
       outline: none;
@@ -265,6 +265,32 @@
       transform: translateY(-50%);
       color: var(--text-dim);
       pointer-events: none;
+    }
+
+    .search-clear-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: none;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-muted);
+      font-size: 12px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+    .search-clear-btn:hover {
+      background: rgba(255, 59, 48, 0.22);
+      color: #fff;
+    }
+    .search-wrapper.has-value .search-clear-btn {
+      display: inline-flex;
     }
 
     .header-actions {
@@ -597,9 +623,143 @@
     .card-meta-row {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 8px;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+      gap: 6px;
       margin-bottom: 8px;
+    }
+
+    .badge-match-reason {
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+    }
+    .badge-match-reason.direct {
+      background: rgba(16, 185, 129, 0.12);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.28);
+    }
+    .badge-match-reason.related {
+      background: rgba(245, 158, 11, 0.12);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.28);
+    }
+
+    /* QUICK SEARCH CHIPS & SMART SEARCH BANNERS */
+    .quick-search-bar {
+      padding: 0 32px 14px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .quick-search-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-dim);
+      white-space: nowrap;
+      flex-shrink: 0;
+      margin-right: 2px;
+    }
+    .quick-chip {
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+    .quick-chip:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--border-hover);
+      color: #fff;
+    }
+    .quick-chip.active {
+      background: rgba(255, 59, 48, 0.16);
+      border-color: rgba(255, 59, 48, 0.55);
+      color: #ff857d;
+    }
+
+    .search-context-banner {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .search-context-banner strong {
+      color: #fff;
+    }
+    .search-context-reset {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .search-context-reset:hover {
+      background: rgba(255, 59, 48, 0.18);
+      border-color: rgba(255, 59, 48, 0.45);
+      color: #fff;
+    }
+
+    .related-section-wrap {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.12);
+    }
+    .related-section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .related-section-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.3px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .related-count-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.14);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.28);
+    }
+    .related-section-sub {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
     }
 
     .badge-vibe {
@@ -1190,7 +1350,30 @@
       .search-input {
         font-size: 16px !important;
         min-height: 42px;
-        padding: 9px 14px 9px 38px;
+        padding: 9px 38px 9px 38px;
+      }
+      .quick-search-bar {
+        padding: 0 14px 10px !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+      }
+      .quick-search-bar::-webkit-scrollbar {
+        display: none;
+      }
+      .quick-chip {
+        min-height: 36px;
+        padding: 6px 12px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .related-section-wrap {
+        margin-top: 24px;
+        padding-top: 18px;
+      }
+      .related-section-title {
+        font-size: 14.5px;
       }
       .header-actions {
         width: 100% !important;
@@ -1504,9 +1687,10 @@
         </button>
       </div>
 
-      <div class="search-wrapper">
+      <div class="search-wrapper" id="searchWrapper">
         <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input type="text" id="searchInput" class="search-input" placeholder="Tìm theo tên thương hiệu, tên miền hoặc từ khóa..." oninput="handleSearch()">
+        <input type="text" id="searchInput" class="search-input" placeholder="Tìm tên, ngành nghề hoặc nhu cầu (vd: đồ ăn, bds, spa...)" oninput="handleSearch()">
+        <button type="button" id="searchClearBtn" class="search-clear-btn" onclick="clearSearch()" title="Xóa từ khóa tìm kiếm" aria-label="Xóa tìm kiếm">✕</button>
       </div>
 
       <div class="header-actions">
@@ -1560,11 +1744,37 @@
       </div>
     </div>
 
+    <!-- QUICK SEARCH CHIPS -->
+    <div class="quick-search-bar" id="quickSearchBar">
+      <span class="quick-search-label">Gợi ý nhanh:</span>
+      <button type="button" class="quick-chip" data-query="đồ ăn" onclick="applyQuickSearch('đồ ăn')">Đồ ăn &amp; F&amp;B</button>
+      <button type="button" class="quick-chip" data-query="bất động sản" onclick="applyQuickSearch('bất động sản')">Bất động sản</button>
+      <button type="button" class="quick-chip" data-query="phòng khám" onclick="applyQuickSearch('phòng khám')">Phòng khám &amp; Spa</button>
+      <button type="button" class="quick-chip" data-query="bán hàng" onclick="applyQuickSearch('bán hàng')">Bán hàng Online</button>
+      <button type="button" class="quick-chip" data-query="xe hơi" onclick="applyQuickSearch('xe hơi')">Ô tô &amp; Xe sang</button>
+      <button type="button" class="quick-chip" data-query="nhà máy" onclick="applyQuickSearch('nhà máy')">Nhà máy B2B</button>
+      <button type="button" class="quick-chip" data-query="giáo dục" onclick="applyQuickSearch('giáo dục')">Giáo dục &amp; Du học</button>
+      <button type="button" class="quick-chip" data-query="du lịch" onclick="applyQuickSearch('du lịch')">Khách sạn &amp; Tour</button>
+    </div>
+
     <!-- MAIN CARDS AREA -->
     <main class="content-area">
+      <div id="searchContextBanner" class="search-context-banner" style="display: none;"></div>
       <div class="cards-grid" id="cardsGrid">
         <!-- Rendered by JS -->
       </div>
+      <section id="relatedSectionWrap" class="related-section-wrap" style="display: none;">
+        <div class="related-section-header">
+          <div>
+            <h3 class="related-section-title">
+              <span>💡 Mẫu gần ngách &amp; cùng cấu trúc chuyển đổi</span>
+              <span class="related-count-pill" id="relatedCountPill">0 mẫu</span>
+            </h3>
+            <p class="related-section-sub" id="relatedSectionSub">Gợi ý thêm các mẫu cùng bố cục đặt lịch, bảng giá hoặc thu lead tương tự.</p>
+          </div>
+        </div>
+        <div class="cards-grid" id="relatedCardsGrid"></div>
+      </section>
     </main>
 
   </div>
@@ -3988,12 +4198,20 @@
 
   function reorderCardsInDom() {
     const grid = document.getElementById('cardsGrid');
+    const relatedGrid = document.getElementById('relatedCardsGrid');
     if (!grid) return;
-    const ordered = getFilteredWebsites();
-    ordered.forEach(item => {
+
+    const { direct, related } = getSmartSearchResults();
+    direct.forEach(item => {
       const el = document.getElementById(`card-${item.id}`);
-      if (el) grid.appendChild(el);
+      if (el && el.parentElement === grid) grid.appendChild(el);
     });
+    if (relatedGrid) {
+      related.forEach(item => {
+        const el = document.getElementById(`card-${item.id}`);
+        if (el && el.parentElement === relatedGrid) relatedGrid.appendChild(el);
+      });
+    }
   }
 
   function markFbCopied(id) {
@@ -4076,6 +4294,7 @@
     const industryMap = {
       'all': 'Tất Cả Mẫu Tuyển Chọn',
       'du-an-thuc-te': 'Dự Án Thực Tế',
+      'thiet-bi-giao-duc': 'Thiết Bị Giáo Dục',
       'su-kien': 'Sự Kiện & Activation',
       'decor-su-kien': 'Trang Trí & Decor Tiệc',
       'du-lich': 'Du Lịch & Tour Tuyến',
@@ -4092,6 +4311,12 @@
       'gaming-gear-ban-phim-chuot': 'Thiết Bị Điện Tử — Bàn Phím, Chuột & Gaming Gear (Shop VN & Thương Hiệu Quốc Tế)'
     };
 
+    if (currentSearch) {
+      headingEl.textContent = `Kết Quả Tìm Kiếm: "${currentSearchRaw}"`;
+      subHeadingEl.textContent = 'Tự động nhận diện ngách, từ đồng nghĩa tiếng Việt và gợi ý mẫu cận ngách liên quan';
+      return;
+    }
+
     const indName = industryMap[currentIndustry] || 'Mẫu Website Tuyển Chọn';
     const totalCount = currentIndustry === 'all'
       ? WEBSITES_DATA.length
@@ -4099,6 +4324,62 @@
 
     headingEl.textContent = `${indName} (${totalCount} Website)`;
     subHeadingEl.textContent = 'Ảnh WebP 2 tầng siêu nhẹ • Tự động cuộn khi rê chuột • Sẵn sàng gửi khách hàng';
+  }
+
+  let currentSearchRaw = '';
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function syncQuickSearchChips() {
+    const normCurrent = normalizeVN(currentSearchRaw);
+    document.querySelectorAll('#quickSearchBar .quick-chip').forEach(btn => {
+      const chipNorm = normalizeVN(btn.getAttribute('data-query') || '');
+      btn.classList.toggle('active', Boolean(normCurrent && chipNorm === normCurrent));
+    });
+    const wrapper = document.getElementById('searchWrapper');
+    if (wrapper) {
+      wrapper.classList.toggle('has-value', Boolean(currentSearchRaw));
+    }
+  }
+
+  function handleSearch() {
+    const input = document.getElementById('searchInput');
+    currentSearchRaw = input ? input.value.trim() : '';
+    currentSearch = currentSearchRaw.toLowerCase();
+    syncQuickSearchChips();
+    updateViewHeading();
+    renderCards();
+  }
+
+  function clearSearch() {
+    const input = document.getElementById('searchInput');
+    if (input) {
+      input.value = '';
+      input.focus();
+    }
+    currentSearchRaw = '';
+    currentSearch = '';
+    syncQuickSearchChips();
+    updateViewHeading();
+    renderCards();
+  }
+
+  function applyQuickSearch(query) {
+    const input = document.getElementById('searchInput');
+    if (!input) return;
+    if (normalizeVN(input.value) === normalizeVN(query)) {
+      clearSearch();
+      return;
+    }
+    input.value = query;
+    handleSearch();
   }
 
   function togglePitchMode() {
@@ -4116,11 +4397,6 @@
       }
       copyPitchLink();
     }
-  }
-
-  function handleSearch() {
-    currentSearch = document.getElementById('searchInput').value.trim().toLowerCase();
-    renderCards();
   }
 
   function openMobileSidebar() {
@@ -4220,39 +4496,596 @@
     });
   }
 
-  // LẤY DANH SÁCH WEBSITE ĐANG HIỂN THỊ (THEO BỘ LỌC DANH MỤC, TÌM KIẾM HOẶC PITCH MODE)
-  // Tự động đẩy các mẫu đã có nhãn "Đã copy" lên đầu danh sách
-  function getFilteredWebsites() {
-    const filtered = WEBSITES_DATA.filter(item => {
-      if (isPitchMode && !selectedPitchIds.has(item.id)) return false;
-      if (currentIndustry !== 'all' && item.industry !== currentIndustry) return false;
+  // BỘ MÁY TÌM KIẾM NGỮ NGHĨA & CẬN NGÁCH 3 TẦNG (0ms CLIENT-SIDE)
+  const SEARCH_STOP_WORDS = new Set([
+    'web', 'website', 'trang', 'mau', 'landing', 'page', 'cho', 'cua', 've',
+    'nganh', 'linh', 'vuc', 'dich', 'vu', 'cong', 'ty', 'va', 'theo', 'dep', 'chuan'
+  ]);
 
-      if (currentSearch) {
-        const text = `${item.name} ${item.short_name} ${item.domain} ${item.desc} ${item.vibe_name}`.toLowerCase();
-        if (!text.includes(currentSearch)) return false;
+  const ITEM_EXTRA_TAGS = {
+    '61': 'banh mi quan an am thuc fnb dat mon giao do an ha noi',
+    '67': 'thuc pham nong san gia vi hat dieu tieu xuat khau huu co',
+    '68': 'thuc pham thuy san ca tra hai san xuat khau',
+    '69': 'thuc pham tom hai san thuy san xuat khau',
+    '70': 'nong san thuc pham hat dieu ho tieu xuat khau',
+    '76': 'spa wellness nghi duong cham soc suc khoe massage thu gian resort',
+    '81': 'game cay thue dich vu game dark mode gaming',
+    '82': 'qua tet qua tang gio qua banh keo dac san hafood',
+    '83': 'qua tet qua tang gio qua banh keo dac san hafood',
+    '84': 'thu y thu cung cho meo dat lich kham spa thu cung pet24h',
+    '110': 'do an quan an nha hang am thuc hu tieu mon an sai gon',
+    '111': 'tieng anh anh ngu trung tam dao tao khoa hoc luyen thi',
+    '112': 'hoc vien dao tao khoa hoc thiet ke marketing digital',
+    '113': 'nha may san xuat bat nhua cong nghiep b2b',
+    '114': 'ban le cua hang shop thuong mai dien tu ban hang',
+    '115': 'van tai logistics kho van giao nhan xuat nhap khau',
+    '116': 'vat lieu xay dung da op lat kien truc noi that',
+    '117': 'nha may san xuat bao bi hop giay in an b2b',
+    '118': 'thoi trang quan ao shop ban le thuong hieu may mac',
+    '119': 'nong nghiep duoc lieu thao duoc thuc pham suc khoe',
+    '120': 'bat dong san bds nha dat dat nen chung cu du an moi gioi',
+    '121': 'xam nghe thuat tattoo studio lam dep phong cach hoi an',
+    '122': 'agency marketing quang cao truyen thong branding seo google ads'
+  };
+
+  const SMART_NICHE_GRAPH = {
+    'fnb': {
+      label: 'Đồ ăn & F&B',
+      industries: ['cafe-va-banh-mi', 'banh-mi-quoc-te'],
+      synonyms: [
+        'do an', 'an uong', 'am thuc', 'fnb', 'nha hang', 'quan an', 'quan nhau',
+        'lau nuong', 'mon an', 'thuc an', 'thuc don', 'menu', 'banh mi', 'hu tieu',
+        'pho', 'bun', 'com', 'do an nhanh', 'fastfood', 'fast food', 'tra sua',
+        'ca phe', 'cafe', 'coffee', 'tiem banh', 'bakery', 'do uong', 'nuoc uong',
+        'dat mon', 'dat ban', 'giao do an', 'food', 'restaurant', 'bistro', 'quan cafe'
+      ],
+      inferSignals: [
+        'fnb', 'banh mi', 'ca phe', 'cafe', 'coffee', 'hu tieu', 'nha hang',
+        'am thuc', 'quan an', 'tra sua', 'do an', 'mon an', 'thuc don', 'bakery', 'bistro'
+      ],
+      related: [
+        { niche: 'food-gift', reason: 'Quà tặng thực phẩm & Đặc sản', weight: 0.94 },
+        { niche: 'agri-export', reason: 'Thực phẩm & Nông sản xuất khẩu', weight: 0.84 },
+        { niche: 'hospitality', reason: 'Nhà hàng, Khách sạn & Nghỉ dưỡng', weight: 0.72 },
+        { niche: 'event-decor', reason: 'Tiệc & Dịch vụ sự kiện', weight: 0.64 }
+      ]
+    },
+    'food-gift': {
+      label: 'Quà tặng & Đặc sản',
+      industries: [],
+      synonyms: [
+        'qua tet', 'qua tang', 'gio qua', 'dac san', 'thuc pham', 'banh keo',
+        'hat dinh duong', 'mat ong', 'ruou vang', 'hafood', 'hop qua'
+      ],
+      inferSignals: ['qua tet', 'qua tang', 'hafood', 'dac san', 'gio qua'],
+      related: [
+        { niche: 'fnb', reason: 'Cùng ngách Đồ ăn & F&B', weight: 0.92 },
+        { niche: 'agri-export', reason: 'Nông sản & Thực phẩm XNK', weight: 0.85 },
+        { niche: 'retail-ecommerce', reason: 'Cấu trúc bán hàng & Giỏ hàng', weight: 0.78 }
+      ]
+    },
+    'medical-clinic': {
+      label: 'Phòng khám & Y tế',
+      industries: [],
+      synonyms: [
+        'nha khoa', 'rang ham mat', 'phong kham', 'benh vien', 'bac si', 'y te',
+        'kham benh', 'suc khoe', 'duoc pham', 'nha thuoc', 'phong mach', 'tai mui hong', 'da lieu'
+      ],
+      inferSignals: ['nha khoa', 'rang ham mat', 'y te', 'duoc pham', 'nha thuoc', 'phong mach', 'clinic'],
+      related: [
+        { niche: 'vet-pet', reason: 'Bố cục Phòng khám & Đặt lịch', weight: 0.96 },
+        { niche: 'beauty-spa', reason: 'Chăm sóc sức khỏe & Wellness Spa', weight: 0.88 },
+        { niche: 'education-training', reason: 'Landing Page đặt lịch tư vấn', weight: 0.70 }
+      ]
+    },
+    'vet-pet': {
+      label: 'Thú y & Thú cưng',
+      industries: ['phong-kham-thu-y'],
+      synonyms: [
+        'thu y', 'thu cung', 'pet', 'cho meo', 'benh vien thu y', 'phong kham', 'pet24h', 'spa thu cung'
+      ],
+      inferSignals: ['thu y', 'pet24h', 'thu cung', 'cho meo'],
+      related: [
+        { niche: 'medical-clinic', reason: 'Cùng cấu trúc Phòng khám & Đặt lịch', weight: 0.92 },
+        { niche: 'beauty-spa', reason: 'Dịch vụ chăm sóc & Đặt lịch hẹn', weight: 0.80 },
+        { niche: 'retail-ecommerce', reason: 'Shop phụ kiện & Bán hàng', weight: 0.65 }
+      ]
+    },
+    'beauty-spa': {
+      label: 'Spa, Thẩm mỹ & Làm đẹp',
+      industries: [],
+      synonyms: [
+        'spa', 'tham my', 'tham my vien', 'lam dep', 'my pham', 'skincare',
+        'cham soc da', 'massage', 'tri lieu', 'duong sinh', 'wellness', 'salon',
+        'toc', 'nail', 'makeup', 'trang diem', 'tattoo', 'xam', 'xam nghe thuat'
+      ],
+      inferSignals: ['spa', 'wellness', 'tham my vien', 'lam dep', 'tattoo', 'xam nghe thuat', 'hoianink'],
+      related: [
+        { niche: 'vet-pet', reason: 'Bố cục đặt lịch dịch vụ & Bảng giá', weight: 0.88 },
+        { niche: 'hospitality', reason: 'Không gian thư giãn & Nghỉ dưỡng', weight: 0.84 },
+        { niche: 'retail-ecommerce', reason: 'Thương hiệu phong cách & Bán mỹ phẩm', weight: 0.78 }
+      ]
+    },
+    'real-estate': {
+      label: 'Bất động sản',
+      industries: [],
+      synonyms: [
+        'bat dong san', 'bds', 'nha dat', 'chung cu', 'can ho', 'biet thu',
+        'dat nen', 'du an bds', 'nha pho', 'shophouse', 'moi gioi', 'hoang duong',
+        'real estate', 'property', 'mua ban nha'
+      ],
+      inferSignals: ['bat dong san', 'bds', 'hoang duong', 'hoangduongland', 'nha dat', 'dat nen', 'chung cu'],
+      related: [
+        { niche: 'interior-arch', reason: 'Kiến trúc, Biệt thự & Nội thất', weight: 0.95 },
+        { niche: 'construction', reason: 'Tổng thầu Xây dựng & Dự án', weight: 0.90 },
+        { niche: 'hospitality', reason: 'BĐS Nghỉ dưỡng & Resort 5 sao', weight: 0.78 },
+        { niche: 'auto-luxury', reason: 'Landing Page thu lead giá trị cao', weight: 0.68 }
+      ]
+    },
+    'interior-arch': {
+      label: 'Kiến trúc & Nội thất',
+      industries: ['noi-that', 'noi-that-sang-trong'],
+      synonyms: [
+        'noi that', 'kien truc', 'thiet ke nha', 'thi cong noi that', 'tu bep',
+        'sofa', 'go oc cho', 'showroom noi that', 'ban ghe', 'decor nha', 'can ho'
+      ],
+      inferSignals: ['noi that', 'kien truc', 'go oc cho', 'byzan', 'manh he', 'dong gia', 'tu gia', 'beyours', 'minotti', 'poliform'],
+      related: [
+        { niche: 'construction', reason: 'Xây dựng, Thi công & Vật liệu', weight: 0.95 },
+        { niche: 'real-estate', reason: 'Dự án Bất động sản & Nhà ở', weight: 0.90 },
+        { niche: 'hospitality', reason: 'Không gian Khách sạn & Resort sang', weight: 0.76 }
+      ]
+    },
+    'construction': {
+      label: 'Xây dựng & Vật liệu',
+      industries: ['xay-dung'],
+      synonyms: [
+        'xay dung', 'tong thau', 'nha thau', 'thi cong', 'vat lieu xay dung',
+        'vlxd', 'da op lat', 'da hoa cuong', 'gach', 'xi mang', 'son nuoc',
+        'xay nha tron goi', 'nha xuong', 'ket cau thep', 'co khi'
+      ],
+      inferSignals: ['xay dung', 'tong thau', 'vat lieu', 'da rainen', 'coteccons', 'sbs house'],
+      related: [
+        { niche: 'interior-arch', reason: 'Kiến trúc & Thiết kế Nội thất', weight: 0.95 },
+        { niche: 'real-estate', reason: 'Dự án Bất động sản', weight: 0.88 },
+        { niche: 'manufacturing-b2b', reason: 'Hồ sơ năng lực Nhà máy B2B', weight: 0.80 }
+      ]
+    },
+    'auto-luxury': {
+      label: 'Ô tô & Showroom Xe',
+      industries: ['oto-xe-sang-lexus', 'landing-page-oto-mercedes', 'mua-ban-oto-cu'],
+      synonyms: [
+        'o to', 'oto', 'xe hoi', 'xe sang', 'xe cu', 'xe luot', 'showroom xe',
+        'ban xe', 'mua xe', 'lai thu', 'tra gop xe', 'mercedes', 'lexus',
+        'volvo', 'maserati', 'range rover', 'xe duc', 'xe may', 'garage', 'phu tung xe'
+      ],
+      inferSignals: ['o to', 'oto', 'xe hoi', 'xe sang', 'xe cu', 'xe luot', 'mercedes', 'lexus', 'volvo', 'maserati', 'range rover', 'carpla', 'vucar'],
+      related: [
+        { niche: 'tech-gear', reason: 'Trình diễn sản phẩm kỹ thuật cao', weight: 0.74 },
+        { niche: 'real-estate', reason: 'Landing Page thu lead sản phẩm giá cao', weight: 0.70 }
+      ]
+    },
+    'education-training': {
+      label: 'Giáo dục & Đào tạo',
+      industries: ['thiet-bi-giao-duc', 'du-hoc-dinh-cu-my', 'trung-tam-tieng-anh-dep', 'trung-tam-anh-ngu'],
+      synonyms: [
+        'giao duc', 'dao tao', 'truong hoc', 'trung tam', 'anh ngu', 'tieng anh',
+        'ielts', 'khoa hoc', 'hoc vien', 'hoc online', 'elearning', 'edtech',
+        'du hoc', 'dinh cu', 'hoc bong', 'tuyen sinh', 'thiet bi giao duc',
+        'stem', 'robot', 'bang tu', 'day hoc', 'gia su'
+      ],
+      inferSignals: ['giao duc', 'dao tao', 'anh ngu', 'tieng anh', 'hoc vien', 'du hoc', 'dinh cu', 'edtech', 'stem', 'robot', 'kstudy', 'hdi', 'smarttech', 'makeblock', 'pitsco', 'the gioi bang'],
+      related: [
+        { niche: 'agency-b2b', reason: 'Dịch vụ tư vấn & Phễu LeadGen', weight: 0.74 },
+        { niche: 'retail-ecommerce', reason: 'Danh mục sản phẩm & Bộ lọc nhanh', weight: 0.66 }
+      ]
+    },
+    'tech-gear': {
+      label: 'Công nghệ & Gaming Gear',
+      industries: ['gaming-gear-ban-phim-chuot', 'ban-may-anh'],
+      synonyms: [
+        'cong nghe', 'dien tu', 'gaming', 'game', 'ban phim', 'chuot', 'tai nghe',
+        'pc', 'laptop', 'phu kien cong nghe', 'may anh', 'camera', 'nhiep anh',
+        'phan mem', 'saas', 'app', 'thiet bi so', 'dien may', 'gia dung'
+      ],
+      inferSignals: ['gaming', 'ban phim', 'chuot', 'may anh', 'hasselblad', 'asboost', 'ascend', 'gearvn', 'thinkpro', 'corsair', 'pulsar', 'lamzu', 'kicap', 'playzone', 'hyperwork'],
+      related: [
+        { niche: 'retail-ecommerce', reason: 'Shop bán lẻ & Giỏ hàng TMĐT', weight: 0.90 },
+        { niche: 'auto-luxury', reason: 'Trình diễn sản phẩm flagship sắc nét', weight: 0.72 }
+      ]
+    },
+    'retail-ecommerce': {
+      label: 'Bán lẻ & Thời trang',
+      industries: ['ban-dong-ho', 'website-coupon-ma-giam-gia'],
+      synonyms: [
+        'ban le', 'ban hang', 'shop', 'cua hang', 'thuong mai dien tu', 'ecommerce',
+        'tmdt', 'gio hang', 'mua sam', 'thoi trang', 'quan ao', 'giay dep',
+        'tui xach', 'dong ho', 'trang suc', 'phu kien', 'me va be', 'sieu thi',
+        'khuyen mai', 'ma giam gia', 'ban online'
+      ],
+      inferSignals: ['ban le', 'cua hang', 'thoi trang', 'thepalmix', 'palmix', 'chinh tam', 'retail', 'e commerce', 'd2c', 'dong ho', 'coupon'],
+      related: [
+        { niche: 'tech-gear', reason: 'Cấu trúc shop sản phẩm & Bộ lọc giá', weight: 0.92 },
+        { niche: 'food-gift', reason: 'Bán hàng Quà tặng & Đặc sản', weight: 0.84 },
+        { niche: 'interior-arch', reason: 'Showroom D2C trưng bày sản phẩm', weight: 0.74 }
+      ]
+    },
+    'manufacturing-b2b': {
+      label: 'Nhà máy, Logistics & XNK',
+      industries: ['logistics-xnk'],
+      synonyms: [
+        'nha may', 'san xuat', 'gia cong', 'xuong', 'cong nghiep', 'bao bi',
+        'nhua', 'bat nhua', 'logistics', 'van tai', 'xuat nhap khau', 'xnk',
+        'kho van', 'hai quan', 'giao nhan', 'chuoi cung ung', 'b2b',
+        'cong ty san xuat', 'ho so nang luc', 'khu cong nghiep'
+      ],
+      inferSignals: ['nha may', 'san xuat', 'bao bi', 'bat nhua', 'logistics', 'van tai', 'xuat nhap khau', 'xnk', 'kho van', 'hai quan', 'supply chain', 'freight', 'alphatic', 'phu quan', 'gia loi'],
+      related: [
+        { niche: 'agri-export', reason: 'Doanh nghiệp xuất khẩu nông/thủy sản', weight: 0.90 },
+        { niche: 'construction', reason: 'Tổng thầu & Vật liệu công nghiệp', weight: 0.84 },
+        { niche: 'agency-b2b', reason: 'Website doanh nghiệp B2B', weight: 0.72 }
+      ]
+    },
+    'agri-export': {
+      label: 'Nông nghiệp & Xuất khẩu',
+      industries: [],
+      synonyms: [
+        'nong nghiep', 'nong san', 'thuy san', 'hai san', 'hat dieu', 'tieu',
+        'gao', 'trai cay', 'phan bon', 'cay trong', 'chan nuoi', 'duoc lieu',
+        'thao duoc', 'xuat khau nong san', 'xuat khau thuy san'
+      ],
+      inferSignals: ['nong nghiep', 'nong san', 'thuy san', 'visimex', 'vinh hoan', 'minh phu', 'phuc sinh', 'nongnghiepxanh'],
+      related: [
+        { niche: 'manufacturing-b2b', reason: 'Logistics & Doanh nghiệp xuất khẩu', weight: 0.90 },
+        { niche: 'food-gift', reason: 'Đặc sản & Quà tặng thực phẩm', weight: 0.86 },
+        { niche: 'fnb', reason: 'Nguyên liệu & Chuỗi ẩm thực F&B', weight: 0.78 }
+      ]
+    },
+    'hospitality': {
+      label: 'Khách sạn, Resort & Du lịch',
+      industries: ['khach-san', 'du-lich'],
+      synonyms: [
+        'khach san', 'hotel', 'resort', 'nghi duong', 'homestay', 'villa',
+        'du lich', 'tour', 'dat phong', 'booking', 'lu hanh', 've may bay',
+        'khu du lich', 'boutique hotel', 'khu nghi duong'
+      ],
+      inferSignals: ['khach san', 'hotel', 'resort', 'nghi duong', 'du lich', 'tour', 'tourism', 'travel', 'fusion', 'peridot', 'silverland', 'soneva', 'salinda', 'papiu'],
+      related: [
+        { niche: 'event-decor', reason: 'Sự kiện, Gala & Tiệc cưới tại Resort', weight: 0.84 },
+        { niche: 'beauty-spa', reason: 'Wellness, Spa & Thư giãn cao cấp', weight: 0.82 },
+        { niche: 'real-estate', reason: 'BĐS nghỉ dưỡng & Biệt thự', weight: 0.76 }
+      ]
+    },
+    'event-decor': {
+      label: 'Sự kiện, Tiệc & Decor',
+      industries: ['su-kien', 'decor-su-kien', 'tiec-cuoi'],
+      synonyms: [
+        'su kien', 'event', 'activation', 'to chuc su kien', 'tiec cuoi',
+        'wedding', 'decor', 'trang tri tiec', 'khai truong', 'hoi nghi',
+        'gala', 'year end party', 'truyen thong su kien', 'am thanh anh sang'
+      ],
+      inferSignals: ['su kien', 'event', 'activation', 'tiec cuoi', 'decor', 'hoi nghi', 'gala', 'brand activation', 'experiential'],
+      related: [
+        { niche: 'agency-b2b', reason: 'Creative Agency & Truyền thông', weight: 0.90 },
+        { niche: 'hospitality', reason: 'Địa điểm tổ chức Khách sạn & Resort', weight: 0.80 },
+        { niche: 'fnb', reason: 'Dịch vụ Tiệc & Ẩm thực', weight: 0.66 }
+      ]
+    },
+    'agency-b2b': {
+      label: 'Agency & Dịch vụ B2B',
+      industries: ['phong-thuy', 'landing-page-lap-mang', 'lap-mang-fpt'],
+      synonyms: [
+        'agency', 'marketing', 'quang cao', 'digital marketing', 'seo',
+        'google ads', 'truyen thong', 'branding', 'thiet ke thuong hieu',
+        'dich vu doanh nghiep', 'tu van doanh nghiep', 'luat su', 'ke toan',
+        'phong thuy', 'lap mang', 'vien thong', 'thiet ke web'
+      ],
+      inferSignals: ['agency', 'marketing', 'brando', 'quang cao', 'truyen thong', 'communications', 'creative'],
+      related: [
+        { niche: 'event-decor', reason: 'Creative & Event Agency', weight: 0.90 },
+        { niche: 'education-training', reason: 'Tư vấn chuyên môn & Phễu LeadGen', weight: 0.74 },
+        { niche: 'manufacturing-b2b', reason: 'Website doanh nghiệp B2B', weight: 0.70 }
+      ]
+    }
+  };
+
+  function normalizeVN(str) {
+    if (!str) return '';
+    return String(str)
+      .replace(/f\s*&\s*b/gi, ' fnb ')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .replace(/Đ/g, 'D')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+  }
+
+  function hasNormalizedPhrase(haystack, phrase) {
+    if (!haystack || !phrase) return false;
+    return (` ${haystack} `).includes(` ${phrase} `);
+  }
+
+  const ITEM_SEARCH_INDEX = new Map();
+
+  function buildSearchIndex() {
+    ITEM_SEARCH_INDEX.clear();
+    WEBSITES_DATA.forEach(item => {
+      const extraTags = ITEM_EXTRA_TAGS[String(item.id)] || '';
+      const rawTags = item.search_tags || '';
+      const shortIndLabel = getShortIndustryLabel(item);
+      const nameNorm = normalizeVN(`${item.name} ${item.short_name} ${item.domain}`);
+      const tagsNorm = normalizeVN(`${extraTags} ${rawTags}`);
+      const metaNorm = normalizeVN(`${item.vibe_name} ${shortIndLabel} ${item.industry} ${extraTags} ${rawTags}`);
+      const descNorm = normalizeVN(`${item.desc} ${item.location}`);
+      const fullNorm = `${nameNorm} ${metaNorm} ${descNorm}`.trim();
+      const headNorm = `${nameNorm} ${metaNorm}`.trim();
+
+      const niches = new Set();
+      let hasExplicitIndustry = false;
+
+      Object.entries(SMART_NICHE_GRAPH).forEach(([nicheKey, cfg]) => {
+        if (cfg.industries && cfg.industries.includes(item.industry)) {
+          niches.add(nicheKey);
+          hasExplicitIndustry = true;
+        }
+      });
+
+      // Với dự án thực tế (hoặc ngành chưa khai báo cứng), suy luận ngách từ Tên + Vibe + Tags
+      // Với ngành đã khai báo cứng, chỉ bổ sung ngách phụ nếu có trong tags chuyên biệt (vd: Fusion Wellness & Spa, Visimex Nông sản)
+      Object.entries(SMART_NICHE_GRAPH).forEach(([nicheKey, cfg]) => {
+        if (!cfg.inferSignals) return;
+        const sourceToCheck = hasExplicitIndustry ? tagsNorm : headNorm;
+        if (sourceToCheck && cfg.inferSignals.some(sig => hasNormalizedPhrase(sourceToCheck, sig))) {
+          niches.add(nicheKey);
+        }
+      });
+
+      ITEM_SEARCH_INDEX.set(item.id, {
+        nameNorm,
+        metaNorm,
+        descNorm,
+        fullNorm,
+        niches
+      });
+    });
+  }
+
+  function detectQueryNiches(normQuery, meaningfulTokens) {
+    const matched = new Map();
+    const querySet = new Set(normQuery.split(' ').filter(Boolean));
+
+    // Bước 1: Khớp cụm từ đồng nghĩa trực tiếp trong câu tìm kiếm
+    Object.entries(SMART_NICHE_GRAPH).forEach(([nicheKey, cfg]) => {
+      let bestScore = 0;
+      cfg.synonyms.forEach(syn => {
+        if (hasNormalizedPhrase(normQuery, syn) || (syn.length >= 5 && normQuery.includes(syn))) {
+          bestScore = Math.max(bestScore, syn.length * 10);
+        } else {
+          const synWords = syn.split(' ').filter(Boolean);
+          if (synWords.length >= 2 && synWords.every(w => querySet.has(w))) {
+            bestScore = Math.max(bestScore, syn.length * 7);
+          }
+        }
+      });
+
+      if (bestScore > 0) {
+        matched.set(nicheKey, bestScore);
       }
+    });
+
+    // Bước 2: Fallback khi người dùng chỉ gõ 1 từ khóa ngắn (khớp với từ khóa đơn hoặc 2+ từ trong cụm)
+    if (matched.size === 0 && meaningfulTokens.length > 0) {
+      Object.entries(SMART_NICHE_GRAPH).forEach(([nicheKey, cfg]) => {
+        let bestScore = 0;
+        cfg.synonyms.forEach(syn => {
+          const synWords = syn.split(' ').filter(Boolean);
+          if (synWords.length === 1 && meaningfulTokens.some(tok => tok === syn || (tok.length >= 4 && syn.startsWith(tok)))) {
+            bestScore = Math.max(bestScore, syn.length * 5);
+          }
+        });
+        if (bestScore > 0) {
+          matched.set(nicheKey, bestScore);
+        }
+      });
+    }
+
+    return Array.from(matched.entries())
+      .sort((a, b) => b[1] - a[1])
+      .map(entry => entry[0]);
+  }
+
+  function getIndustryRankMap() {
+    const industryOrder = [];
+    for (let i = WEBSITES_DATA.length - 1; i >= 0; i--) {
+      const ind = WEBSITES_DATA[i].industry;
+      if (!industryOrder.includes(ind)) industryOrder.push(ind);
+    }
+    return Object.fromEntries(industryOrder.map((ind, idx) => [ind, idx]));
+  }
+
+  function getSmartSearchResults() {
+    if (ITEM_SEARCH_INDEX.size !== WEBSITES_DATA.length) {
+      buildSearchIndex();
+    }
+
+    const rawQuery = currentSearchRaw || currentSearch;
+    const normQuery = normalizeVN(rawQuery);
+    const industryRank = currentIndustry === 'all' ? getIndustryRankMap() : null;
+
+    if (!normQuery) {
+      const baseList = WEBSITES_DATA.filter(item => {
+        if (isPitchMode && !selectedPitchIds.has(item.id)) return false;
+        if (currentIndustry !== 'all' && item.industry !== currentIndustry) return false;
+        return true;
+      });
+      baseList.sort((a, b) => {
+        const aCopied = copiedFbIds.has(String(a.id)) ? 1 : 0;
+        const bCopied = copiedFbIds.has(String(b.id)) ? 1 : 0;
+        if (bCopied !== aCopied) return bCopied - aCopied;
+        if (industryRank) return (industryRank[a.industry] ?? 999) - (industryRank[b.industry] ?? 999);
+        return 0;
+      });
+      return {
+        direct: baseList,
+        related: [],
+        metaById: new Map(),
+        detectedNiches: [],
+        unlockedIndustry: false
+      };
+    }
+
+    const tokens = normQuery.split(' ').filter(Boolean);
+    const meaningfulTokens = tokens.filter(t => t.length >= 2 && !SEARCH_STOP_WORDS.has(t));
+    const queryTokens = meaningfulTokens.length > 0 ? meaningfulTokens : tokens;
+    const detectedNiches = detectQueryNiches(normQuery, queryTokens);
+
+    const matchesLiteral = (haystack, q) => {
+      if (!haystack || !q) return false;
+      if (q.includes(' ') || q.length <= 3) {
+        return hasNormalizedPhrase(haystack, q);
+      }
+      return haystack.includes(q);
+    };
+
+    // Xây dựng bản đồ ngách liên quan (Cận ngách) từ các ngách nhận diện được
+    const relatedNicheMap = new Map();
+    detectedNiches.forEach((nKey, idx) => {
+      const cfg = SMART_NICHE_GRAPH[nKey];
+      if (!cfg || !cfg.related) return;
+      const decay = idx === 0 ? 1 : 0.78;
+      cfg.related.forEach(rel => {
+        if (detectedNiches.includes(rel.niche)) return;
+        const score = rel.weight * decay;
+        const prev = relatedNicheMap.get(rel.niche);
+        if (!prev || score > prev.score) {
+          relatedNicheMap.set(rel.niche, { score, reason: rel.reason });
+        }
+      });
+    });
+
+    const pool = WEBSITES_DATA.filter(item => {
+      if (isPitchMode && !selectedPitchIds.has(item.id)) return false;
       return true;
     });
 
-    let industryRank = null;
-    if (currentIndustry === 'all') {
-      const industryOrder = [];
-      for (let i = WEBSITES_DATA.length - 1; i >= 0; i--) {
-        const ind = WEBSITES_DATA[i].industry;
-        if (!industryOrder.includes(ind)) industryOrder.push(ind);
-      }
-      industryRank = Object.fromEntries(industryOrder.map((ind, idx) => [ind, idx]));
-    }
+    const directCandidates = [];
+    const relatedCandidates = [];
+    const metaById = new Map();
 
-    return filtered.sort((a, b) => {
+    pool.forEach(item => {
+      const idxData = ITEM_SEARCH_INDEX.get(item.id);
+      if (!idxData) return;
+
+      let directScore = 0;
+      let matchKind = '';
+      let matchedNicheLabel = '';
+
+      // Tầng 1: Khớp trực tiếp (có dấu hoặc không dấu)
+      if (matchesLiteral(idxData.nameNorm, normQuery)) {
+        directScore = 130;
+        matchKind = 'literal';
+      } else if (matchesLiteral(idxData.metaNorm, normQuery)) {
+        directScore = 105;
+        matchKind = 'literal';
+      } else if (matchesLiteral(idxData.descNorm, normQuery)) {
+        directScore = 88;
+        matchKind = 'literal';
+      }
+
+      // Khớp theo từng từ nguyên vẹn (chỉ áp dụng khi không phải cụm từ điển ngách để tránh tách từ ghép như "đồ ăn")
+      if (directScore === 0 && detectedNiches.length === 0 && queryTokens.length >= 2) {
+        const allFound = queryTokens.every(t => hasNormalizedPhrase(idxData.fullNorm, t));
+        if (allFound) {
+          directScore = 82;
+          matchKind = 'token';
+        }
+      }
+
+      // Tầng 2: Khớp cùng Ngách Ngữ Nghĩa (Semantic Niche)
+      for (let i = 0; i < detectedNiches.length; i++) {
+        const nKey = detectedNiches[i];
+        if (idxData.niches.has(nKey)) {
+          const nicheScore = i === 0 ? 74 : 62;
+          if (nicheScore > directScore) {
+            directScore = nicheScore;
+            matchKind = 'niche';
+            matchedNicheLabel = SMART_NICHE_GRAPH[nKey].label;
+          } else if (!matchedNicheLabel) {
+            matchedNicheLabel = SMART_NICHE_GRAPH[nKey].label;
+          }
+          break;
+        }
+      }
+
+      // Thưởng thêm điểm nếu cùng khớp thêm từ mô tả phong cách/địa điểm
+      if (directScore > 0) {
+        const extraTokenHits = queryTokens.filter(t => hasNormalizedPhrase(idxData.fullNorm, t)).length;
+        directScore += extraTokenHits * 4;
+        if (currentIndustry !== 'all' && item.industry === currentIndustry) {
+          directScore += 6;
+        }
+
+        const badgeText = (matchKind === 'niche' && matchedNicheLabel)
+          ? `🎯 Ngách: ${matchedNicheLabel}`
+          : '';
+        metaById.set(item.id, {
+          score: directScore,
+          badgeType: 'direct',
+          badgeText
+        });
+        directCandidates.push(item);
+        return;
+      }
+
+      // Tầng 3: Mẫu Cận Ngách / Cùng Cấu Trúc Chuyển Đổi
+      let bestRelScore = 0;
+      let bestRelReason = '';
+      idxData.niches.forEach(nKey => {
+        const relInfo = relatedNicheMap.get(nKey);
+        if (relInfo && relInfo.score > bestRelScore) {
+          bestRelScore = relInfo.score;
+          bestRelReason = relInfo.reason;
+        }
+      });
+
+      if (bestRelScore > 0) {
+        const styleHits = queryTokens.filter(t => hasNormalizedPhrase(idxData.fullNorm, t)).length;
+        const totalRelScore = Math.round(bestRelScore * 100) + styleHits * 8;
+        metaById.set(item.id, {
+          score: totalRelScore,
+          badgeType: 'related',
+          badgeText: `💡 ${bestRelReason}`
+        });
+        relatedCandidates.push(item);
+      }
+    });
+
+    const sortByScoreThenCopied = (a, b) => {
+      const sa = metaById.get(a.id)?.score || 0;
+      const sb = metaById.get(b.id)?.score || 0;
+      if (sb !== sa) return sb - sa;
       const aCopied = copiedFbIds.has(String(a.id)) ? 1 : 0;
       const bCopied = copiedFbIds.has(String(b.id)) ? 1 : 0;
-      if (bCopied !== aCopied) return bCopied - aCopied;
-      if (industryRank) {
-        return (industryRank[a.industry] ?? 999) - (industryRank[b.industry] ?? 999);
-      }
-      return 0;
-    });
+      return bCopied - aCopied;
+    };
+
+    directCandidates.sort(sortByScoreThenCopied);
+    relatedCandidates.sort(sortByScoreThenCopied);
+
+    return {
+      direct: directCandidates,
+      related: relatedCandidates.slice(0, 12),
+      metaById,
+      detectedNiches,
+      unlockedIndustry: !isPitchMode && currentIndustry !== 'all'
+    };
+  }
+
+  // LẤY DANH SÁCH WEBSITE ĐANG HIỂN THỊ (NHÓM KHỚP TRỰC TIẾP & ĐÚNG NGÁCH — DÙNG CHO COPY ALL LINK)
+  function getFilteredWebsites() {
+    return getSmartSearchResults().direct;
   }
 
   // CẬP NHẬT SỐ ĐẾM TRÊN CÁC NÚT COPY ALL LINK
@@ -4344,6 +5177,7 @@
     'noi-that-sang-trong': 'Nội thất sang trọng',
     'landing-page-oto-mercedes': 'Landing Page Ô tô',
     'du-an-thuc-te': 'Dự án thực tế',
+    'thiet-bi-giao-duc': 'Thiết Bị Giáo Dục',
     'banh-mi-quoc-te': 'Tiệm Bánh mì',
     'khach-san': 'Khách sạn & Resort',
     'trung-tam-tieng-anh-dep': 'Trung tâm Tiếng Anh',
@@ -4367,97 +5201,165 @@
     return SHORT_INDUSTRY_LABELS[item.industry] || item.industry_name || 'Mẫu Web';
   }
 
-  // RENDER CARDS GRID
+  function createWebsiteCardElement(item, matchMeta) {
+    const isSelected = selectedPitchIds.has(item.id);
+    const isCopied = copiedFbIds.has(String(item.id));
+    const card = document.createElement('div');
+    card.className = `website-card ${isSelected ? 'selected-for-pitch' : ''} ${isCopied ? 'is-fb-copied' : ''}`;
+    card.id = `card-${item.id}`;
+
+    const matchBadgeHtml = (matchMeta && matchMeta.badgeText)
+      ? `<span class="badge-match-reason ${matchMeta.badgeType}">${escapeHtml(matchMeta.badgeText)}</span>`
+      : '';
+
+    card.innerHTML = `
+      <!-- BROWSER HEADER -->
+      <div class="card-browser-bar">
+        <label class="pitch-checkbox-label" title="Tick chọn mẫu này vào gói gửi khách">
+          <input type="checkbox" class="pitch-checkbox" ${isSelected ? 'checked' : ''} onchange="toggleSelectPitch('${item.id}', event)">
+        </label>
+        <div class="browser-dots">
+          <span class="b-dot red"></span>
+          <span class="b-dot yellow"></span>
+          <span class="b-dot green"></span>
+        </div>
+        <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="browser-url-pill" title="Mở ${item.url}">
+          https://${item.domain}/
+        </a>
+        <span class="copied-tag-bar" onclick="unmarkFbCopied('${item.id}', event)" title="Đã từng copy ảnh FB — Nhấp để bỏ đánh dấu">✓ Đã copy</span>
+      </div>
+
+      <!-- THUMBNAIL WITH HOVER SCROLL -->
+      <div class="card-thumbnail-box" onclick="openLightbox('${item.id}')" title="Nhấp để xem ảnh phóng to Full-Page">
+        <img src="${item.thumb}" class="card-thumb-img" alt="${item.name}" loading="lazy">
+        <div class="thumbnail-overlay">
+          <div class="zoom-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            Xem Chi Tiết Full-Page
+          </div>
+        </div>
+      </div>
+
+      <!-- BODY -->
+      <div class="card-body">
+        <div class="card-meta-row">
+          <span class="badge-vibe">${item.vibe_name}</span>
+          ${matchBadgeHtml}
+        </div>
+
+        <h3 class="card-title" title="${item.id} — ${item.name || item.short_name}">Website ${getShortIndustryLabel(item)} - ${item.short_name}</h3>
+        <p class="card-desc">${item.desc}</p>
+
+        <!-- CARD ACTIONS: HÀNG 1 (COPY ẢNH + XEM FULL), HÀNG 2 (TRUY CẬP WEBSITE) -->
+        <div class="card-actions-grid">
+          <button class="btn-action btn-fb-image" onclick="copyDirectImageToClipboard('${item.id}', this)" title="Copy ảnh tỷ lệ chuẩn 1080x1920 (9:16) để dán Facebook/Zalo to rõ, không bị dài và thu nhỏ">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            <span class="desktop-label">Copy Ảnh FB</span>
+            <span class="mobile-label">Copy FB</span>
+          </button>
+
+          <button class="btn-action btn-view-full" onclick="openLightbox('${item.id}')" title="Xem ảnh toàn bộ website từ đầu đến chân trang">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span class="desktop-label">Xem Ảnh Full</span>
+            <span class="mobile-label">Ảnh Full</span>
+          </button>
+
+          <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="btn-action btn-open-web" title="Mở website thật trên tab mới">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            <span class="desktop-label">Truy cập Website ↗</span>
+            <span class="mobile-label">Truy cập Web ↗</span>
+          </a>
+        </div>
+
+      </div>
+    `;
+    return card;
+  }
+
+  // RENDER CARDS GRID (2 TẦNG: KHỚP ĐÚNG NGÁCH + MẪU GẦN NGÁCH GỢI Ý)
   function renderCards() {
     const grid = document.getElementById('cardsGrid');
+    const relatedWrap = document.getElementById('relatedSectionWrap');
+    const relatedGrid = document.getElementById('relatedCardsGrid');
+    const banner = document.getElementById('searchContextBanner');
+    const relatedCountPill = document.getElementById('relatedCountPill');
+    const relatedSub = document.getElementById('relatedSectionSub');
+
     grid.innerHTML = '';
+    if (relatedGrid) relatedGrid.innerHTML = '';
 
-    const filtered = getFilteredWebsites();
+    const { direct, related, metaById, detectedNiches, unlockedIndustry } = getSmartSearchResults();
 
-    document.getElementById('statFilteredCount').innerHTML = `Hiển thị: <b>${filtered.length}/${WEBSITES_DATA.length}</b>`;
+    const statEl = document.getElementById('statFilteredCount');
+    if (statEl) {
+      if (currentSearch && related.length > 0) {
+        statEl.innerHTML = `Khớp: <b>${direct.length}</b> • Gợi ý: <b>${related.length}</b>`;
+      } else {
+        statEl.innerHTML = `Hiển thị: <b>${direct.length}/${WEBSITES_DATA.length}</b>`;
+      }
+    }
     updateCopyCounters();
 
-    if (filtered.length === 0) {
+    if (banner) {
+      if (currentSearch) {
+        const nicheLabels = detectedNiches.map(k => SMART_NICHE_GRAPH[k]?.label).filter(Boolean);
+        const scopeText = unlockedIndustry
+          ? `Mở rộng tìm trên toàn bộ <b>${WEBSITES_DATA.length}</b> mẫu`
+          : `Tìm trong <b>${isPitchMode ? 'Gói gửi khách' : WEBSITES_DATA.length + ' mẫu'}</b>`;
+        const nicheNote = nicheLabels.length > 0
+          ? ` • Nhận diện ngách: <strong>${escapeHtml(nicheLabels.join(', '))}</strong>`
+          : '';
+        banner.style.display = 'flex';
+        banner.innerHTML = `
+          <span>🔍 ${scopeText}${nicheNote} — Khớp đúng: <strong>${direct.length}</strong>${related.length > 0 ? ` • Gần ngách: <strong>${related.length}</strong>` : ''}</span>
+          <button type="button" class="search-context-reset" onclick="clearSearch()">✕ Xóa tìm kiếm</button>
+        `;
+      } else {
+        banner.style.display = 'none';
+        banner.innerHTML = '';
+      }
+    }
+
+    if (direct.length === 0 && related.length === 0) {
+      if (relatedWrap) relatedWrap.style.display = 'none';
       grid.innerHTML = `
         <div style="grid-column: 1/-1; text-align: center; padding: 60px 20px; color: var(--text-dim);">
           <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom: 12px; opacity: 0.5;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           <p style="font-size: 15px; color: #fff; font-weight: 600;">Không tìm thấy mẫu phù hợp</p>
-          <p style="font-size: 13px; margin-top: 4px;">Thử thay đổi từ khóa tìm kiếm hoặc bấm chọn 'Tất Cả Danh Mục' ở sidebar.</p>
+          <p style="font-size: 13px; margin-top: 4px;">Thử chọn một ngách gợi ý ở thanh phía trên hoặc xóa bộ lọc tìm kiếm.</p>
+          ${currentSearch ? '<button type="button" class="search-context-reset" style="margin-top: 14px;" onclick="clearSearch()">Xem toàn bộ mẫu</button>' : ''}
         </div>
       `;
       return;
     }
 
-    filtered.forEach(item => {
-      const isSelected = selectedPitchIds.has(item.id);
-      const isCopied = copiedFbIds.has(String(item.id));
-      const card = document.createElement('div');
-      card.className = `website-card ${isSelected ? 'selected-for-pitch' : ''} ${isCopied ? 'is-fb-copied' : ''}`;
-      card.id = `card-${item.id}`;
-
-      card.innerHTML = `
-        <!-- BROWSER HEADER -->
-        <div class="card-browser-bar">
-          <label class="pitch-checkbox-label" title="Tick chọn mẫu này vào gói gửi khách">
-            <input type="checkbox" class="pitch-checkbox" ${isSelected ? 'checked' : ''} onchange="toggleSelectPitch('${item.id}', event)">
-          </label>
-          <div class="browser-dots">
-            <span class="b-dot red"></span>
-            <span class="b-dot yellow"></span>
-            <span class="b-dot green"></span>
-          </div>
-          <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="browser-url-pill" title="Mở ${item.url}">
-            https://${item.domain}/
-          </a>
-          <span class="copied-tag-bar" onclick="unmarkFbCopied('${item.id}', event)" title="Đã từng copy ảnh FB — Nhấp để bỏ đánh dấu">✓ Đã copy</span>
-        </div>
-
-        <!-- THUMBNAIL WITH HOVER SCROLL -->
-        <div class="card-thumbnail-box" onclick="openLightbox('${item.id}')" title="Nhấp để xem ảnh phóng to Full-Page">
-          <img src="${item.thumb}" class="card-thumb-img" alt="${item.name}" loading="lazy">
-          <div class="thumbnail-overlay">
-            <div class="zoom-pill">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-              Xem Chi Tiết Full-Page
-            </div>
-          </div>
-        </div>
-
-        <!-- BODY -->
-        <div class="card-body">
-          <div class="card-meta-row">
-            <span class="badge-vibe">${item.vibe_name}</span>
-          </div>
-
-          <h3 class="card-title" title="${item.id} — ${item.name || item.short_name}">Website ${getShortIndustryLabel(item)} - ${item.short_name}</h3>
-          <p class="card-desc">${item.desc}</p>
-
-          <!-- CARD ACTIONS: HÀNG 1 (COPY ẢNH + XEM FULL), HÀNG 2 (TRUY CẬP WEBSITE) -->
-          <div class="card-actions-grid">
-            <button class="btn-action btn-fb-image" onclick="copyDirectImageToClipboard('${item.id}', this)" title="Copy ảnh tỷ lệ chuẩn 1080x1920 (9:16) để dán Facebook/Zalo to rõ, không bị dài và thu nhỏ">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
-              <span class="desktop-label">Copy Ảnh FB</span>
-              <span class="mobile-label">Copy FB</span>
-            </button>
-
-            <button class="btn-action btn-view-full" onclick="openLightbox('${item.id}')" title="Xem ảnh toàn bộ website từ đầu đến chân trang">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              <span class="desktop-label">Xem Ảnh Full</span>
-              <span class="mobile-label">Ảnh Full</span>
-            </button>
-
-            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="btn-action btn-open-web" title="Mở website thật trên tab mới">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              <span class="desktop-label">Truy cập Website ↗</span>
-              <span class="mobile-label">Truy cập Web ↗</span>
-            </a>
-          </div>
-
+    if (direct.length === 0 && related.length > 0) {
+      grid.innerHTML = `
+        <div style="grid-column: 1/-1; text-align: center; padding: 24px 20px; background: rgba(245, 158, 11, 0.06); border: 1px dashed rgba(245, 158, 11, 0.3); border-radius: 12px; color: var(--text-muted);">
+          <p style="font-size: 14px; color: #fff; font-weight: 700;">Chưa có mẫu thuần ngành "${escapeHtml(currentSearchRaw)}"</p>
+          <p style="font-size: 12.5px; margin-top: 4px;">Hệ thống đã tự động lọc <b>${related.length} mẫu gần ngách</b> có cùng cấu trúc đặt lịch, bảng giá hoặc thu lead bên dưới để bạn tham khảo gửi khách.</p>
         </div>
       `;
+    } else {
+      direct.forEach(item => {
+        grid.appendChild(createWebsiteCardElement(item, metaById.get(item.id)));
+      });
+    }
 
-      grid.appendChild(card);
-    });
+    if (relatedWrap && relatedGrid) {
+      if (related.length > 0) {
+        relatedWrap.style.display = 'block';
+        if (relatedCountPill) relatedCountPill.textContent = `${related.length} mẫu`;
+        if (relatedSub) {
+          relatedSub.textContent = `Gợi ý thêm các mẫu cùng bố cục đặt lịch, bảng giá hoặc thu lead tương tự cho "${currentSearchRaw}".`;
+        }
+        related.forEach(item => {
+          relatedGrid.appendChild(createWebsiteCardElement(item, metaById.get(item.id)));
+        });
+      } else {
+        relatedWrap.style.display = 'none';
+      }
+    }
   }
 
   // 1. COPY FACEBOOK COMMENT TEXT
@@ -4805,9 +5707,10 @@
     if (!item) return;
     currentLightboxItem = item;
 
-    const filtered = getFilteredWebsites();
-    const pos = filtered.findIndex(w => w.id === id) + 1;
-    const indexLabel = pos > 0 ? `${pos}/${filtered.length}` : item.id;
+    const { direct, related } = getSmartSearchResults();
+    const combined = [...direct, ...related];
+    const pos = combined.findIndex(w => w.id === id) + 1;
+    const indexLabel = pos > 0 ? `${pos}/${combined.length}` : item.id;
 
     document.getElementById('lbIndex').textContent = indexLabel;
     document.getElementById('lbTitle').textContent = item.name;
@@ -4851,6 +5754,8 @@
       const sb = document.getElementById('sidebar');
       if (sb && sb.classList.contains('mobile-open')) {
         closeMobileSidebar();
+      } else if (document.activeElement && document.activeElement.id === 'searchInput' && currentSearch) {
+        clearSearch();
       }
     }
     const modal = document.getElementById('lightboxModal');

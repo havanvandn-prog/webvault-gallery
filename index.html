@@ -1597,7 +1597,11 @@
       <ul class="nav-list">
         <li class="nav-item active" onclick="setIndustry('all', this)">
           <span>Tất Cả Danh Mục</span>
-          <span class="nav-count" id="countAll">122</span>
+          <span class="nav-count" id="countAll">123</span>
+        </li>
+        <li class="nav-item" onclick="setIndustry('thuc-pham-si-b2b', this)">
+          <span>Thực Phẩm Sỉ & TMĐT B2B</span>
+          <span class="nav-count">1</span>
         </li>
         <li class="nav-item" onclick="setIndustry('thiet-bi-giao-duc', this)">
           <span>Thiết Bị Giáo Dục</span>
@@ -4169,6 +4173,26 @@
         "thumb_kb": 235.8,
         "full_kb": 1113.1,
         "fb_kb": 1057.9
+    },
+    {
+        "id": "123",
+        "name": "HSC Station — Đặt Hàng Sỉ Thực Phẩm Châu Á Tại Nhật",
+        "short_name": "HSC Station",
+        "url": "https://hscstation.com/",
+        "domain": "hscstation.com",
+        "industry": "thuc-pham-si-b2b",
+        "tag": "b2b-ecommerce",
+        "vibe": "TMĐT B2B Đặt Hàng Sỉ",
+        "vibe_name": "TMĐT B2B Đặt Hàng Sỉ",
+        "location": "Fukuoka & Chiba, Nhật Bản",
+        "desc": "Website đặt hàng sỉ thực phẩm Việt Nam & châu Á tại Nhật Bản (since 2017). Hỗ trợ tìm kiếm theo mã vạch/tên hàng, giỏ hàng đặt nhanh trực tiếp, theo dõi 452 mặt hàng tồn kho cập nhật hàng ngày theo kho Fukuoka & Chiba.",
+        "search_tags": "thuc pham si ban si thuc pham dat hang si b2b tmdt thuong mai dien tu thuc pham viet nam chau a nhat ban gio hang quet ma vach gia vi gao do kho do uong hang viet tap hoa hsc station",
+        "thumb": "Kho_Anh_Webp/hscstation_com_thumb.webp",
+        "full": "Kho_Anh_Webp/hscstation_com_full.webp",
+        "fb": "Kho_Anh_Webp/hscstation_com_fb.png",
+        "thumb_kb": 55.3,
+        "full_kb": 267.7,
+        "fb_kb": 923.4
     }
 ];
 
@@ -4309,7 +4333,8 @@
       'logistics-xnk': 'Logistics & Xuất Nhập Khẩu (Vận Tải, Kho Vận & Xuất Khẩu Quốc Tế)',
       'khach-san': 'Khách Sạn & Khu Nghỉ Dưỡng (Boutique Luxury, Di Sản 5 Sao & Resort)',
       'oto-xe-sang-lexus': 'Ô Tô Xe Sang & Lexus (Chuẩn Google Ads CRO)',
-      'gaming-gear-ban-phim-chuot': 'Thiết Bị Điện Tử — Bàn Phím, Chuột & Gaming Gear (Shop VN & Thương Hiệu Quốc Tế)'
+      'gaming-gear-ban-phim-chuot': 'Thiết Bị Điện Tử — Bàn Phím, Chuột & Gaming Gear (Shop VN & Thương Hiệu Quốc Tế)',
+      'thuc-pham-si-b2b': 'Thực Phẩm Sỉ & TMĐT B2B (Đặt Hàng Sỉ, Kho Hàng & Mã Vạch)'
     };
 
     if (currentSearch) {
@@ -4530,6 +4555,24 @@
   };
 
   const SMART_NICHE_GRAPH = {
+    'wholesale-food-b2b': {
+      label: 'Thực phẩm sỉ & TMĐT B2B',
+      industries: ['thuc-pham-si-b2b'],
+      synonyms: [
+        'thuc pham si', 'ban si', 'ban si thuc pham', 'dat hang si', 'nguon hang si',
+        'thuc pham chau a', 'thuc pham viet nam', 'hang viet tai nhat', 'tap hoa',
+        'sieu thi mini', 'b2b', 'tmdt b2b', 'kho hang', 'nhap si', 'quet ma vach',
+        'gia vi', 'do kho', 'gao', 'mi bun pho', 'hsc', 'hsc station'
+      ],
+      inferSignals: ['hsc', 'hscstation', 'thuc pham si', 'dat hang si', 'ban si thuc pham', 'hang viet tai nhat'],
+      related: [
+        { niche: 'fnb', reason: 'Đồ ăn, Thực phẩm & Ẩm thực F&B', weight: 0.90 },
+        { niche: 'retail-ecommerce', reason: 'Cấu trúc TMĐT giỏ hàng & danh mục sản phẩm', weight: 0.88 },
+        { niche: 'food-gift', reason: 'Đặc sản & Quà tặng thực phẩm', weight: 0.82 },
+        { niche: 'agri-export', reason: 'Nông sản & Thực phẩm xuất khẩu', weight: 0.80 },
+        { niche: 'manufacturing-b2b', reason: 'Kho vận, Logistics & B2B', weight: 0.74 }
+      ]
+    },
     'fnb': {
       label: 'Đồ ăn & F&B',
       industries: ['cafe-va-banh-mi', 'banh-mi-quoc-te'],
@@ -5195,7 +5238,8 @@
     'xay-dung': 'Xây dựng',
     'logistics-xnk': 'Logistics & XNK',
     'oto-xe-sang-lexus': 'Xe Sang & Lexus',
-    'gaming-gear-ban-phim-chuot': 'Bàn Phím & Chuột Gaming'
+    'gaming-gear-ban-phim-chuot': 'Bàn Phím & Chuột Gaming',
+    'thuc-pham-si-b2b': 'Thực phẩm sỉ B2B'
   };
 
   function getShortIndustryLabel(item) {

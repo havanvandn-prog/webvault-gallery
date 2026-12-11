@@ -98,7 +98,7 @@ def main():
     url = f"http://localhost:{port}/web_nhap_staging.html"
 
     print("====================================================================")
-    print("   WEBVAULT - KHO MAU WEBSITE CAO CAP (DARK ZEIT EDITION v2.0)")
+    print("   WEBVAULT - KHO MAU WEBSITE CAO CAP")
     print("====================================================================")
     print(f"[*] Thu muc web: {BASE_DIR}")
     print(f"[+] May chu Localhost dang chay tai: {url}")

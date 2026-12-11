@@ -3,7 +3,7 @@ title WebVault Runner - Kho Mau Website Cao Cap
 cd /d "%~dp0"
 
 echo ====================================================================
-echo   WebVault - Thu Vien Mau Website Cao Cap (Dark Zeit Edition)
+echo   WebVault - Thu Vien Mau Website Cao Cap
 echo   Dang khoi chay may chu cuc bo an toan...
 echo ====================================================================
 

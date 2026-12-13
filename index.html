@@ -1598,7 +1598,11 @@
       <ul class="nav-list">
         <li class="nav-item active" onclick="setIndustry('all', this)">
           <span>Tất Cả Danh Mục</span>
-          <span class="nav-count" id="countAll">123</span>
+          <span class="nav-count" id="countAll">124</span>
+        </li>
+        <li class="nav-item" onclick="setIndustry('tai-khoan-so', this)">
+          <span>Tài Khoản Số & Gói Đăng Ký</span>
+          <span class="nav-count">1</span>
         </li>
         <li class="nav-item" onclick="setIndustry('thuc-pham-si-b2b', this)">
           <span>Thực Phẩm Sỉ & TMĐT B2B</span>
@@ -4194,6 +4198,26 @@
         "thumb_kb": 55.3,
         "full_kb": 267.7,
         "fb_kb": 923.4
+    },
+    {
+        "id": "124",
+        "name": "GamsGo — Mua Tài Khoản AI, Xem Phim & Game Giá Rẻ",
+        "short_name": "GamsGo",
+        "url": "https://www.gamsgo.com/vi",
+        "domain": "gamsgo.com",
+        "industry": "tai-khoan-so",
+        "tag": "digital-marketplace",
+        "vibe": "Marketplace Tài Khoản Số • Bảng Giá Trực Quan • Chuyển Đổi Cao",
+        "vibe_name": "Marketplace Tài Khoản Số",
+        "location": "Quốc tế (Hỗ trợ Tiếng Việt / VND)",
+        "desc": "Nền tảng bán và chia sẻ gói đăng ký tài khoản số (ChatGPT, YouTube Premium, Spotify, Canva, Suno, Candy AI, game). Giao diện thẻ giá nổi bật theo từng dịch vụ, lọc nhanh theo danh mục, hiển thị bằng chứng xã hội (số người mới tham gia) và nút Mua ngay rõ ràng.",
+        "search_tags": "tai khoan so mua tai khoan ban tai khoan tai khoan ai chatgpt claude suno candy ai midjourney youtube premium netflix spotify canva duolingo disney plus goi dang ky subscription phan mem ban quyen nap game gamsgo shop tai khoan digital marketplace",
+        "thumb": "Kho_Anh_Webp/gamsgo_com_thumb.webp",
+        "full": "Kho_Anh_Webp/gamsgo_com_full.webp",
+        "fb": "Kho_Anh_Webp/gamsgo_com_fb.png",
+        "thumb_kb": 82.1,
+        "full_kb": 388.4,
+        "fb_kb": 537.9
     }
 ];
 
@@ -4335,7 +4359,8 @@
       'khach-san': 'Khách Sạn & Khu Nghỉ Dưỡng (Boutique Luxury, Di Sản 5 Sao & Resort)',
       'oto-xe-sang-lexus': 'Ô Tô Xe Sang & Lexus (Chuẩn Google Ads CRO)',
       'gaming-gear-ban-phim-chuot': 'Thiết Bị Điện Tử — Bàn Phím, Chuột & Gaming Gear (Shop VN & Thương Hiệu Quốc Tế)',
-      'thuc-pham-si-b2b': 'Thực Phẩm Sỉ & TMĐT B2B (Đặt Hàng Sỉ, Kho Hàng & Mã Vạch)'
+      'thuc-pham-si-b2b': 'Thực Phẩm Sỉ & TMĐT B2B (Đặt Hàng Sỉ, Kho Hàng & Mã Vạch)',
+      'tai-khoan-so': 'Tài Khoản Số & Gói Đăng Ký (AI, Xem Phim, Phần Mềm & Game)'
     };
 
     if (currentSearch) {
@@ -4556,6 +4581,23 @@
   };
 
   const SMART_NICHE_GRAPH = {
+    'digital-accounts-subscription': {
+      label: 'Tài khoản số & Gói đăng ký',
+      industries: ['tai-khoan-so'],
+      synonyms: [
+        'tai khoan', 'tai khoan so', 'mua tai khoan', 'ban tai khoan', 'shop tai khoan',
+        'tai khoan ai', 'chatgpt', 'claude', 'midjourney', 'suno', 'candy ai', 'perplexity',
+        'youtube premium', 'netflix', 'spotify', 'canva', 'disney', 'duolingo', 'phan mem',
+        'goi dang ky', 'subscription', 'nap game', 'gamsgo', 'ban quyen', 'digital marketplace',
+        'san pham so', 'tai khoan premium', 'gia re', 'dung chung', 'chia se goi'
+      ],
+      inferSignals: ['gamsgo', 'tai khoan so', 'mua tai khoan', 'tai khoan ai', 'candy ai', 'goi dang ky', 'subscription'],
+      related: [
+        { niche: 'retail-ecommerce', reason: 'Cấu trúc shop bán hàng & thẻ giá sản phẩm', weight: 0.88 },
+        { niche: 'gaming-gear', reason: 'Công nghệ, Game & Phần mềm số', weight: 0.80 },
+        { niche: 'telecom-internet', reason: 'Dịch vụ gói cước & đăng ký định kỳ', weight: 0.78 }
+      ]
+    },
     'wholesale-food-b2b': {
       label: 'Thực phẩm sỉ & TMĐT B2B',
       industries: ['thuc-pham-si-b2b'],
@@ -5240,7 +5282,8 @@
     'logistics-xnk': 'Logistics & XNK',
     'oto-xe-sang-lexus': 'Xe Sang & Lexus',
     'gaming-gear-ban-phim-chuot': 'Bàn Phím & Chuột Gaming',
-    'thuc-pham-si-b2b': 'Thực phẩm sỉ B2B'
+    'thuc-pham-si-b2b': 'Thực phẩm sỉ B2B',
+    'tai-khoan-so': 'Tài khoản số & Gói đăng ký'
   };
 
   function getShortIndustryLabel(item) {

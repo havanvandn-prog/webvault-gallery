@@ -196,7 +196,7 @@
 
     /* WORKSPACE SHELL + SIDEBAR TRÁI (PHƯƠNG ÁN 2) */
     .staging-workspace-shell {
-      max-width: 1440px;
+      max-width: 1488px;
       width: 100%;
       margin: 18px auto 40px;
       padding: 0 24px;
@@ -418,6 +418,7 @@
     /* MAIN CONTAINER & GRID */
     .main-container {
       width: 100%;
+      min-width: 0;
       flex: 1;
     }
 
@@ -17044,6 +17045,12 @@
   let currentLbMode = 'fit';
   let currentCustomWidth = 1360;
   const BASE_FULL_WIDTH = 1360;
+  const DEFAULT_LIGHTBOX_ZOOM_PCT = 40;
+
+  function setLightboxZoomPercent(pct) {
+    currentCustomWidth = Math.round((BASE_FULL_WIDTH * pct) / 100);
+    setLightboxMode('custom');
+  }
 
   function setLightboxMode(mode) {
     const lbBody = document.getElementById('lbBody');
@@ -17117,7 +17124,7 @@
     const modal = document.getElementById('lightboxModal');
     modal.classList.add('active');
     document.body.style.overflow = 'hidden';
-    setLightboxMode('fit');
+    setLightboxZoomPercent(DEFAULT_LIGHTBOX_ZOOM_PCT);
   }
 
   function updateLightboxContent() {
@@ -17267,7 +17274,6 @@
       currentLbIndex = 0;
     }
     updateLightboxContent();
-    setLightboxMode('fit');
   }
 
   function prevLightbox() {
@@ -17278,7 +17284,6 @@
       currentLbIndex = currentList.length - 1;
     }
     updateLightboxContent();
-    setLightboxMode('fit');
   }
 
   function closeLightbox() {

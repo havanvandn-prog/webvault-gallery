@@ -366,6 +366,21 @@
       background: rgba(1, 169, 21, 0.25);
       border-color: var(--success);
     }
+
+    /* NÚT TRẠM KIỂM DUYỆT NHÁP NỔI BẬT */
+    .btn-staging {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(217, 119, 6, 0.14));
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      color: #fbbf24;
+      box-shadow: 0 2px 12px rgba(245, 158, 11, 0.18);
+    }
+    .btn-staging:hover {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.34), rgba(217, 119, 6, 0.24));
+      border-color: #f59e0b;
+      color: #fde68a;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(245, 158, 11, 0.28);
+    }
     /* NÚT COPY ALL LINK WEBSITE ĐANG HIỂN THỊ */
     .btn-copy-all {
       background: rgba(59, 130, 246, 0.12);
@@ -1710,7 +1725,7 @@
           <span class="mobile-label">Copy Link (<span id="copyAllCountHeaderM">43</span>)</span>
         </button>
 
-        <a href="web_nhap_staging.html" class="btn btn-secondary">
+        <a href="web_nhap_staging.html" class="btn btn-staging">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
           <span class="desktop-label">Trạm Kiểm Duyệt Nháp</span>
           <span class="mobile-label">Duyệt Nháp</span>

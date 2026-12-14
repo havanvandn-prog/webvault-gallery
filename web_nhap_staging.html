@@ -961,7 +961,7 @@
       flex: 1;
       overflow-y: auto;
       overflow-x: auto;
-      padding: 20px;
+      padding: 20px 20px 84px;
       display: flex;
       justify-content: center;
       align-items: flex-start;
@@ -1009,7 +1009,7 @@
     }
 
     .lightbox-zoom-bar {
-      position: absolute;
+      position: fixed;
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%);
@@ -1022,7 +1022,7 @@
       align-items: center;
       gap: 8px;
       box-shadow: 0 12px 36px rgba(0, 0, 0, 0.7);
-      z-index: 100;
+      z-index: 1010;
       font-size: 12px;
       color: #fff;
     }
@@ -1368,20 +1368,20 @@
       <div class="lightbox-img-wrapper" id="lbImgWrapper" onclick="handleImageClick(event)">
         <img id="lbImage" src="" alt="Full preview">
       </div>
+    </div>
 
-      <div class="lightbox-zoom-bar" onclick="event.stopPropagation()">
-        <button class="zoom-btn" onclick="zoomStep(-1)">−</button>
-        <span class="zoom-level-text" id="lbZoomLevel">Fit 100%</span>
-        <button class="zoom-btn" onclick="zoomStep(1)">+</button>
-        <div style="width: 1px; height: 16px; background: rgba(255,255,255,0.15); margin: 0 2px;"></div>
-        <button class="zoom-pill-mode-btn active" id="btnModeFit" onclick="setLightboxMode('fit')">
-          ⛶ Vừa màn hình
-        </button>
-        <button class="zoom-pill-mode-btn" id="btnModeFull" onclick="setLightboxMode('full')">
-          100% Chi tiết
-        </button>
-        <span class="zoom-hint-text">💡 Ctrl + Cuộn chuột để zoom</span>
-      </div>
+    <div class="lightbox-zoom-bar" onclick="event.stopPropagation()">
+      <button class="zoom-btn" onclick="zoomStep(-1)">−</button>
+      <span class="zoom-level-text" id="lbZoomLevel">Fit 100%</span>
+      <button class="zoom-btn" onclick="zoomStep(1)">+</button>
+      <div style="width: 1px; height: 16px; background: rgba(255,255,255,0.15); margin: 0 2px;"></div>
+      <button class="zoom-pill-mode-btn active" id="btnModeFit" onclick="setLightboxMode('fit')">
+        ⛶ Vừa màn hình
+      </button>
+      <button class="zoom-pill-mode-btn" id="btnModeFull" onclick="setLightboxMode('full')">
+        100% Chi tiết
+      </button>
+      <span class="zoom-hint-text">💡 Ctrl + Cuộn chuột để zoom</span>
     </div>
   </div>
 

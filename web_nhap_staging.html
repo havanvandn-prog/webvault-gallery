@@ -811,21 +811,15 @@
       font-weight: 700;
       color: #fff;
       line-height: 1.35;
+      margin-bottom: 4px;
     }
 
     .card-desc {
-      font-size: 12px;
-      color: var(--text-muted);
-      line-height: 1.5;
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      flex: 1;
+      display: none !important;
     }
 
     .approval-toggle-btn {
-      margin-top: 6px;
+      margin-top: auto;
       padding: 8px 12px;
       border-radius: 8px;
       font-size: 12px;
@@ -17150,7 +17144,6 @@
           </div>
 
           <h3 class="card-title">${item.id.toUpperCase()}. ${item.short_name}</h3>
-          <p class="card-desc">${item.desc}</p>
 
           <button class="approval-toggle-btn ${isSelected ? 'btn-selected' : 'btn-unselected'}" onclick="toggleApproval('${item.id}')">
             ${isSelected 

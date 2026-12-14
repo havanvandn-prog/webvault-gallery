@@ -184,6 +184,241 @@
       box-shadow: 0 6px 18px rgba(1, 169, 21, 0.4);
     }
 
+    .btn-publish-vault {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      border-color: rgba(59, 130, 246, 0.55);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.32);
+    }
+    .btn-publish-vault:hover {
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.45);
+    }
+
+    /* SYNC MODAL */
+    .sync-modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 5, 8, 0.84);
+      backdrop-filter: blur(8px);
+      z-index: 300;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .sync-modal-overlay.active {
+      display: flex;
+    }
+    .sync-modal-card {
+      width: 100%;
+      max-width: 540px;
+      background: #121217;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      overflow: hidden;
+      color: var(--text-main);
+    }
+    .sync-modal-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .sync-modal-header h2 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sync-modal-close {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .sync-modal-close:hover {
+      color: #fff;
+      border-color: var(--border-hover);
+    }
+    .sync-modal-body {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      max-height: 75vh;
+      overflow-y: auto;
+    }
+    .sync-option-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.02);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sync-option-card:hover {
+      border-color: rgba(59, 130, 246, 0.45);
+      background: rgba(59, 130, 246, 0.06);
+    }
+    .sync-option-card.is-selected {
+      border-color: #3b82f6;
+      background: rgba(59, 130, 246, 0.12);
+    }
+    .sync-option-card.is-disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .sync-option-card input[type="radio"] {
+      margin-top: 3px;
+      accent-color: #3b82f6;
+      flex-shrink: 0;
+    }
+    .sync-option-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+    .sync-option-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+    .sync-check-row {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 12.5px;
+      color: var(--text-main);
+      padding: 10px 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .sync-check-row input[type="checkbox"] {
+      accent-color: #10b981;
+      width: 15px;
+      height: 15px;
+    }
+    .sync-warn-box {
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12px;
+      color: #fde68a;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .sync-warn-box.active {
+      display: flex;
+    }
+    .sync-token-box {
+      background: #0a0a0e;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .sync-token-saved-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .sync-token-badge {
+      color: #4ade80;
+      font-weight: 700;
+    }
+    .sync-link-btn {
+      background: none;
+      border: none;
+      color: #60a5fa;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: underline;
+    }
+    .sync-token-input {
+      width: 100%;
+      background: #121217;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-size: 12.5px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      outline: none;
+      font-family: monospace;
+    }
+    .sync-token-input:focus {
+      border-color: #3b82f6;
+    }
+    .sync-token-help {
+      font-size: 11.5px;
+      color: var(--text-dim);
+      line-height: 1.45;
+    }
+    .sync-token-help a {
+      color: #60a5fa;
+    }
+    .sync-status-box {
+      display: none;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      background: rgba(59, 130, 246, 0.08);
+      color: #dbeafe;
+    }
+    .sync-status-box.active {
+      display: block;
+    }
+    .sync-status-box.is-success {
+      border-color: rgba(16, 185, 129, 0.45);
+      background: rgba(16, 185, 129, 0.1);
+      color: #d1fae5;
+    }
+    .sync-status-box.is-error {
+      border-color: rgba(239, 68, 68, 0.45);
+      background: rgba(239, 68, 68, 0.1);
+      color: #fecaca;
+    }
+    .sync-modal-footer {
+      padding: 14px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .btn-publish-vault:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
     .btn-view-hub {
       background: rgba(255, 255, 255, 0.05);
       border-color: var(--border);
@@ -938,6 +1173,11 @@
           Sao Chép Danh Sách Duyệt (<span id="btnApprovedCount">0</span>)
         </button>
 
+        <button type="button" class="btn btn-publish-vault" onclick="openSyncModal()" title="Đẩy mẫu đã chọn sang Thư Viện Chính và xóa mẫu không duyệt">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+          Đồng Bộ Thư Viện
+        </button>
+
         <a href="index.html" class="btn btn-view-hub">
           Mở Thư Viện Chính WebVault ↗
         </a>
@@ -1141,6 +1381,81 @@
           100% Chi tiết
         </button>
         <span class="zoom-hint-text">💡 Ctrl + Cuộn chuột để zoom</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL ĐỒNG BỘ THƯ VIỆN QUA GITHUB ACTIONS -->
+  <div class="sync-modal-overlay" id="syncVaultModal" onclick="if(event.target===this) closeSyncModal()">
+    <div class="sync-modal-card" role="dialog" aria-modal="true" aria-labelledby="syncModalTitle">
+      <div class="sync-modal-header">
+        <h2 id="syncModalTitle">🔄 Đồng Bộ Sang Thư Viện Chính</h2>
+        <button type="button" class="sync-modal-close" onclick="closeSyncModal()" aria-label="Đóng">✕</button>
+      </div>
+
+      <div class="sync-modal-body">
+        <label class="sync-option-card is-selected" id="optCardCurrentTopic">
+          <input type="radio" name="syncScope" value="current_topic" checked onchange="updateSyncPreview()">
+          <div>
+            <div class="sync-option-title">Chỉ ngành đang xem <span id="syncScopeTopicBadge" style="color:#60a5fa;"></span></div>
+            <div class="sync-option-desc" id="syncScopeTopicDesc">
+              Đẩy <b id="syncTopicKeepCount">0</b> mẫu đã chọn của ngành này sang Thư viện chính, đồng thời xóa <b id="syncTopicDropCount">0</b> mẫu không chọn trong riêng ngành này (các ngành khác giữ nguyên).
+            </div>
+          </div>
+        </label>
+
+        <label class="sync-option-card" id="optCardAll">
+          <input type="radio" name="syncScope" value="all" onchange="updateSyncPreview()">
+          <div>
+            <div class="sync-option-title">Toàn bộ nháp</div>
+            <div class="sync-option-desc">
+              Đẩy tất cả <b id="syncAllKeepCount">0</b> mẫu đã chọn trên mọi ngành sang Thư viện chính và xóa <b id="syncAllDropCount">0</b> mẫu không chọn còn lại.
+            </div>
+          </div>
+        </label>
+
+        <div class="sync-warn-box" id="syncZeroWarnBox">
+          <span>⚠️ Bạn chưa chọn mẫu nào trong phạm vi này. Nếu tiếp tục, toàn bộ <b id="syncZeroDropCount">0</b> mẫu chưa chọn sẽ bị xóa khỏi Trạm Kiểm Duyệt.</span>
+          <label style="display:flex; align-items:center; gap:7px; cursor:pointer; font-weight:600; color:#fff;">
+            <input type="checkbox" id="syncConfirmZeroKeep" onchange="updateSyncConfirmButton()">
+            Tôi xác nhận xóa bỏ toàn bộ mẫu này (0 mẫu giữ)
+          </label>
+        </div>
+
+        <label class="sync-check-row">
+          <input type="checkbox" id="syncDeleteUnusedImages" checked>
+          <span>Tự động xóa file ảnh thừa trên kho (<b>Kho_Anh_Webp</b>)</span>
+        </label>
+
+        <div class="sync-token-box">
+          <div class="sync-token-saved-row" id="syncTokenSavedRow" style="display:none;">
+            <span class="sync-token-badge">✓ Đã kết nối GitHub Token</span>
+            <div style="display:flex; gap:12px;">
+              <button type="button" class="sync-link-btn" onclick="toggleTokenEditor(true)">Đổi token</button>
+              <button type="button" class="sync-link-btn" style="color:#f87171;" onclick="clearSavedToken()">Xóa</button>
+            </div>
+          </div>
+
+          <div id="syncTokenEditor" style="display:flex; flex-direction:column; gap:7px;">
+            <div style="display:flex; align-items:center; justify-content:space-between;">
+              <label for="syncTokenInput" style="font-size:12px; font-weight:700; color:#fff;">Mã khóa GitHub (Token)</label>
+              <a href="https://github.com/settings/tokens/new?scopes=repo,workflow&description=WebVault+Staging+Sync" target="_blank" rel="noopener noreferrer" style="font-size:11.5px; color:#60a5fa;">Tạo Token nhanh ↗</a>
+            </div>
+            <input type="password" id="syncTokenInput" class="sync-token-input" placeholder="Dán mã ghp_... hoặc github_pat_...">
+            <div class="sync-token-help">
+              Chỉ cần nhập 1 lần (lưu riêng trong trình duyệt của bạn). Token cần quyền <b>repo</b> + <b>workflow</b> (hoặc Fine-grained: <b>Actions</b> & <b>Contents</b> Read/Write).
+            </div>
+          </div>
+        </div>
+
+        <div class="sync-status-box" id="syncStatusBox"></div>
+      </div>
+
+      <div class="sync-modal-footer">
+        <button type="button" class="btn btn-view-hub" onclick="closeSyncModal()">Đóng</button>
+        <button type="button" class="btn btn-publish-vault" id="btnConfirmSync" onclick="executeVaultSync()">
+          Xác Nhận Đồng Bộ
+        </button>
       </div>
     </div>
   </div>
@@ -16754,10 +17069,13 @@
 
   function initTopicFromUrl() {
     const params = new URLSearchParams(window.location.search);
-    const indParam = params.get('industry') || params.get('topic') || 'thu-y-quoc-te';
+    const indParam = params.get('industry') || params.get('topic') || currentTopic;
     const validTopics = Array.from(document.querySelectorAll('.staging-tab-btn')).map(btn => btn.dataset.industry);
     if (indParam && validTopics.includes(indParam)) {
       currentTopic = indParam;
+    } else {
+      const firstIndustry = validTopics.find(t => t && t !== 'all');
+      currentTopic = firstIndustry || 'all';
     }
   }
 
@@ -16798,6 +17116,10 @@
     CANDIDATES.forEach(c => {
       if (approvalMap[c.id]) totalApprovedAll++;
     });
+
+    if (currentList.length === 0) {
+      grid.innerHTML = `<div style="grid-column: 1 / -1; text-align:center; padding:48px 20px; background:var(--bg-surface); border:1px dashed var(--border); border-radius:14px; color:var(--text-muted); font-size:13.5px;">🎉 Hiện chưa còn mẫu nháp nào trong mục này. Bạn có thể chuyển sang ngành khác hoặc mở <b>Thư Viện Chính WebVault</b> để xem các mẫu đã duyệt.</div>`;
+    }
 
     currentList.forEach(item => {
       const isSelected = !!approvalMap[item.id];
@@ -17428,6 +17750,333 @@
     _origRenderStaging();
     updateSidebarApprovedChips();
   };
+
+  // ==========================================================
+  // ĐỒNG BỘ QUA GITHUB ACTIONS (CÁCH 1 — ONLINE 100% TRÊN GITHUB PAGES)
+  // ==========================================================
+  const GH_OWNER = 'havanvandn-prog';
+  const GH_REPO = 'webvault-gallery';
+  const GH_WORKFLOW = 'sync-staging-to-vault.yml';
+  const GH_BRANCH = 'main';
+  const GH_TOKEN_STORAGE_KEY = 'webvault_github_pat';
+  let syncPollTimer = null;
+
+  function getSavedGhToken() {
+    try {
+      return (localStorage.getItem(GH_TOKEN_STORAGE_KEY) || '').trim();
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function saveGhToken(token) {
+    try {
+      localStorage.setItem(GH_TOKEN_STORAGE_KEY, token.trim());
+    } catch (e) {}
+  }
+
+  function clearSavedToken() {
+    try {
+      localStorage.removeItem(GH_TOKEN_STORAGE_KEY);
+    } catch (e) {}
+    const input = document.getElementById('syncTokenInput');
+    if (input) input.value = '';
+    renderTokenBoxState();
+    showToast('Đã xóa GitHub Token khỏi trình duyệt.');
+  }
+
+  function toggleTokenEditor(show) {
+    const savedRow = document.getElementById('syncTokenSavedRow');
+    const editor = document.getElementById('syncTokenEditor');
+    if (!savedRow || !editor) return;
+    if (show) {
+      savedRow.style.display = 'none';
+      editor.style.display = 'flex';
+      const input = document.getElementById('syncTokenInput');
+      if (input) input.focus();
+    } else {
+      renderTokenBoxState();
+    }
+  }
+
+  function renderTokenBoxState() {
+    const savedRow = document.getElementById('syncTokenSavedRow');
+    const editor = document.getElementById('syncTokenEditor');
+    if (!savedRow || !editor) return;
+    const hasToken = !!getSavedGhToken();
+    savedRow.style.display = hasToken ? 'flex' : 'none';
+    editor.style.display = hasToken ? 'none' : 'flex';
+  }
+
+  function openSyncModal() {
+    const modal = document.getElementById('syncVaultModal');
+    if (!modal) return;
+    if (syncPollTimer) {
+      clearInterval(syncPollTimer);
+      syncPollTimer = null;
+    }
+
+    const statusBox = document.getElementById('syncStatusBox');
+    if (statusBox) {
+      statusBox.className = 'sync-status-box';
+      statusBox.innerHTML = '';
+    }
+    const zeroCheck = document.getElementById('syncConfirmZeroKeep');
+    if (zeroCheck) zeroCheck.checked = false;
+
+    const btnConfirm = document.getElementById('btnConfirmSync');
+    if (btnConfirm) {
+      btnConfirm.disabled = false;
+      btnConfirm.textContent = 'Xác Nhận Đồng Bộ';
+    }
+
+    // Mặc định chọn "Chỉ ngành đang xem" nếu đang xem một ngành cụ thể
+    const radioCurrent = document.querySelector('input[name="syncScope"][value="current_topic"]');
+    const radioAll = document.querySelector('input[name="syncScope"][value="all"]');
+    const optCurrent = document.getElementById('optCardCurrentTopic');
+
+    if (currentTopic === 'all') {
+      if (radioCurrent) {
+        radioCurrent.checked = false;
+        radioCurrent.disabled = true;
+      }
+      if (radioAll) radioAll.checked = true;
+      if (optCurrent) optCurrent.classList.add('is-disabled');
+    } else {
+      if (radioCurrent) {
+        radioCurrent.disabled = false;
+        radioCurrent.checked = true;
+      }
+      if (radioAll) radioAll.checked = false;
+      if (optCurrent) optCurrent.classList.remove('is-disabled');
+    }
+
+    renderTokenBoxState();
+    updateSyncPreview();
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeSyncModal() {
+    const modal = document.getElementById('syncVaultModal');
+    if (modal) modal.classList.remove('active');
+    document.body.style.overflow = '';
+    if (syncPollTimer) {
+      clearInterval(syncPollTimer);
+      syncPollTimer = null;
+    }
+  }
+
+  function getSelectedSyncScope() {
+    const checked = document.querySelector('input[name="syncScope"]:checked');
+    return checked ? checked.value : 'current_topic';
+  }
+
+  function updateSyncPreview() {
+    const topicList = currentTopic === 'all' ? [] : CANDIDATES.filter(c => c.industry === currentTopic);
+    const topicKeep = topicList.filter(c => !!approvalMap[c.id]).length;
+    const topicDrop = topicList.length - topicKeep;
+
+    const allKeep = CANDIDATES.filter(c => !!approvalMap[c.id]).length;
+    const allDrop = CANDIDATES.length - allKeep;
+
+    const topicBtn = document.querySelector(`.staging-tab-btn[data-industry="${currentTopic}"] .tab-label-text`);
+    const topicLabel = topicBtn ? topicBtn.textContent.trim() : currentTopic;
+
+    const badgeEl = document.getElementById('syncScopeTopicBadge');
+    if (badgeEl) {
+      badgeEl.textContent = currentTopic === 'all' ? '(Hãy chọn 1 ngành bên trái để dùng chế độ này)' : `(${topicLabel})`;
+    }
+
+    document.getElementById('syncTopicKeepCount').textContent = topicKeep;
+    document.getElementById('syncTopicDropCount').textContent = topicDrop;
+    document.getElementById('syncAllKeepCount').textContent = allKeep;
+    document.getElementById('syncAllDropCount').textContent = allDrop;
+
+    const scope = getSelectedSyncScope();
+    document.getElementById('optCardCurrentTopic').classList.toggle('is-selected', scope === 'current_topic');
+    document.getElementById('optCardAll').classList.toggle('is-selected', scope === 'all');
+
+    const zeroBox = document.getElementById('syncZeroWarnBox');
+    const zeroCheck = document.getElementById('syncConfirmZeroKeep');
+    const activeKeep = scope === 'current_topic' ? topicKeep : allKeep;
+    const activeDrop = scope === 'current_topic' ? topicDrop : allDrop;
+    document.getElementById('syncZeroDropCount').textContent = activeDrop;
+
+    if (activeKeep === 0) {
+      zeroBox.classList.add('active');
+    } else {
+      zeroBox.classList.remove('active');
+      if (zeroCheck) zeroCheck.checked = false;
+    }
+    updateSyncConfirmButton();
+  }
+
+  function updateSyncConfirmButton() {
+    const scope = getSelectedSyncScope();
+    const list = scope === 'current_topic' && currentTopic !== 'all'
+      ? CANDIDATES.filter(c => c.industry === currentTopic)
+      : CANDIDATES;
+    const keepCount = list.filter(c => !!approvalMap[c.id]).length;
+    const zeroConfirmed = !!document.getElementById('syncConfirmZeroKeep')?.checked;
+    const btnConfirm = document.getElementById('btnConfirmSync');
+    if (btnConfirm) {
+      btnConfirm.disabled = (list.length === 0) || (keepCount === 0 && !zeroConfirmed);
+    }
+  }
+
+  function setSyncStatus(type, htmlMsg) {
+    const box = document.getElementById('syncStatusBox');
+    if (!box) return;
+    box.className = 'sync-status-box active' + (type ? ` is-${type}` : '');
+    box.innerHTML = htmlMsg;
+  }
+
+  async function executeVaultSync() {
+    const btnConfirm = document.getElementById('btnConfirmSync');
+    const inputEl = document.getElementById('syncTokenInput');
+    let token = getSavedGhToken();
+    const typedToken = inputEl ? inputEl.value.trim() : '';
+    if (typedToken) {
+      token = typedToken;
+    }
+    if (!token) {
+      setSyncStatus('error', '⚠️ Vui lòng dán <b>Mã khóa GitHub (Token)</b> trước khi đồng bộ.');
+      toggleTokenEditor(true);
+      return;
+    }
+
+    const scope = (currentTopic === 'all') ? 'all' : getSelectedSyncScope();
+    const targetIndustry = scope === 'current_topic' ? currentTopic : '';
+    const scopeCandidates = scope === 'current_topic'
+      ? CANDIDATES.filter(c => c.industry === targetIndustry)
+      : CANDIDATES;
+    const approvedIds = scopeCandidates.filter(c => !!approvalMap[c.id]).map(c => c.id);
+    const deleteUnused = !!document.getElementById('syncDeleteUnusedImages')?.checked;
+
+    if (btnConfirm) {
+      btnConfirm.disabled = true;
+      btnConfirm.textContent = 'Đang gửi lệnh...';
+    }
+    setSyncStatus('', '⏳ Đang kết nối GitHub Actions để xử lý đồng bộ...');
+
+    const dispatchTimeMs = Date.now() - 15000;
+    const apiBase = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}`;
+    const headers = {
+      'Accept': 'application/vnd.github+json',
+      'Authorization': `Bearer ${token}`,
+      'X-GitHub-Api-Version': '2022-11-28',
+      'Content-Type': 'application/json'
+    };
+
+    try {
+      const resp = await fetch(`${apiBase}/dispatches`, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify({
+          ref: GH_BRANCH,
+          inputs: {
+            approved_ids: approvedIds.join(','),
+            scope: scope,
+            industry: targetIndustry,
+            delete_unused_images: deleteUnused ? 'true' : 'false'
+          }
+        })
+      });
+
+      if (!resp.ok) {
+        let detail = '';
+        try {
+          const errJson = await resp.json();
+          detail = errJson.message || '';
+        } catch (e) {}
+        if (resp.status === 401 || resp.status === 403) {
+          throw new Error(`Token không hợp lệ hoặc thiếu quyền <b>workflow / repo</b> (HTTP ${resp.status}${detail ? ': ' + detail : ''}).`);
+        }
+        if (resp.status === 404) {
+          throw new Error(`Không tìm thấy workflow trên GitHub (HTTP 404). Hãy đảm bảo đã push file <code>.github/workflows/${GH_WORKFLOW}</code> lên nhánh <code>${GH_BRANCH}</code>.`);
+        }
+        throw new Error(`Lỗi GitHub API (HTTP ${resp.status}${detail ? ': ' + detail : ''}).`);
+      }
+
+      saveGhToken(token);
+      renderTokenBoxState();
+
+      // Dọn trạng thái tick chọn của các mẫu đã xử lý khỏi localStorage
+      scopeCandidates.forEach(c => { delete approvalMap[c.id]; });
+      try {
+        localStorage.setItem('webvault_staging_approval_v2', JSON.stringify(approvalMap));
+      } catch (e) {}
+      renderStaging();
+
+      const actionsUrl = `https://github.com/${GH_OWNER}/${GH_REPO}/actions`;
+      setSyncStatus('', `🚀 <b>Đã gửi lệnh đồng bộ thành công!</b><br>GitHub Actions đang chuyển <b>${approvedIds.length}</b> mẫu sang Thư viện chính và dọn dữ liệu thừa...<br><a href="${actionsUrl}" target="_blank" rel="noopener noreferrer" style="color:#93c5fd;">Theo dõi tiến trình trên GitHub ↗</a>`);
+
+      if (btnConfirm) btnConfirm.textContent = 'Đang chạy trên GitHub...';
+      pollSyncRunStatus(apiBase, headers, dispatchTimeMs, actionsUrl);
+    } catch (err) {
+      setSyncStatus('error', `❌ ${err.message || 'Không thể gửi lệnh đồng bộ.'}`);
+      if (btnConfirm) {
+        btnConfirm.disabled = false;
+        btnConfirm.textContent = 'Thử Lại Đồng Bộ';
+      }
+    }
+  }
+
+  function pollSyncRunStatus(apiBase, headers, dispatchTimeMs, actionsUrl) {
+    let attempts = 0;
+    const maxAttempts = 40; // ~160 giây
+    if (syncPollTimer) clearInterval(syncPollTimer);
+
+    syncPollTimer = setInterval(async () => {
+      attempts++;
+      try {
+        const res = await fetch(`${apiBase}/runs?per_page=5`, {
+          headers,
+          cache: 'no-store'
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        const runs = Array.isArray(data.workflow_runs) ? data.workflow_runs : [];
+        const matched = runs.find(r => new Date(r.created_at).getTime() >= dispatchTimeMs);
+
+        if (matched) {
+          const runLink = matched.html_url || actionsUrl;
+          if (matched.status === 'completed') {
+            clearInterval(syncPollTimer);
+            syncPollTimer = null;
+            const btnConfirm = document.getElementById('btnConfirmSync');
+            if (btnConfirm) {
+              btnConfirm.disabled = false;
+              btnConfirm.textContent = 'Xác Nhận Đồng Bộ';
+            }
+            if (matched.conclusion === 'success') {
+              setSyncStatus('success', `✅ <b>Đồng bộ hoàn tất!</b> Kho dữ liệu trên GitHub đã được cập nhật.<br>GitHub Pages cần thêm khoảng <b>15–30 giây</b> để xuất bản lại.<br><div style="display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;"><button type="button" class="btn btn-sync-hub" onclick="window.location.reload()" style="padding:6px 12px; font-size:12px;">🔄 Tải lại Trạm Kiểm Duyệt</button><a href="index.html" class="btn btn-view-hub" style="padding:6px 12px; font-size:12px;">Mở Thư Viện Chính ↗</a><a href="${runLink}" target="_blank" rel="noopener noreferrer" class="btn btn-view-hub" style="padding:6px 12px; font-size:12px;">Xem Log ↗</a></div>`);
+            } else {
+              setSyncStatus('error', `❌ Lệnh chạy trên GitHub kết thúc với trạng thái: <b>${matched.conclusion || 'failed'}</b>. <a href="${runLink}" target="_blank" rel="noopener noreferrer" style="color:#fecaca;">Xem chi tiết lỗi ↗</a>`);
+            }
+          } else {
+            setSyncStatus('', `⚙️ GitHub Actions đang chạy (trạng thái: <b>${matched.status}</b>)...<br><a href="${runLink}" target="_blank" rel="noopener noreferrer" style="color:#93c5fd;">Xem tiến trình trực tiếp ↗</a>`);
+          }
+        }
+      } catch (e) {}
+
+      if (attempts >= maxAttempts && syncPollTimer) {
+        clearInterval(syncPollTimer);
+        syncPollTimer = null;
+        setSyncStatus('', `⏳ Tác vụ vẫn đang xử lý trên GitHub. Bạn có thể kiểm tra kết quả tại <a href="${actionsUrl}" target="_blank" rel="noopener noreferrer" style="color:#93c5fd;">GitHub Actions ↗</a> rồi tải lại trang.`);
+      }
+    }, 4000);
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const syncModal = document.getElementById('syncVaultModal');
+      if (syncModal && syncModal.classList.contains('active')) {
+        closeSyncModal();
+      }
+    }
+  });
 
   document.addEventListener('DOMContentLoaded', () => {
     initTopicFromUrl();

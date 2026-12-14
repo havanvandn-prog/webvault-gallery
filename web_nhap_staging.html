@@ -1393,25 +1393,14 @@
       </div>
 
       <div class="sync-modal-body">
-        <label class="sync-option-card is-selected" id="optCardCurrentTopic">
-          <input type="radio" name="syncScope" value="current_topic" checked onchange="updateSyncPreview()">
-          <div>
-            <div class="sync-option-title">Chỉ ngành đang xem <span id="syncScopeTopicBadge" style="color:#60a5fa;"></span></div>
+        <div class="sync-option-card is-selected" id="optCardCurrentTopic" style="cursor:default;">
+          <div style="width:100%;">
+            <div class="sync-option-title">Ngành đang xem: <span id="syncScopeTopicBadge" style="color:#60a5fa;"></span></div>
             <div class="sync-option-desc" id="syncScopeTopicDesc">
-              Đẩy <b id="syncTopicKeepCount">0</b> mẫu đã chọn của ngành này sang Thư viện chính, đồng thời xóa <b id="syncTopicDropCount">0</b> mẫu không chọn trong riêng ngành này (các ngành khác giữ nguyên).
+              Đẩy <b id="syncTopicKeepCount">0</b> mẫu, xóa <b id="syncTopicDropCount">0</b> mẫu của ngành này (các ngành khác giữ nguyên).
             </div>
           </div>
-        </label>
-
-        <label class="sync-option-card" id="optCardAll">
-          <input type="radio" name="syncScope" value="all" onchange="updateSyncPreview()">
-          <div>
-            <div class="sync-option-title">Toàn bộ nháp</div>
-            <div class="sync-option-desc">
-              Đẩy tất cả <b id="syncAllKeepCount">0</b> mẫu đã chọn trên mọi ngành sang Thư viện chính và xóa <b id="syncAllDropCount">0</b> mẫu không chọn còn lại.
-            </div>
-          </div>
-        </label>
+        </div>
 
         <div class="sync-warn-box" id="syncZeroWarnBox">
           <span>⚠️ Bạn chưa chọn mẫu nào trong phạm vi này. Nếu tiếp tục, toàn bộ <b id="syncZeroDropCount">0</b> mẫu chưa chọn sẽ bị xóa khỏi Trạm Kiểm Duyệt.</span>
@@ -17866,27 +17855,6 @@
       btnConfirm.textContent = 'Xác Nhận Đồng Bộ';
     }
 
-    // Mặc định chọn "Chỉ ngành đang xem" nếu đang xem một ngành cụ thể
-    const radioCurrent = document.querySelector('input[name="syncScope"][value="current_topic"]');
-    const radioAll = document.querySelector('input[name="syncScope"][value="all"]');
-    const optCurrent = document.getElementById('optCardCurrentTopic');
-
-    if (currentTopic === 'all') {
-      if (radioCurrent) {
-        radioCurrent.checked = false;
-        radioCurrent.disabled = true;
-      }
-      if (radioAll) radioAll.checked = true;
-      if (optCurrent) optCurrent.classList.add('is-disabled');
-    } else {
-      if (radioCurrent) {
-        radioCurrent.disabled = false;
-        radioCurrent.checked = true;
-      }
-      if (radioAll) radioAll.checked = false;
-      if (optCurrent) optCurrent.classList.remove('is-disabled');
-    }
-
     renderTokenBoxState();
     updateSyncPreview();
     modal.classList.add('active');
@@ -17903,62 +17871,51 @@
     }
   }
 
-  function getSelectedSyncScope() {
-    const checked = document.querySelector('input[name="syncScope"]:checked');
-    return checked ? checked.value : 'current_topic';
-  }
-
   function updateSyncPreview() {
     const topicList = currentTopic === 'all' ? [] : CANDIDATES.filter(c => c.industry === currentTopic);
     const topicKeep = topicList.filter(c => !!approvalMap[c.id]).length;
     const topicDrop = topicList.length - topicKeep;
 
-    const allKeep = CANDIDATES.filter(c => !!approvalMap[c.id]).length;
-    const allDrop = CANDIDATES.length - allKeep;
-
     const topicBtn = document.querySelector(`.staging-tab-btn[data-industry="${currentTopic}"] .tab-label-text`);
     const topicLabel = topicBtn ? topicBtn.textContent.trim() : currentTopic;
 
     const badgeEl = document.getElementById('syncScopeTopicBadge');
-    if (badgeEl) {
-      badgeEl.textContent = currentTopic === 'all' ? '(Hãy chọn 1 ngành bên trái để dùng chế độ này)' : `(${topicLabel})`;
-    }
-
-    document.getElementById('syncTopicKeepCount').textContent = topicKeep;
-    document.getElementById('syncTopicDropCount').textContent = topicDrop;
-    document.getElementById('syncAllKeepCount').textContent = allKeep;
-    document.getElementById('syncAllDropCount').textContent = allDrop;
-
-    const scope = getSelectedSyncScope();
-    document.getElementById('optCardCurrentTopic').classList.toggle('is-selected', scope === 'current_topic');
-    document.getElementById('optCardAll').classList.toggle('is-selected', scope === 'all');
-
+    const descEl = document.getElementById('syncScopeTopicDesc');
+    const optCurrent = document.getElementById('optCardCurrentTopic');
     const zeroBox = document.getElementById('syncZeroWarnBox');
     const zeroCheck = document.getElementById('syncConfirmZeroKeep');
-    const activeKeep = scope === 'current_topic' ? topicKeep : allKeep;
-    const activeDrop = scope === 'current_topic' ? topicDrop : allDrop;
-    document.getElementById('syncZeroDropCount').textContent = activeDrop;
 
-    if (activeKeep === 0) {
-      zeroBox.classList.add('active');
+    if (currentTopic === 'all') {
+      if (badgeEl) badgeEl.textContent = 'Chưa chọn ngành cụ thể';
+      if (descEl) descEl.innerHTML = 'Vui lòng chọn <b>1 ngành cụ thể</b> ở danh sách bên trái để đồng bộ theo ngành.';
+      if (optCurrent) optCurrent.classList.add('is-disabled');
+      if (zeroBox) zeroBox.classList.remove('active');
     } else {
-      zeroBox.classList.remove('active');
-      if (zeroCheck) zeroCheck.checked = false;
+      if (badgeEl) badgeEl.textContent = topicLabel;
+      if (descEl) descEl.innerHTML = `Đẩy <b id="syncTopicKeepCount">${topicKeep}</b> mẫu, xóa <b id="syncTopicDropCount">${topicDrop}</b> mẫu của ngành này (các ngành khác giữ nguyên).`;
+      if (optCurrent) optCurrent.classList.remove('is-disabled');
+      document.getElementById('syncZeroDropCount').textContent = topicDrop;
+      if (topicKeep === 0) {
+        zeroBox.classList.add('active');
+      } else {
+        zeroBox.classList.remove('active');
+        if (zeroCheck) zeroCheck.checked = false;
+      }
     }
     updateSyncConfirmButton();
   }
 
   function updateSyncConfirmButton() {
-    const scope = getSelectedSyncScope();
-    const list = scope === 'current_topic' && currentTopic !== 'all'
-      ? CANDIDATES.filter(c => c.industry === currentTopic)
-      : CANDIDATES;
+    const btnConfirm = document.getElementById('btnConfirmSync');
+    if (!btnConfirm) return;
+    if (currentTopic === 'all') {
+      btnConfirm.disabled = true;
+      return;
+    }
+    const list = CANDIDATES.filter(c => c.industry === currentTopic);
     const keepCount = list.filter(c => !!approvalMap[c.id]).length;
     const zeroConfirmed = !!document.getElementById('syncConfirmZeroKeep')?.checked;
-    const btnConfirm = document.getElementById('btnConfirmSync');
-    if (btnConfirm) {
-      btnConfirm.disabled = (list.length === 0) || (keepCount === 0 && !zeroConfirmed);
-    }
+    btnConfirm.disabled = (list.length === 0) || (keepCount === 0 && !zeroConfirmed);
   }
 
   function setSyncStatus(type, htmlMsg) {
@@ -17969,6 +17926,10 @@
   }
 
   async function executeVaultSync() {
+    if (currentTopic === 'all') {
+      setSyncStatus('error', '⚠️ Vui lòng chọn 1 ngành cụ thể ở danh sách bên trái trước khi đồng bộ.');
+      return;
+    }
     const btnConfirm = document.getElementById('btnConfirmSync');
     const inputEl = document.getElementById('syncTokenInput');
     let token = getSavedGhToken();
@@ -17982,11 +17943,9 @@
       return;
     }
 
-    const scope = (currentTopic === 'all') ? 'all' : getSelectedSyncScope();
-    const targetIndustry = scope === 'current_topic' ? currentTopic : '';
-    const scopeCandidates = scope === 'current_topic'
-      ? CANDIDATES.filter(c => c.industry === targetIndustry)
-      : CANDIDATES;
+    const scope = 'current_topic';
+    const targetIndustry = currentTopic;
+    const scopeCandidates = CANDIDATES.filter(c => c.industry === targetIndustry);
     const approvedIds = scopeCandidates.filter(c => !!approvalMap[c.id]).map(c => c.id);
     const deleteUnused = !!document.getElementById('syncDeleteUnusedImages')?.checked;
 

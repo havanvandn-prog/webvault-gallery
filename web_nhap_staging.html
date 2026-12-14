@@ -17368,18 +17368,20 @@
   }
 
   // LIGHTBOX MODAL
+  // Thang đo zoom đồng bộ chuẩn xác: 20 - 40 - 60 - 80 - 100%
+  const ZOOM_LEVELS = [20, 40, 60, 80, 100];
   let currentLbIndex = 0;
   let currentLbMode = 'fit';
+  let currentZoomPct = 40;
   let currentCustomWidth = 1360;
   const BASE_FULL_WIDTH = 1360;
   const DEFAULT_LIGHTBOX_ZOOM_PCT = 40;
 
   function setLightboxZoomPercent(pct) {
-    currentCustomWidth = Math.round((BASE_FULL_WIDTH * pct) / 100);
-    setLightboxMode('custom');
+    setLightboxMode('custom', pct);
   }
 
-  function setLightboxMode(mode) {
+  function setLightboxMode(mode, targetPct) {
     const lbBody = document.getElementById('lbBody');
     const wrapper = document.getElementById('lbImgWrapper');
     const levelText = document.getElementById('lbZoomLevel');
@@ -17391,6 +17393,8 @@
     lbBody.className = `lightbox-body mode-${mode}`;
 
     if (mode === 'fit') {
+      currentZoomPct = 100;
+      currentCustomWidth = BASE_FULL_WIDTH;
       wrapper.style.width = '';
       wrapper.style.maxWidth = '';
       if (levelText) levelText.textContent = 'Fit 100%';
@@ -17399,6 +17403,7 @@
       lbBody.scrollTop = 0;
       lbBody.scrollLeft = 0;
     } else if (mode === 'full') {
+      currentZoomPct = 100;
       currentCustomWidth = BASE_FULL_WIDTH;
       wrapper.style.width = '100%';
       wrapper.style.maxWidth = '1360px';
@@ -17406,12 +17411,18 @@
       if (fitBtn) fitBtn.classList.remove('active');
       if (fullBtn) fullBtn.classList.add('active');
     } else if (mode === 'custom') {
+      if (targetPct !== undefined) {
+        currentZoomPct = targetPct;
+      }
+      currentCustomWidth = Math.round((BASE_FULL_WIDTH * currentZoomPct) / 100);
       wrapper.style.maxWidth = 'none';
       wrapper.style.width = `${currentCustomWidth}px`;
-      const pct = Math.round((currentCustomWidth / BASE_FULL_WIDTH) * 100);
-      if (levelText) levelText.textContent = `${pct}%`;
+      if (levelText) levelText.textContent = `${currentZoomPct}%`;
       if (fitBtn) fitBtn.classList.remove('active');
-      if (fullBtn) fullBtn.classList.remove('active');
+      if (fullBtn) {
+        if (currentZoomPct === 100) fullBtn.classList.add('active');
+        else fullBtn.classList.remove('active');
+      }
     }
   }
 
@@ -17427,18 +17438,45 @@
   }
 
   function zoomStep(delta) {
+    let currentIndex;
     if (currentLbMode === 'fit') {
-      currentCustomWidth = BASE_FULL_WIDTH;
+      if (delta < 0) {
+        setLightboxMode('custom', 80);
+        return;
+      } else {
+        setLightboxMode('full');
+        return;
+      }
+    } else if (currentLbMode === 'full') {
+      currentIndex = ZOOM_LEVELS.indexOf(100);
+    } else {
+      currentIndex = ZOOM_LEVELS.indexOf(currentZoomPct);
+      if (currentIndex === -1) {
+        if (delta > 0) {
+          currentIndex = ZOOM_LEVELS.findIndex(lvl => lvl > currentZoomPct);
+          if (currentIndex === -1) currentIndex = ZOOM_LEVELS.length - 1;
+        } else {
+          for (let i = ZOOM_LEVELS.length - 1; i >= 0; i--) {
+            if (ZOOM_LEVELS[i] < currentZoomPct) {
+              currentIndex = i;
+              break;
+            }
+          }
+          if (currentIndex === -1) currentIndex = 0;
+        }
+      }
     }
-    const step = 200;
-    let newWidth = currentCustomWidth + (delta * step);
-    if (newWidth < 450) {
-      setLightboxMode('fit');
+
+    let newIndex = currentIndex + delta;
+    if (newIndex < 0) {
+      newIndex = 0;
+    }
+    if (newIndex >= ZOOM_LEVELS.length - 1) {
+      setLightboxMode('full');
       return;
     }
-    if (newWidth > 3600) newWidth = 3600;
-    currentCustomWidth = newWidth;
-    setLightboxMode('custom');
+
+    setLightboxMode('custom', ZOOM_LEVELS[newIndex]);
   }
 
   function openLightbox(id) {

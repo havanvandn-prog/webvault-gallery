@@ -505,7 +505,7 @@
       width: 100%;
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      justify-content: flex-start;
       gap: 8px;
       padding: 8px 10px;
       border-radius: 9px;
@@ -534,19 +534,27 @@
     .tab-label-wrap {
       display: flex;
       align-items: center;
+      justify-content: flex-start;
       gap: 7px;
       min-width: 0;
       flex: 1;
+      text-align: left;
     }
     .tab-label-text {
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
+      text-align: left;
     }
     .tab-right-meta {
       display: inline-flex;
       align-items: center;
       gap: 4px;
+      flex-shrink: 0;
+      margin-left: auto;
+    }
+    .staging-tab-btn > .tab-badge {
+      margin-left: auto;
       flex-shrink: 0;
     }
     .tag-new-dot {

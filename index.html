@@ -824,7 +824,7 @@
       grid-template-columns: 1fr 1fr;
       gap: 8px;
       margin-top: auto;
-      margin-bottom: 8px;
+      margin-bottom: 0;
     }
 
     .btn-action {
@@ -871,9 +871,8 @@
       color: #fff;
     }
 
-    /* HÀNG 2: NÚT TRUY CẬP WEBSITE - Màu xanh nổi bật như nút Copy Comment cũ (#1877f2), chiếm trọn 2 cột */
+    /* HÀNG 1 CỘT 2: NÚT TRUY CẬP WEBSITE - Màu xanh nổi bật (#1877f2) */
     .btn-open-web {
-      grid-column: span 2;
       background: #1877f2;
       color: #fff;
       box-shadow: 0 4px 12px rgba(24, 119, 242, 0.3);
@@ -5889,7 +5888,7 @@
         <h3 class="card-title" title="${item.id} — ${item.name || item.short_name}">Website ${getShortIndustryLabel(item)} - ${item.short_name}</h3>
         <p class="card-desc">${item.desc}</p>
 
-        <!-- CARD ACTIONS: HÀNG 1 (COPY ẢNH + XEM FULL), HÀNG 2 (TRUY CẬP WEBSITE) -->
+        <!-- CARD ACTIONS: 1 HÀNG 2 CỘT (COPY ẢNH FB + TRUY CẬP WEBSITE) -->
         <div class="card-actions-grid">
           <button class="btn-action btn-fb-image" onclick="copyDirectImageToClipboard('${item.id}', this)" title="Copy ảnh tỷ lệ chuẩn 1080x1920 (9:16) để dán Facebook/Zalo to rõ, không bị dài và thu nhỏ">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
@@ -5897,16 +5896,10 @@
             <span class="mobile-label">Copy FB</span>
           </button>
 
-          <button class="btn-action btn-view-full" onclick="openLightbox('${item.id}')" title="Xem ảnh toàn bộ website từ đầu đến chân trang">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            <span class="desktop-label">Xem Ảnh Full</span>
-            <span class="mobile-label">Ảnh Full</span>
-          </button>
-
           <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="btn-action btn-open-web" title="Mở website thật trên tab mới">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-            <span class="desktop-label">Truy cập Website ↗</span>
-            <span class="mobile-label">Truy cập Web ↗</span>
+            <span class="desktop-label">Truy cập Website</span>
+            <span class="mobile-label">Truy cập Web</span>
           </a>
         </div>
 

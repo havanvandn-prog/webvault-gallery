@@ -457,6 +457,9 @@
       color: var(--text-muted);
       margin-top: 2px;
     }
+    .hero-title-group p:empty {
+      display: none;
+    }
 
     .stats-badge-group {
       display: flex;
@@ -1751,7 +1754,7 @@
     <div class="hero-strip">
       <div class="hero-title-group">
         <h2 id="viewHeading">Tất Cả Mẫu Tuyển Chọn (23 Website)</h2>
-        <p id="viewSubheading">Ảnh WebP 2 tầng siêu nhẹ • Tự động cuộn khi rê chuột • Sẵn sàng gửi khách hàng</p>
+        <p id="viewSubheading"></p>
       </div>
 
       <div class="stats-badge-group">
@@ -4512,7 +4515,7 @@
       : WEBSITES_DATA.filter(w => w.industry === currentIndustry).length;
 
     headingEl.textContent = `${indName} (${totalCount} Website)`;
-    subHeadingEl.textContent = 'Ảnh WebP 2 tầng siêu nhẹ • Tự động cuộn khi rê chuột • Sẵn sàng gửi khách hàng';
+    subHeadingEl.textContent = '';
   }
 
   let currentSearchRaw = '';

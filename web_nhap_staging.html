@@ -100,23 +100,21 @@
     }
 
     .brand-logo-link {
-      width: 44px;
-      height: 44px;
-      background: transparent;
-      border-radius: 10px;
+      width: 34px;
+      height: 34px;
+      background: linear-gradient(135deg, #ff3b30, #ff6b5b);
+      border-radius: 8px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      font-weight: 900;
+      color: #fff;
+      font-size: 16px;
+      letter-spacing: -0.5px;
       text-decoration: none;
       flex-shrink: 0;
-      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(255, 59, 48, 0.25);
       transition: transform 0.15s ease;
-    }
-    .brand-logo-link img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      display: block;
     }
 
     .brand-logo-link:hover {
@@ -186,241 +184,6 @@
       box-shadow: 0 6px 18px rgba(1, 169, 21, 0.4);
     }
 
-    .btn-publish-vault {
-      background: linear-gradient(135deg, #2563eb, #1d4ed8);
-      border-color: rgba(59, 130, 246, 0.55);
-      color: #fff;
-      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.32);
-    }
-    .btn-publish-vault:hover {
-      background: linear-gradient(135deg, #3b82f6, #2563eb);
-      transform: translateY(-1px);
-      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.45);
-    }
-
-    /* SYNC MODAL */
-    .sync-modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(5, 5, 8, 0.84);
-      backdrop-filter: blur(8px);
-      z-index: 300;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-    .sync-modal-overlay.active {
-      display: flex;
-    }
-    .sync-modal-card {
-      width: 100%;
-      max-width: 540px;
-      background: #121217;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 16px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
-      overflow: hidden;
-      color: var(--text-main);
-    }
-    .sync-modal-header {
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .sync-modal-header h2 {
-      font-size: 16px;
-      font-weight: 800;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .sync-modal-close {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 14px;
-    }
-    .sync-modal-close:hover {
-      color: #fff;
-      border-color: var(--border-hover);
-    }
-    .sync-modal-body {
-      padding: 18px 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      max-height: 75vh;
-      overflow-y: auto;
-    }
-    .sync-option-card {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.02);
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .sync-option-card:hover {
-      border-color: rgba(59, 130, 246, 0.45);
-      background: rgba(59, 130, 246, 0.06);
-    }
-    .sync-option-card.is-selected {
-      border-color: #3b82f6;
-      background: rgba(59, 130, 246, 0.12);
-    }
-    .sync-option-card.is-disabled {
-      opacity: 0.45;
-      cursor: not-allowed;
-    }
-    .sync-option-card input[type="radio"] {
-      margin-top: 3px;
-      accent-color: #3b82f6;
-      flex-shrink: 0;
-    }
-    .sync-option-title {
-      font-size: 13px;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 3px;
-    }
-    .sync-option-desc {
-      font-size: 12px;
-      color: var(--text-muted);
-      line-height: 1.45;
-    }
-    .sync-check-row {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      font-size: 12.5px;
-      color: var(--text-main);
-      padding: 10px 12px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      cursor: pointer;
-    }
-    .sync-check-row input[type="checkbox"] {
-      accent-color: #10b981;
-      width: 15px;
-      height: 15px;
-    }
-    .sync-warn-box {
-      background: rgba(245, 158, 11, 0.1);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      border-radius: 10px;
-      padding: 10px 12px;
-      font-size: 12px;
-      color: #fde68a;
-      display: none;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .sync-warn-box.active {
-      display: flex;
-    }
-    .sync-token-box {
-      background: #0a0a0e;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .sync-token-saved-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 12px;
-    }
-    .sync-token-badge {
-      color: #4ade80;
-      font-weight: 700;
-    }
-    .sync-link-btn {
-      background: none;
-      border: none;
-      color: #60a5fa;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      padding: 0;
-      text-decoration: underline;
-    }
-    .sync-token-input {
-      width: 100%;
-      background: #121217;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #fff;
-      font-size: 12.5px;
-      padding: 9px 11px;
-      border-radius: 8px;
-      outline: none;
-      font-family: monospace;
-    }
-    .sync-token-input:focus {
-      border-color: #3b82f6;
-    }
-    .sync-token-help {
-      font-size: 11.5px;
-      color: var(--text-dim);
-      line-height: 1.45;
-    }
-    .sync-token-help a {
-      color: #60a5fa;
-    }
-    .sync-status-box {
-      display: none;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 12.5px;
-      line-height: 1.5;
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      background: rgba(59, 130, 246, 0.08);
-      color: #dbeafe;
-    }
-    .sync-status-box.active {
-      display: block;
-    }
-    .sync-status-box.is-success {
-      border-color: rgba(16, 185, 129, 0.45);
-      background: rgba(16, 185, 129, 0.1);
-      color: #d1fae5;
-    }
-    .sync-status-box.is-error {
-      border-color: rgba(239, 68, 68, 0.45);
-      background: rgba(239, 68, 68, 0.1);
-      color: #fecaca;
-    }
-    .sync-modal-footer {
-      padding: 14px 20px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      gap: 10px;
-      background: rgba(255, 255, 255, 0.02);
-    }
-    .btn-publish-vault:disabled {
-      opacity: 0.55;
-      cursor: not-allowed;
-      transform: none;
-    }
-
     .btn-view-hub {
       background: rgba(255, 255, 255, 0.05);
       border-color: var(--border);
@@ -433,7 +196,7 @@
 
     /* WORKSPACE SHELL + SIDEBAR TRÁI (PHƯƠNG ÁN 2) */
     .staging-workspace-shell {
-      max-width: 1488px;
+      max-width: 1440px;
       width: 100%;
       margin: 18px auto 40px;
       padding: 0 24px;
@@ -507,7 +270,7 @@
       width: 100%;
       display: flex;
       align-items: center;
-      justify-content: flex-start;
+      justify-content: space-between;
       gap: 8px;
       padding: 8px 10px;
       border-radius: 9px;
@@ -536,27 +299,19 @@
     .tab-label-wrap {
       display: flex;
       align-items: center;
-      justify-content: flex-start;
       gap: 7px;
       min-width: 0;
       flex: 1;
-      text-align: left;
     }
     .tab-label-text {
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
-      text-align: left;
     }
     .tab-right-meta {
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      flex-shrink: 0;
-      margin-left: auto;
-    }
-    .staging-tab-btn > .tab-badge {
-      margin-left: auto;
       flex-shrink: 0;
     }
     .tag-new-dot {
@@ -663,7 +418,6 @@
     /* MAIN CONTAINER & GRID */
     .main-container {
       width: 100%;
-      min-width: 0;
       flex: 1;
     }
 
@@ -821,15 +575,21 @@
       font-weight: 700;
       color: #fff;
       line-height: 1.35;
-      margin-bottom: 4px;
     }
 
     .card-desc {
-      display: none !important;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
     }
 
     .approval-toggle-btn {
-      margin-top: auto;
+      margin-top: 6px;
       padding: 8px 12px;
       border-radius: 8px;
       font-size: 12px;
@@ -965,7 +725,7 @@
       flex: 1;
       overflow-y: auto;
       overflow-x: auto;
-      padding: 20px 20px 84px;
+      padding: 20px;
       display: flex;
       justify-content: center;
       align-items: flex-start;
@@ -1013,7 +773,7 @@
     }
 
     .lightbox-zoom-bar {
-      position: fixed;
+      position: absolute;
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%);
@@ -1026,7 +786,7 @@
       align-items: center;
       gap: 8px;
       box-shadow: 0 12px 36px rgba(0, 0, 0, 0.7);
-      z-index: 1010;
+      z-index: 100;
       font-size: 12px;
       color: #fff;
     }
@@ -1159,10 +919,12 @@
   <header class="staging-header">
     <div class="staging-header-inner">
       <div class="staging-brand">
-        <a href="index.html" class="brand-logo-link" title="Quay lại Thư Viện Chính WebVault" aria-label="Quay lại Thư Viện Chính WebVault">
-          <img src="logo-webvault.png?v=3" alt="Thư viện Website">
-        </a>
+        <a href="index.html" class="brand-logo-link" title="Quay lại Thư Viện Chính WebVault" aria-label="Quay lại Thư Viện Chính WebVault">W</a>
         <span class="staging-badge">Kiểm Duyệt Nháp</span>
+        <div class="staging-title">
+          <h1>Trạm Thẩm Định Mẫu Website Đa Ngành</h1>
+          <p>Lưu trữ các chủ đề nghiên cứu chờ duyệt — Bấm chọn để nạp vào WebVault</p>
+        </div>
       </div>
 
       <div class="staging-actions">
@@ -1173,11 +935,6 @@
         <button class="btn btn-sync-hub" onclick="saveApprovalSelection()">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
           Sao Chép Danh Sách Duyệt (<span id="btnApprovedCount">0</span>)
-        </button>
-
-        <button type="button" class="btn btn-publish-vault" onclick="openSyncModal()" title="Đẩy mẫu đã chọn sang Thư Viện Chính và xóa mẫu không duyệt">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
-          Đồng Bộ Thư Viện
         </button>
 
         <a href="index.html" class="btn btn-view-hub">
@@ -1191,22 +948,26 @@
   <div class="staging-workspace-shell" id="stagingShell">
     <aside class="staging-tabs-bar" aria-label="Danh sách ngành hàng">
       <div class="sidebar-head">
-        <span>Danh Sách Ngành (<span id="sidebarTotalTopics">32</span>)</span>
+        <span>Danh Sách Ngành (<span id="sidebarTotalTopics">33</span>)</span>
         <span class="sidebar-head-note">Mới nhất ở trên</span>
       </div>
       <input type="text" class="sidebar-search-input" id="sidebarTopicSearch" placeholder="🔍 Tìm nhanh ngành..." oninput="filterSidebarTopics()">
       <div class="staging-tabs-container" id="stagingTabsContainer">
       <button class="staging-tab-btn" data-industry="all" onclick="filterStagingTopic('all')">
-        <span>⚡</span> Tất Cả Nháp <span class="tab-badge" id="badgeAll">615</span>
+        <span>⚡</span> Tất Cả Nháp <span class="tab-badge" id="badgeAll">585</span>
       </button>
       <button class="staging-tab-btn active" data-industry="thu-y-quoc-te" onclick="filterStagingTopic('thu-y-quoc-te')">
         <span>🌍</span> Thú Y Quốc Tế (Mới) <span class="tab-badge" id="badgeThuYQuocTe">20</span>
       </button>
-      <button class="staging-tab-btn" data-industry="thu-y-tone-cam" onclick="filterStagingTopic('thu-y-tone-cam')">
-        <span>🍊</span> Website Thú Y (Tone Cam) <span class="tab-badge" id="badgeThuYToneCam">30</span>
+
+      <button class="staging-tab-btn" data-industry="dat-do-an" onclick="filterStagingTopic('dat-do-an')">
+        <span>🍔</span> Website Đặt Đồ Ăn <span class="tab-badge" id="badgeDatDoAn">30</span>
       </button>
       <button class="staging-tab-btn" data-industry="bat-dong-san-du-an" onclick="filterStagingTopic('bat-dong-san-du-an')">
         <span>🏙️</span> BĐS Dự Án <span class="tab-badge" id="badgeBdsDuAn">20</span>
+      </button>
+      <button class="staging-tab-btn" data-industry="phan-mem-saas" onclick="filterStagingTopic('phan-mem-saas')">
+        <span>🚀</span> Phần Mềm & SaaS <span class="tab-badge" id="badgeSaas">20</span>
       </button>
       <button class="staging-tab-btn" data-industry="doanh-nghiep-b2b" onclick="filterStagingTopic('doanh-nghiep-b2b')">
         <span>🏢</span> Doanh Nghiệp B2B <span class="tab-badge" id="badgeB2b">20</span>
@@ -1303,6 +1064,9 @@
       <!-- COUNTER STRIP -->
       <div class="counter-strip">
         <div class="counter-left-wrap">
+          <button type="button" class="btn-toggle-sidebar" id="btnToggleSidebar" onclick="toggleStagingSidebar()">
+            ☰ Ẩn danh sách ngành
+          </button>
           <div class="counter-text">
             Chủ đề đang xem: <b id="statTopicName" style="color:#fff;">Landing Page Lắp Đặt Mạng Internet & FPT (1-Page Chuẩn Chuyển Đổi Google Ads)</b> • Đang chọn <b id="statApproved">0</b> / <span id="statTotalTopic">20</span> mẫu
           </div>
@@ -1361,83 +1125,19 @@
       <div class="lightbox-img-wrapper" id="lbImgWrapper" onclick="handleImageClick(event)">
         <img id="lbImage" src="" alt="Full preview">
       </div>
-    </div>
 
-    <div class="lightbox-zoom-bar" onclick="event.stopPropagation()">
-      <button class="zoom-btn" onclick="zoomStep(-1)">−</button>
-      <span class="zoom-level-text" id="lbZoomLevel">Fit 100%</span>
-      <button class="zoom-btn" onclick="zoomStep(1)">+</button>
-      <div style="width: 1px; height: 16px; background: rgba(255,255,255,0.15); margin: 0 2px;"></div>
-      <button class="zoom-pill-mode-btn active" id="btnModeFit" onclick="setLightboxMode('fit')">
-        ⛶ Vừa màn hình
-      </button>
-      <button class="zoom-pill-mode-btn" id="btnModeFull" onclick="setLightboxMode('full')">
-        100% Chi tiết
-      </button>
-      <span class="zoom-hint-text">💡 Ctrl + Cuộn chuột để zoom</span>
-    </div>
-  </div>
-
-  <!-- MODAL ĐỒNG BỘ THƯ VIỆN QUA GITHUB ACTIONS -->
-  <div class="sync-modal-overlay" id="syncVaultModal" onclick="if(event.target===this) closeSyncModal()">
-    <div class="sync-modal-card" role="dialog" aria-modal="true" aria-labelledby="syncModalTitle">
-      <div class="sync-modal-header">
-        <h2 id="syncModalTitle">🔄 Đồng Bộ Sang Thư Viện Chính</h2>
-        <button type="button" class="sync-modal-close" onclick="closeSyncModal()" aria-label="Đóng">✕</button>
-      </div>
-
-      <div class="sync-modal-body">
-        <div class="sync-option-card is-selected" id="optCardCurrentTopic" style="cursor:default;">
-          <div style="width:100%;">
-            <div class="sync-option-title">Ngành đang xem: <span id="syncScopeTopicBadge" style="color:#60a5fa;"></span></div>
-            <div class="sync-option-desc" id="syncScopeTopicDesc">
-              Đẩy <b id="syncTopicKeepCount">0</b> mẫu, xóa <b id="syncTopicDropCount">0</b> mẫu của ngành này (các ngành khác giữ nguyên).
-            </div>
-          </div>
-        </div>
-
-        <div class="sync-warn-box" id="syncZeroWarnBox">
-          <span>⚠️ Bạn chưa chọn mẫu nào trong phạm vi này. Nếu tiếp tục, toàn bộ <b id="syncZeroDropCount">0</b> mẫu chưa chọn sẽ bị xóa khỏi Trạm Kiểm Duyệt.</span>
-          <label style="display:flex; align-items:center; gap:7px; cursor:pointer; font-weight:600; color:#fff;">
-            <input type="checkbox" id="syncConfirmZeroKeep" onchange="updateSyncConfirmButton()">
-            Tôi xác nhận xóa bỏ toàn bộ mẫu này (0 mẫu giữ)
-          </label>
-        </div>
-
-        <label class="sync-check-row">
-          <input type="checkbox" id="syncDeleteUnusedImages" checked>
-          <span>Tự động xóa file ảnh thừa trên kho (<b>Kho_Anh_Webp</b>)</span>
-        </label>
-
-        <div class="sync-token-box">
-          <div class="sync-token-saved-row" id="syncTokenSavedRow" style="display:none;">
-            <span class="sync-token-badge">✓ Đã kết nối GitHub Token</span>
-            <div style="display:flex; gap:12px;">
-              <button type="button" class="sync-link-btn" onclick="toggleTokenEditor(true)">Đổi token</button>
-              <button type="button" class="sync-link-btn" style="color:#f87171;" onclick="clearSavedToken()">Xóa</button>
-            </div>
-          </div>
-
-          <div id="syncTokenEditor" style="display:flex; flex-direction:column; gap:7px;">
-            <div style="display:flex; align-items:center; justify-content:space-between;">
-              <label for="syncTokenInput" style="font-size:12px; font-weight:700; color:#fff;">Mã khóa GitHub (Token)</label>
-              <a href="https://github.com/settings/tokens/new?scopes=repo,workflow&description=WebVault+Staging+Sync" target="_blank" rel="noopener noreferrer" style="font-size:11.5px; color:#60a5fa;">Tạo Token nhanh ↗</a>
-            </div>
-            <input type="password" id="syncTokenInput" class="sync-token-input" placeholder="Dán mã ghp_... hoặc github_pat_...">
-            <div class="sync-token-help">
-              Chỉ cần nhập 1 lần (lưu riêng trong trình duyệt của bạn). Token cần quyền <b>repo</b> + <b>workflow</b> (hoặc Fine-grained: <b>Actions</b> & <b>Contents</b> Read/Write).
-            </div>
-          </div>
-        </div>
-
-        <div class="sync-status-box" id="syncStatusBox"></div>
-      </div>
-
-      <div class="sync-modal-footer">
-        <button type="button" class="btn btn-view-hub" onclick="closeSyncModal()">Đóng</button>
-        <button type="button" class="btn btn-publish-vault" id="btnConfirmSync" onclick="executeVaultSync()">
-          Xác Nhận Đồng Bộ
+      <div class="lightbox-zoom-bar" onclick="event.stopPropagation()">
+        <button class="zoom-btn" onclick="zoomStep(-1)">−</button>
+        <span class="zoom-level-text" id="lbZoomLevel">Fit 100%</span>
+        <button class="zoom-btn" onclick="zoomStep(1)">+</button>
+        <div style="width: 1px; height: 16px; background: rgba(255,255,255,0.15); margin: 0 2px;"></div>
+        <button class="zoom-pill-mode-btn active" id="btnModeFit" onclick="setLightboxMode('fit')">
+          ⛶ Vừa màn hình
         </button>
+        <button class="zoom-pill-mode-btn" id="btnModeFull" onclick="setLightboxMode('full')">
+          100% Chi tiết
+        </button>
+        <span class="zoom-hint-text">💡 Ctrl + Cuộn chuột để zoom</span>
       </div>
     </div>
   </div>
@@ -1988,846 +1688,6 @@
     "fb_kb": 639.4,
     "size_mb": "0.53 MB",
     "id": "tyqt20"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_pet5h",
-    "name": "Pet5H (FiveVet) — Dịch Vụ Khám Chữa Bệnh Thú Cưng Tại Nhà",
-    "short_name": "Pet5H FiveVet",
-    "url": "https://pet5h.vn/",
-    "domain": "pet5h.vn",
-    "category": "Home Vet Service VN",
-    "category_vn": "Thú Y Tại Nhà — Việt Nam",
-    "tag": "vn-phong-kham-thu-y",
-    "vibe": "🍊 Tone Cam Nổi Bật • Khám Tại Nhà • Bố Cục Gọn • CTA Đặt Lịch Nhanh",
-    "location": "Việt Nam",
-    "desc": "Mô hình dịch vụ bác sĩ thú y thăm khám tại nhà tiện lợi, giao diện gọn gàng tập trung vào nhu cầu đặt lịch nhanh và tư vấn trực tuyến.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5801, 410.2 KB)",
-    "image": "Anh_Chup_Website/tyc_pet5h.png",
-    "thumb": "Kho_Anh_Webp/tyc_pet5h_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_pet5h_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_pet5h_fb.png",
-    "orange_pct": 10.57,
-    "thumb_kb": 93.5,
-    "full_kb": 410.2,
-    "fb_kb": 1011.0,
-    "size_mb": "2.5 MB",
-    "id": "tyc01"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_anipet",
-    "name": "Bệnh Viện Thú Y AniPet — Cấp Cứu 24/7 & Điều Trị Nội Trú Thủ Đức",
-    "short_name": "Bệnh Viện Thú Y AniPet",
-    "url": "https://benhvienthuyanipet.com/",
-    "domain": "benhvienthuyanipet.com",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "🍊 Tone Cam Nổi Bật • Hiện Đại • Cấp Cứu 24/7 • Chăm Sóc Toàn Diện",
-    "location": "TP. Thủ Đức (VN)",
-    "desc": "Trung tâm y tế thú cưng quy mô lớn khu vực TP. Thủ Đức, trình bày rõ dịch vụ cấp cứu 24/7, phẫu thuật và lưu trú điều trị.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x4771, 291.5 KB)",
-    "image": "Anh_Chup_Website/tyc_anipet.png",
-    "thumb": "Kho_Anh_Webp/tyc_anipet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_anipet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_anipet_fb.png",
-    "orange_pct": 7.76,
-    "thumb_kb": 72.3,
-    "full_kb": 291.5,
-    "fb_kb": 1211.6,
-    "size_mb": "2.06 MB",
-    "id": "tyc02"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_2vet",
-    "name": "Hệ Thống Bệnh Viện Thú Y 2Vet — Đa Chuyên Khoa & Trực Cấp Cứu",
-    "short_name": "Hệ Thống Thú Y 2Vet",
-    "url": "https://2vet.vn/",
-    "domain": "2vet.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "🍊 Tone Cam Nổi Bật • Chuỗi Hiện Đại • Điểm Nhấn Cam Ấm • Đa Chuyên Khoa",
-    "location": "Hà Nội & TP.HCM (VN)",
-    "desc": "Chuỗi bệnh viện thú y quy mô lớn với thiết kế sáng thoáng, kết hợp sắc cam ấm nổi bật các nút đặt lịch và hệ thống chuyên khoa khám chữa bệnh bài bản.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x8169, 838.5 KB)",
-    "image": "Anh_Chup_Website/tyc_2vet.png",
-    "thumb": "Kho_Anh_Webp/tyc_2vet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_2vet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_2vet_fb.png",
-    "orange_pct": 7.37,
-    "thumb_kb": 201.7,
-    "full_kb": 838.5,
-    "fb_kb": 965.8,
-    "size_mb": "4.49 MB",
-    "id": "tyc03"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_solpet",
-    "name": "Bệnh Viện Thú Y Solpet — Hệ Thống Đa Chuyên Khoa & Cấp Cứu 24/7",
-    "short_name": "Bệnh Viện Thú Y Solpet",
-    "url": "https://solpet.vn/",
-    "domain": "solpet.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "🍊 Tone Cam Nổi Bật • Tone Cam Vàng Năng Động • Đặt Lịch Nhanh • Chuỗi Chi Nhánh",
-    "location": "Hà Nội (VN)",
-    "desc": "Chuỗi bệnh viện thú y hiện đại tại Hà Nội nổi bật với sắc cam ấm áp, danh mục dịch vụ khám chữa bệnh - spa - khách sạn rành mạch và nút đặt lịch hẹn rõ ràng ngay đầu trang.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x6312, 580.1 KB)",
-    "image": "Anh_Chup_Website/tyc_solpet.png",
-    "thumb": "Kho_Anh_Webp/tyc_solpet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_solpet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_solpet_fb.png",
-    "orange_pct": 6.6,
-    "thumb_kb": 131.6,
-    "full_kb": 580.1,
-    "fb_kb": 1250.2,
-    "size_mb": "4.04 MB",
-    "id": "tyc04"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_thuydanang",
-    "name": "Bệnh Viện Thú Y Đà Nẵng — Khám Chữa Bệnh & Cấp Cứu Chó Mèo",
-    "short_name": "Thú Y Đà Nẵng",
-    "url": "https://thuydanang.vn/",
-    "domain": "thuydanang.vn",
-    "category": "Veterinary Clinic VN",
-    "category_vn": "Phòng Khám Thú Y — Việt Nam",
-    "tag": "vn-phong-kham-thu-y",
-    "vibe": "🍊 Tone Cam Nổi Bật • Tone Ấm Thân Thiện • Dịch Vụ Địa Phương • CTA Rõ",
-    "location": "Đà Nẵng (VN)",
-    "desc": "Website phòng khám thú y uy tín khu vực miền Trung với danh mục dịch vụ khám, tiêm phòng, phẫu thuật và chăm sóc thú cưng dễ theo dõi.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x4649, 354.6 KB)",
-    "image": "Anh_Chup_Website/tyc_thuydanang.png",
-    "thumb": "Kho_Anh_Webp/tyc_thuydanang_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_thuydanang_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_thuydanang_fb.png",
-    "orange_pct": 6.25,
-    "thumb_kb": 76.0,
-    "full_kb": 354.6,
-    "fb_kb": 1084.7,
-    "size_mb": "2.41 MB",
-    "id": "tyc05"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_tenlua",
-    "name": "Phòng Khám Thú Y Tên Lửa — Đặt Hẹn Khám & Spa Thú Cưng Bình Tân",
-    "short_name": "Phòng Khám Thú Y Tên Lửa",
-    "url": "https://phongkhamthuytenlua.vn/",
-    "domain": "phongkhamthuytenlua.vn",
-    "category": "Veterinary Clinic VN",
-    "category_vn": "Phòng Khám Thú Y — Việt Nam",
-    "tag": "vn-phong-kham-thu-y",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Thân Thiện • Đặt Hẹn Nhanh • CRO Địa Phương",
-    "location": "TP.HCM (VN)",
-    "desc": "Phòng khám thú y khu vực Bình Tân (TP.HCM) với bố cục gọn nhẹ, làm nổi bật dịch vụ khám chữa bệnh, spa thú cưng và nút gọi đặt lịch nhanh.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x7177, 636.3 KB)",
-    "image": "Anh_Chup_Website/tyc_tenlua.png",
-    "thumb": "Kho_Anh_Webp/tyc_tenlua_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_tenlua_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_tenlua_fb.png",
-    "orange_pct": 2.77,
-    "thumb_kb": 138.6,
-    "full_kb": 636.3,
-    "fb_kb": 1132.1,
-    "size_mb": "4.39 MB",
-    "id": "tyc06"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_baominhchau",
-    "name": "Bệnh Viện Thú Y Bảo Minh Châu — Trung Tâm Y Tế Thú Cưng Cần Thơ",
-    "short_name": "Thú Y Bảo Minh Châu",
-    "url": "https://baominhchau.net/",
-    "domain": "baominhchau.net",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Quy Mô Khu Vực • Trực Quan • Thông Tin Đầy Đủ",
-    "location": "Cần Thơ (VN)",
-    "desc": "Bệnh viện thú y hàng đầu khu vực miền Tây với bố cục rõ ràng, trình bày đầy đủ các hạng mục khám bệnh, xét nghiệm, tiêm phòng và chăm sóc thú cưng.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x6886, 825.9 KB)",
-    "image": "Anh_Chup_Website/tyc_baominhchau.png",
-    "thumb": "Kho_Anh_Webp/tyc_baominhchau_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_baominhchau_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_baominhchau_fb.png",
-    "orange_pct": 1.92,
-    "thumb_kb": 194.3,
-    "full_kb": 825.9,
-    "fb_kb": 1982.6,
-    "size_mb": "5.71 MB",
-    "id": "tyc07"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_petone",
-    "name": "Bệnh Viện Thú Y Pet One — Chẩn Đoán CT Scan, Nội Soi & ICU",
-    "short_name": "Bệnh Viện Thú Y Pet One",
-    "url": "https://benhvienpetone.vn/",
-    "domain": "benhvienpetone.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Bệnh Viện Kỹ Thuật Cao • Tone Ấm Nổi Bật • Chuỗi Cơ Sở",
-    "location": "Hà Nội (VN)",
-    "desc": "Hệ thống bệnh viện thú y quy mô lớn tại Hà Nội đầu tư CT Scan, siêu âm tim và phòng ICU. Giao diện trình bày rõ năng lực chuyên khoa và danh sách chi nhánh.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x9802, 922.0 KB)",
-    "image": "Anh_Chup_Website/tyc_petone.png",
-    "thumb": "Kho_Anh_Webp/tyc_petone_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_petone_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_petone_fb.png",
-    "orange_pct": 1.7,
-    "thumb_kb": 221.9,
-    "full_kb": 922.0,
-    "fb_kb": 1275.0,
-    "size_mb": "6.6 MB",
-    "id": "tyc08"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_procare",
-    "name": "Bệnh Viện Thú Y Procare — Chăm Sóc Sức Khỏe Toàn Diện Chó Mèo",
-    "short_name": "Bệnh Viện Thú Y Procare",
-    "url": "https://thuyprocare.com/",
-    "domain": "thuyprocare.com",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Tone Ấm Thân Thiện • Khối Dịch Vụ Rõ Ràng • Hotline Nổi Bật",
-    "location": "TP.HCM (VN)",
-    "desc": "Hệ thống bệnh viện thú y lâu năm tại TP.HCM với đầy đủ chuyên khoa nội, ngoại, siêu âm và xét nghiệm. Bố cục phân nhóm dịch vụ trực quan, dễ tra cứu và chuyển đổi tốt cho quảng cáo tìm kiếm.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x7694, 1189.0 KB)",
-    "image": "Anh_Chup_Website/tyc_procare.png",
-    "thumb": "Kho_Anh_Webp/tyc_procare_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_procare_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_procare_fb.png",
-    "orange_pct": 1.61,
-    "thumb_kb": 263.5,
-    "full_kb": 1189.0,
-    "fb_kb": 2354.0,
-    "size_mb": "8.59 MB",
-    "id": "tyc09"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_hungvuong",
-    "name": "Bệnh Viện Thú Y Hùng Vương — Cấp Cứu 24/24 & Chẩn Đoán Hình Ảnh",
-    "short_name": "Bệnh Viện Thú Y Hùng Vương",
-    "url": "https://bvtyhungvuong.com/",
-    "domain": "bvtyhungvuong.com",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Tone Cam Nổi Bật • Cấp Cứu 24/24 • Bố Cục Chuyển Đổi",
-    "location": "Hà Nội (VN)",
-    "desc": "Bệnh viện thú y khu vực Thanh Xuân (Hà Nội) có điểm nhấn màu cam ấm dễ nhận diện, nổi bật dịch vụ cấp cứu 24/24, siêu âm X-quang và thông tin liên hệ rõ ràng trên màn hình đầu.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x8183, 821.6 KB)",
-    "image": "Anh_Chup_Website/tyc_hungvuong.png",
-    "thumb": "Kho_Anh_Webp/tyc_hungvuong_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_hungvuong_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_hungvuong_fb.png",
-    "orange_pct": 1.52,
-    "thumb_kb": 192.8,
-    "full_kb": 821.6,
-    "fb_kb": 1441.4,
-    "size_mb": "4.51 MB",
-    "id": "tyc10"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_petvet",
-    "name": "Bệnh Viện Thú Y Pet Vet — Khám Chữa Bệnh, Phẫu Thuật & Lưu Trú",
-    "short_name": "Bệnh Viện Thú Y Pet Vet",
-    "url": "https://petvet.vn/",
-    "domain": "petvet.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "Tone Ấm Thân Thiện • Đa Chi Nhánh • Dịch Vụ Toàn Diện",
-    "location": "Vũng Tàu (VN)",
-    "desc": "Hệ thống 3 chi nhánh bệnh viện thú y tại Vũng Tàu với bố cục hiện đại, trình bày mạch lạc các gói khám tổng quát, phẫu thuật, nha khoa và spa thú cưng.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x6345, 755.3 KB)",
-    "image": "Anh_Chup_Website/tyc_petvet.png",
-    "thumb": "Kho_Anh_Webp/tyc_petvet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_petvet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_petvet_fb.png",
-    "orange_pct": 1.42,
-    "thumb_kb": 159.7,
-    "full_kb": 755.3,
-    "fb_kb": 1735.8,
-    "size_mb": "5.81 MB",
-    "id": "tyc11"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_mypetclinic",
-    "name": "My Pet Clinic Đà Nẵng — Bệnh Viện Thú Y 24h & Chẩn Đoán Chuyên Sâu",
-    "short_name": "My Pet Clinic Đà Nẵng",
-    "url": "https://mypetclinic.vn/",
-    "domain": "mypetclinic.vn",
-    "category": "Veterinary Clinic VN",
-    "category_vn": "Phòng Khám Thú Y — Việt Nam",
-    "tag": "vn-phong-kham-thu-y",
-    "vibe": "Hiện Đại • Trực Cấp Cứu 24h • Trang Thiết Bị Rõ",
-    "location": "Đà Nẵng (VN)",
-    "desc": "Bệnh viện thú y tại Đà Nẵng giới thiệu rõ hệ thống máy móc chẩn đoán, đội ngũ bác sĩ và khung giờ hỗ trợ cấp cứu thú cưng linh hoạt.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x9228, 298.5 KB)",
-    "image": "Anh_Chup_Website/tyc_mypetclinic.png",
-    "thumb": "Kho_Anh_Webp/tyc_mypetclinic_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_mypetclinic_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_mypetclinic_fb.png",
-    "orange_pct": 1.31,
-    "thumb_kb": 63.8,
-    "full_kb": 298.5,
-    "fb_kb": 522.7,
-    "size_mb": "1.73 MB",
-    "id": "tyc12"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_petcare",
-    "name": "Bệnh Viện Thú Y PetCare — Chuẩn Y Khoa Thú Y Hàng Đầu TP.HCM",
-    "short_name": "Bệnh Viện Thú Y PetCare",
-    "url": "https://petcare.vn/",
-    "domain": "petcare.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "Chuyên Nghiệp Y Khoa • Tin Cậy Cao • Đa Ngôn Ngữ",
-    "location": "TP.HCM (VN)",
-    "desc": "Thương hiệu bệnh viện thú y tiên phong tại TP.HCM với giao diện gọn gàng, truyền tải mạnh uy tín chuyên môn, quy trình khám chữa bệnh và đội ngũ bác sĩ.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5863, 491.2 KB)",
-    "image": "Anh_Chup_Website/tyc_petcare.png",
-    "thumb": "Kho_Anh_Webp/tyc_petcare_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_petcare_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_petcare_fb.png",
-    "orange_pct": 1.28,
-    "thumb_kb": 106.2,
-    "full_kb": 491.2,
-    "fb_kb": 1398.5,
-    "size_mb": "2.53 MB",
-    "id": "tyc13"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_pethealth",
-    "name": "Bệnh Viện Thú Y PetHealth — Hệ Thống Bệnh Viện Thú Y Toàn Quốc",
-    "short_name": "Bệnh Viện Thú Y PetHealth",
-    "url": "https://pethealth.vn/",
-    "domain": "pethealth.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "Chuỗi Lớn Uy Tín • Nút CTA Cam Nổi Bật • Form Đặt Hẹn Rõ",
-    "location": "Hà Nội & Toàn Quốc (VN)",
-    "desc": "Một trong những hệ thống bệnh viện thú y lớn nhất miền Bắc với 20+ năm hoạt động. Giao diện nhấn mạnh độ tin cậy y khoa, mạng lưới chi nhánh phủ rộng và điểm nhấn CTA màu cam bắt mắt.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x4457, 651.4 KB)",
-    "image": "Anh_Chup_Website/tyc_pethealth.png",
-    "thumb": "Kho_Anh_Webp/tyc_pethealth_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_pethealth_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_pethealth_fb.png",
-    "orange_pct": 0.93,
-    "thumb_kb": 145.9,
-    "full_kb": 651.4,
-    "fb_kb": 1541.1,
-    "size_mb": "4.19 MB",
-    "id": "tyc14"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_vetcenter",
-    "name": "Hệ Thống Thú Y Vetcenter — Đặt Lịch Khám & Bảng Giá Minh Bạch",
-    "short_name": "Hệ Thống Thú Y Vetcenter",
-    "url": "https://vetcenter.vn/",
-    "domain": "vetcenter.vn",
-    "category": "Veterinary Clinic VN",
-    "category_vn": "Phòng Khám Thú Y — Việt Nam",
-    "tag": "vn-phong-kham-thu-y",
-    "vibe": "Minh Bạch Dịch Vụ • Bố Cục Gọn • Dễ Đặt Lịch",
-    "location": "Hà Nội (VN)",
-    "desc": "Website phòng khám thú y thiết kế mạch lạc, hỗ trợ tra cứu dịch vụ khám chữa bệnh, tiêm phòng và đặt lịch hẹn nhanh chóng.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x7520, 715.3 KB)",
-    "image": "Anh_Chup_Website/tyc_vetcenter.png",
-    "thumb": "Kho_Anh_Webp/tyc_vetcenter_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_vetcenter_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_vetcenter_fb.png",
-    "orange_pct": 0.84,
-    "thumb_kb": 160.3,
-    "full_kb": 715.3,
-    "fb_kb": 1361.6,
-    "size_mb": "4.21 MB",
-    "id": "tyc15"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_goldpet",
-    "name": "Bệnh Viện Thú Y Gold Pet — Cấp Cứu 24/7 & Bác Sĩ Khám Tại Nhà",
-    "short_name": "Bệnh Viện Thú Y Gold Pet",
-    "url": "https://goldpet.vn/",
-    "domain": "goldpet.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "Tone Vàng Cam Ấm • Cấp Cứu 24/7 • Khám Tại Nhà",
-    "location": "Hà Nội (VN)",
-    "desc": "Bệnh viện thú y nổi bật với tone vàng cam ấm áp, nhấn mạnh dịch vụ cấp cứu 24/7 và đội ngũ bác sĩ hỗ trợ khám chữa bệnh tận nhà.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5118, 637.7 KB)",
-    "image": "Anh_Chup_Website/tyc_goldpet.png",
-    "thumb": "Kho_Anh_Webp/tyc_goldpet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_goldpet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_goldpet_fb.png",
-    "orange_pct": 0.72,
-    "thumb_kb": 138.6,
-    "full_kb": 637.7,
-    "fb_kb": 1248.8,
-    "size_mb": "3.95 MB",
-    "id": "tyc16"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_govet",
-    "name": "Phòng Khám Thú Y Govet — Cấp Cứu Thú Cưng 24/24 Gò Vấp",
-    "short_name": "Phòng Khám Thú Y Govet",
-    "url": "https://phongkhamthuygovet.com/",
-    "domain": "phongkhamthuygovet.com",
-    "category": "Veterinary Clinic VN",
-    "category_vn": "Phòng Khám Thú Y — Việt Nam",
-    "tag": "vn-phong-kham-thu-y",
-    "vibe": "Cấp Cứu 24/24 • Bố Cục Rõ Ràng • Dễ Chuyển Đổi",
-    "location": "TP.HCM (VN)",
-    "desc": "Phòng khám thú y tập trung mạnh vào dịch vụ cấp cứu 24/24, siêu âm, X-quang và phẫu thuật tại TP.HCM. Cấu trúc trang dễ quét nhanh thông tin dịch vụ và hotline.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5860, 548.8 KB)",
-    "image": "Anh_Chup_Website/tyc_govet.png",
-    "thumb": "Kho_Anh_Webp/tyc_govet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_govet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_govet_fb.png",
-    "orange_pct": 0.54,
-    "thumb_kb": 129.5,
-    "full_kb": 548.8,
-    "fb_kb": 1313.2,
-    "size_mb": "3.28 MB",
-    "id": "tyc17"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_samyang",
-    "name": "Samyang Animal Clinic — Phòng Khám Thú Y Tiêu Chuẩn Hàn Quốc",
-    "short_name": "Samyang Animal Clinic",
-    "url": "https://www.samyanganimalclinic.com.vn/",
-    "domain": "samyanganimalclinic.com.vn",
-    "category": "Veterinary Clinic VN",
-    "category_vn": "Phòng Khám Thú Y — Việt Nam",
-    "tag": "vn-phong-kham-thu-y",
-    "vibe": "Chuẩn Hàn Quốc • Giao Diện Sạch Đẹp • Hình Ảnh Chỉnh Chu",
-    "location": "Hà Nội (VN)",
-    "desc": "Phòng khám thú y tiêu chuẩn Hàn Quốc tại Hà Nội với phong cách thiết kế sạch sẽ, tinh tế, ảnh thực tế sắc nét và bố cục dễ đọc.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x15500, 980.9 KB)",
-    "image": "Anh_Chup_Website/tyc_samyang.png",
-    "thumb": "Kho_Anh_Webp/tyc_samyang_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_samyang_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_samyang_fb.png",
-    "orange_pct": 0.53,
-    "thumb_kb": 233.4,
-    "full_kb": 980.9,
-    "fb_kb": 988.6,
-    "size_mb": "6.89 MB",
-    "id": "tyc18"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_tropicpet",
-    "name": "Bệnh Viện Thú Y Tropicpet — Chăm Sóc & Cấp Cứu Thú Cưng 24/24",
-    "short_name": "Bệnh Viện Thú Y Tropicpet",
-    "url": "https://tropicpet.vn/",
-    "domain": "tropicpet.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "Hiện Đại & Thân Thiện • Ảnh Thật Sắc Nét • Bố Cục Thoáng",
-    "location": "Hà Nội (VN)",
-    "desc": "Hệ thống bệnh viện thú y có giao diện sạch đẹp, hình ảnh không gian phòng khám thực tế chỉn chu, trình bày rõ dịch vụ cấp cứu 24/24, tiêm phòng và đội ngũ bác sĩ.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5949, 714.5 KB)",
-    "image": "Anh_Chup_Website/tyc_tropicpet.png",
-    "thumb": "Kho_Anh_Webp/tyc_tropicpet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_tropicpet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_tropicpet_fb.png",
-    "orange_pct": 0.28,
-    "thumb_kb": 168.3,
-    "full_kb": 714.5,
-    "fb_kb": 1683.7,
-    "size_mb": "4.34 MB",
-    "id": "tyc19"
-  },
-  {
-    "region": "VN",
-    "slug": "tyc_npet",
-    "name": "Bệnh Viện Thú Y NPet — Khám Bệnh, Phẫu Thuật & Khách Sạn Thú Cưng",
-    "short_name": "Bệnh Viện Thú Y NPet",
-    "url": "https://npet.com.vn/",
-    "domain": "npet.com.vn",
-    "category": "Veterinary Hospital VN",
-    "category_vn": "Bệnh Viện Thú Y — Việt Nam",
-    "tag": "vn-benh-vien-thu-y",
-    "vibe": "Hiện Đại • Dịch Vụ Trọn Gói • Hình Ảnh Sạch Đẹp",
-    "location": "Hà Nội (VN)",
-    "desc": "Hệ thống bệnh viện thú y và chăm sóc thú cưng tại Hà Nội, thiết kế sáng sủa, cân bằng tốt giữa nội dung y khoa và dịch vụ spa - khách sạn thú cưng.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5194, 578.1 KB)",
-    "image": "Anh_Chup_Website/tyc_npet.png",
-    "thumb": "Kho_Anh_Webp/tyc_npet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_npet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_npet_fb.png",
-    "orange_pct": 0.24,
-    "thumb_kb": 127.1,
-    "full_kb": 578.1,
-    "fb_kb": 1269.9,
-    "size_mb": "2.25 MB",
-    "id": "tyc20"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_banfield",
-    "name": "Banfield Pet Hospital — Hệ Thống Bệnh Viện Thú Y Hàng Đầu Mỹ",
-    "short_name": "Banfield Pet Hospital",
-    "url": "https://www.banfield.com/",
-    "domain": "banfield.com",
-    "category": "Enterprise Vet Chain US",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Tone Cam Chuẩn",
-    "tag": "intl-orange-vet",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Điểm Nhấn Cam Đậm • Tìm Chi Nhánh & Đặt Lịch • Chuẩn Chuỗi Lớn",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Chuỗi hơn 1.000 bệnh viện thú y lớn nhất nước Mỹ với nhận diện màu cam năng động, thanh đặt lịch hẹn trực tuyến nổi bật và cấu trúc gói chăm sóc sức khỏe cực kỳ bài bản.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5439, 571.3 KB)",
-    "image": "Anh_Chup_Website/tyc_banfield.png",
-    "thumb": "Kho_Anh_Webp/tyc_banfield_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_banfield_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_banfield_fb.png",
-    "orange_pct": 3.71,
-    "thumb_kb": 118.5,
-    "full_kb": 571.3,
-    "fb_kb": 1363.3,
-    "size_mb": "3.19 MB",
-    "id": "tyc21"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_sploot",
-    "name": "Sploot Veterinary Care — Phòng Khám Thú Y Mở Cửa 365 Ngày",
-    "short_name": "Sploot Veterinary Care",
-    "url": "https://www.splootvets.com/",
-    "domain": "splootvets.com",
-    "category": "Modern Vet Brand US",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Chuẩn UI/UX",
-    "tag": "intl-orange-vet",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Brand Editorial • Tone Ấm & Xanh Ngọc • Rating 4.9★ Nổi Bật",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Một trong những website thú y có UI/UX đẹp nhất nước Mỹ: kết hợp tinh tế giữa sắc ấm thân thiện, ảnh bác sĩ chân thực, đánh giá khách hàng và CTA đặt lịch rõ ràng.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5912, 337.9 KB)",
-    "image": "Anh_Chup_Website/tyc_sploot.png",
-    "thumb": "Kho_Anh_Webp/tyc_sploot_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_sploot_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_sploot_fb.png",
-    "orange_pct": 3.6,
-    "thumb_kb": 78.6,
-    "full_kb": 337.9,
-    "fb_kb": 852.0,
-    "size_mb": "1.43 MB",
-    "id": "tyc22"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_junovet",
-    "name": "Juno Vet — Phòng Khám Thú Y Thành Viên Phong Cách Sang Trọng",
-    "short_name": "Juno Vet",
-    "url": "https://www.junovet.com/",
-    "domain": "junovet.com",
-    "category": "Membership Vet Clinic CA",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Cao Cấp",
-    "tag": "intl-modern-vet",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Premium Minimal • Không Gian Ấm Cúng • UI/UX Tinh Tế",
-    "location": "Canada (Quốc Tế)",
-    "desc": "Chuỗi phòng khám thú y thế hệ mới tại Canada với thẩm mỹ tinh tế, tập trung vào trải nghiệm không căng thẳng cho thú cưng và giao diện đặt lịch siêu mượt.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5165, 337.8 KB)",
-    "image": "Anh_Chup_Website/tyc_junovet.png",
-    "thumb": "Kho_Anh_Webp/tyc_junovet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_junovet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_junovet_fb.png",
-    "orange_pct": 1.76,
-    "thumb_kb": 77.7,
-    "full_kb": 337.8,
-    "fb_kb": 1117.1,
-    "size_mb": "2.49 MB",
-    "id": "tyc23"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_petfolk",
-    "name": "Petfolk — Chuỗi Phòng Khám Thú Y Hiện Đại Tone Cam Đất & Kem Ấm",
-    "short_name": "Petfolk Veterinary",
-    "url": "https://petfolk.com/",
-    "domain": "petfolk.com",
-    "category": "Modern Vet Brand US",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Tone Cam Đất",
-    "tag": "intl-orange-vet",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Tone Cam Đất & Kem Ấm • UI/UX Đẳng Cấp • Thân Thiện",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Hình mẫu chuẩn mực về thiết kế website thú y tone ấm (cam đất terracotta kết hợp nền kem đào mềm mại). Phá bỏ hoàn toàn cảm giác lạnh lẽo của bệnh viện truyền thống.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x6579, 355.3 KB)",
-    "image": "Anh_Chup_Website/tyc_petfolk.png",
-    "thumb": "Kho_Anh_Webp/tyc_petfolk_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_petfolk_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_petfolk_fb.png",
-    "orange_pct": 1.72,
-    "thumb_kb": 86.1,
-    "full_kb": 355.3,
-    "fb_kb": 714.4,
-    "size_mb": "1.98 MB",
-    "id": "tyc24"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_heartandpaw",
-    "name": "Heart + Paw — Trung Tâm Thú Y, Grooming & Chăm Sóc Toàn Diện",
-    "short_name": "Heart + Paw",
-    "url": "https://heartandpaw.com/",
-    "domain": "heartandpaw.com",
-    "category": "Modern Vet & Grooming US",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Tone Ấm Hiện Đại",
-    "tag": "intl-orange-vet",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Tone Ấm Thân Thiện • Ảnh Thật Cảm Xúc • Booking Mượt",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Chuỗi trung tâm thú y kết hợp spa - lưu trú theo phong cách hiếu khách. Sử dụng màu nhấn cam ấm, typography mềm mại và bố cục dẫn dắt khách đặt lịch cực mượt.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x8103, 567.7 KB)",
-    "image": "Anh_Chup_Website/tyc_heartandpaw.png",
-    "thumb": "Kho_Anh_Webp/tyc_heartandpaw_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_heartandpaw_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_heartandpaw_fb.png",
-    "orange_pct": 1.62,
-    "thumb_kb": 127.1,
-    "full_kb": 567.7,
-    "fb_kb": 778.0,
-    "size_mb": "2.54 MB",
-    "id": "tyc25"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_bondvet",
-    "name": "Bond Vet — Chuỗi Phòng Khám Thú Y Công Nghệ Cao & Khám Khẩn Cấp",
-    "short_name": "Bond Vet",
-    "url": "https://bondvet.com/",
-    "domain": "bondvet.com",
-    "category": "Tech-Enabled Vet US",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Chuẩn UI/UX",
-    "tag": "intl-modern-vet",
-    "vibe": "🍊 Điểm Nhấn Cam Ấm • Startup Tech Vet • Bố Cục Thoáng • CTA Đặt Lịch Trong Ngày",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Chuỗi phòng khám thú y đô thị nổi tiếng với trải nghiệm đặt lịch trong ngày mượt mà, phân tách rõ khám định kỳ và khám khẩn cấp cùng hệ thống icon minh họa hiện đại.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x8504, 529.5 KB)",
-    "image": "Anh_Chup_Website/tyc_bondvet.png",
-    "thumb": "Kho_Anh_Webp/tyc_bondvet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_bondvet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_bondvet_fb.png",
-    "orange_pct": 1.52,
-    "thumb_kb": 122.3,
-    "full_kb": 529.5,
-    "fb_kb": 601.1,
-    "size_mb": "3.6 MB",
-    "id": "tyc26"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_medvet",
-    "name": "MedVet — Hệ Thống Bệnh Viện Chuyên Khoa & Cấp Cứu Thú Y",
-    "short_name": "MedVet Hospitals",
-    "url": "https://www.medvet.com/",
-    "domain": "medvet.com",
-    "category": "Specialty & ER Vet US",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Chuyên Khoa",
-    "tag": "intl-orange-vet",
-    "vibe": "Điểm Nhấn Cam Ấm • Chuẩn Bệnh Viện Chuyên Khoa • Tìm Cơ Sở Nhanh",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Hệ thống bệnh viện thú y chuyên khoa và cấp cứu lớn tại Mỹ, kết hợp sắc cam ấm làm điểm nhấn CTA trên nền trắng sạch, rất đáng học hỏi về kiến trúc thông tin y khoa.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x4771, 337.3 KB)",
-    "image": "Anh_Chup_Website/tyc_medvet.png",
-    "thumb": "Kho_Anh_Webp/tyc_medvet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_medvet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_medvet_fb.png",
-    "orange_pct": 0.84,
-    "thumb_kb": 78.9,
-    "full_kb": 337.3,
-    "fb_kb": 1020.7,
-    "size_mb": "1.86 MB",
-    "id": "tyc27"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_dutch",
-    "name": "Dutch — Nền Tảng Bác Sĩ Thú Y Trực Tuyến & Kê Đơn Từ Xa",
-    "short_name": "Dutch Online Vet",
-    "url": "https://www.dutch.com/",
-    "domain": "dutch.com",
-    "category": "Vet Telehealth US",
-    "category_vn": "Thú Y Công Nghệ Quốc Tế",
-    "tag": "intl-modern-vet",
-    "vibe": "D2C HealthTech • CRO Cực Mạnh • Bố Cục Gói Dịch Vụ Đẹp",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Nền tảng tư vấn thú y trực tuyến thiết kế chuẩn D2C HealthTech với khối bảng giá gói thành viên, đánh giá khách hàng và luồng đăng ký tối ưu chuyển đổi cao.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x9465, 620.1 KB)",
-    "image": "Anh_Chup_Website/tyc_dutch.png",
-    "thumb": "Kho_Anh_Webp/tyc_dutch_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_dutch_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_dutch_fb.png",
-    "orange_pct": 0.77,
-    "thumb_kb": 147.5,
-    "full_kb": 620.1,
-    "fb_kb": 713.8,
-    "size_mb": "3.08 MB",
-    "id": "tyc28"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_cityvet",
-    "name": "CityVet — Hệ Thống Chăm Sóc Sức Khỏe, Tiêm Phòng & Grooming",
-    "short_name": "CityVet",
-    "url": "https://www.cityvet.com/",
-    "domain": "cityvet.com",
-    "category": "Full-Service Vet Chain US",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Chuỗi Dịch Vụ",
-    "tag": "intl-modern-vet",
-    "vibe": "Năng Động & Sạch Sẽ • Đa Dịch Vụ • Bố Cục Chuyển Đổi",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Hệ thống bệnh viện thú y đa dịch vụ tại Mỹ với giao diện tươi sáng, phân khu rõ Khám bệnh - Cấp cứu - Grooming - Lưu trú giúp khách dễ chọn dịch vụ cần tìm.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x5569, 540.6 KB)",
-    "image": "Anh_Chup_Website/tyc_cityvet.png",
-    "thumb": "Kho_Anh_Webp/tyc_cityvet_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_cityvet_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_cityvet_fb.png",
-    "orange_pct": 0.62,
-    "thumb_kb": 94.8,
-    "full_kb": 540.6,
-    "fb_kb": 1454.4,
-    "size_mb": "3.95 MB",
-    "id": "tyc29"
-  },
-  {
-    "region": "INTL",
-    "slug": "tyc_felixandfido",
-    "name": "Felix & Fido — Phòng Khám Thú Y Boutique Phong Cách Hiện Đại",
-    "short_name": "Felix & Fido Vet",
-    "url": "https://felixandfido.com/",
-    "domain": "felixandfido.com",
-    "category": "Boutique Vet Clinic US",
-    "category_vn": "Bệnh Viện Thú Y Quốc Tế — Boutique",
-    "tag": "intl-modern-vet",
-    "vibe": "Boutique Modern • Khoảng Trắng Thoáng • Cảm Xúc Gần Gũi",
-    "location": "Hoa Kỳ (Quốc Tế)",
-    "desc": "Mẫu website phòng khám thú y boutique được giới thiết kế đánh giá cao nhờ bố cục thoáng, hình ảnh thú cưng đầy cảm xúc và nút đặt lịch hẹn nổi bật.",
-    "industry": "thu-y-tone-cam",
-    "industry_name": "Website Thú Y (Tone Cam)",
-    "status": "SUCCESS",
-    "audit_msg": "Ảnh chuẩn 100% (1440x8583, 616.1 KB)",
-    "image": "Anh_Chup_Website/tyc_felixandfido.png",
-    "thumb": "Kho_Anh_Webp/tyc_felixandfido_thumb.webp",
-    "full": "Kho_Anh_Webp/tyc_felixandfido_full.webp",
-    "fb": "Kho_Anh_Webp/tyc_felixandfido_fb.png",
-    "orange_pct": 0.0,
-    "thumb_kb": 139.5,
-    "full_kb": 616.1,
-    "fb_kb": 1226.7,
-    "size_mb": "4.31 MB",
-    "id": "tyc30"
   },
   {
     "name": "Ecopark — Thành Phố Xanh & Khu Đô Thị Sinh Thái Biểu Tượng Việt Nam",
@@ -15855,13 +14715,10 @@
 
   function initTopicFromUrl() {
     const params = new URLSearchParams(window.location.search);
-    const indParam = params.get('industry') || params.get('topic') || currentTopic;
+    const indParam = params.get('industry') || params.get('topic') || 'thu-y-quoc-te';
     const validTopics = Array.from(document.querySelectorAll('.staging-tab-btn')).map(btn => btn.dataset.industry);
     if (indParam && validTopics.includes(indParam)) {
       currentTopic = indParam;
-    } else {
-      const firstIndustry = validTopics.find(t => t && t !== 'all');
-      currentTopic = firstIndustry || 'all';
     }
   }
 
@@ -15903,10 +14760,6 @@
       if (approvalMap[c.id]) totalApprovedAll++;
     });
 
-    if (currentList.length === 0) {
-      grid.innerHTML = `<div style="grid-column: 1 / -1; text-align:center; padding:48px 20px; background:var(--bg-surface); border:1px dashed var(--border); border-radius:14px; color:var(--text-muted); font-size:13.5px;">🎉 Hiện chưa còn mẫu nháp nào trong mục này. Bạn có thể chuyển sang ngành khác hoặc mở <b>Thư Viện Chính WebVault</b> để xem các mẫu đã duyệt.</div>`;
-    }
-
     currentList.forEach(item => {
       const isSelected = !!approvalMap[item.id];
       if (isSelected) approvedInTopic++;
@@ -15936,6 +14789,7 @@
           </div>
 
           <h3 class="card-title">${item.id.toUpperCase()}. ${item.short_name}</h3>
+          <p class="card-desc">${item.desc}</p>
 
           <button class="approval-toggle-btn ${isSelected ? 'btn-selected' : 'btn-unselected'}" onclick="toggleApproval('${item.id}')">
             ${isSelected 
@@ -16148,20 +15002,12 @@
   }
 
   // LIGHTBOX MODAL
-  // Thang đo zoom đồng bộ chuẩn xác: 20 - 40 - 60 - 80 - 100%
-  const ZOOM_LEVELS = [20, 40, 60, 80, 100];
   let currentLbIndex = 0;
   let currentLbMode = 'fit';
-  let currentZoomPct = 40;
   let currentCustomWidth = 1360;
   const BASE_FULL_WIDTH = 1360;
-  const DEFAULT_LIGHTBOX_ZOOM_PCT = 40;
 
-  function setLightboxZoomPercent(pct) {
-    setLightboxMode('custom', pct);
-  }
-
-  function setLightboxMode(mode, targetPct) {
+  function setLightboxMode(mode) {
     const lbBody = document.getElementById('lbBody');
     const wrapper = document.getElementById('lbImgWrapper');
     const levelText = document.getElementById('lbZoomLevel');
@@ -16173,8 +15019,6 @@
     lbBody.className = `lightbox-body mode-${mode}`;
 
     if (mode === 'fit') {
-      currentZoomPct = 100;
-      currentCustomWidth = BASE_FULL_WIDTH;
       wrapper.style.width = '';
       wrapper.style.maxWidth = '';
       if (levelText) levelText.textContent = 'Fit 100%';
@@ -16183,7 +15027,6 @@
       lbBody.scrollTop = 0;
       lbBody.scrollLeft = 0;
     } else if (mode === 'full') {
-      currentZoomPct = 100;
       currentCustomWidth = BASE_FULL_WIDTH;
       wrapper.style.width = '100%';
       wrapper.style.maxWidth = '1360px';
@@ -16191,18 +15034,12 @@
       if (fitBtn) fitBtn.classList.remove('active');
       if (fullBtn) fullBtn.classList.add('active');
     } else if (mode === 'custom') {
-      if (targetPct !== undefined) {
-        currentZoomPct = targetPct;
-      }
-      currentCustomWidth = Math.round((BASE_FULL_WIDTH * currentZoomPct) / 100);
       wrapper.style.maxWidth = 'none';
       wrapper.style.width = `${currentCustomWidth}px`;
-      if (levelText) levelText.textContent = `${currentZoomPct}%`;
+      const pct = Math.round((currentCustomWidth / BASE_FULL_WIDTH) * 100);
+      if (levelText) levelText.textContent = `${pct}%`;
       if (fitBtn) fitBtn.classList.remove('active');
-      if (fullBtn) {
-        if (currentZoomPct === 100) fullBtn.classList.add('active');
-        else fullBtn.classList.remove('active');
-      }
+      if (fullBtn) fullBtn.classList.remove('active');
     }
   }
 
@@ -16218,45 +15055,18 @@
   }
 
   function zoomStep(delta) {
-    let currentIndex;
     if (currentLbMode === 'fit') {
-      if (delta < 0) {
-        setLightboxMode('custom', 80);
-        return;
-      } else {
-        setLightboxMode('full');
-        return;
-      }
-    } else if (currentLbMode === 'full') {
-      currentIndex = ZOOM_LEVELS.indexOf(100);
-    } else {
-      currentIndex = ZOOM_LEVELS.indexOf(currentZoomPct);
-      if (currentIndex === -1) {
-        if (delta > 0) {
-          currentIndex = ZOOM_LEVELS.findIndex(lvl => lvl > currentZoomPct);
-          if (currentIndex === -1) currentIndex = ZOOM_LEVELS.length - 1;
-        } else {
-          for (let i = ZOOM_LEVELS.length - 1; i >= 0; i--) {
-            if (ZOOM_LEVELS[i] < currentZoomPct) {
-              currentIndex = i;
-              break;
-            }
-          }
-          if (currentIndex === -1) currentIndex = 0;
-        }
-      }
+      currentCustomWidth = BASE_FULL_WIDTH;
     }
-
-    let newIndex = currentIndex + delta;
-    if (newIndex < 0) {
-      newIndex = 0;
-    }
-    if (newIndex >= ZOOM_LEVELS.length - 1) {
-      setLightboxMode('full');
+    const step = 200;
+    let newWidth = currentCustomWidth + (delta * step);
+    if (newWidth < 450) {
+      setLightboxMode('fit');
       return;
     }
-
-    setLightboxMode('custom', ZOOM_LEVELS[newIndex]);
+    if (newWidth > 3600) newWidth = 3600;
+    currentCustomWidth = newWidth;
+    setLightboxMode('custom');
   }
 
   function openLightbox(id) {
@@ -16269,7 +15079,7 @@
     const modal = document.getElementById('lightboxModal');
     modal.classList.add('active');
     document.body.style.overflow = 'hidden';
-    setLightboxZoomPercent(DEFAULT_LIGHTBOX_ZOOM_PCT);
+    setLightboxMode('fit');
   }
 
   function updateLightboxContent() {
@@ -16419,6 +15229,7 @@
       currentLbIndex = 0;
     }
     updateLightboxContent();
+    setLightboxMode('fit');
   }
 
   function prevLightbox() {
@@ -16429,6 +15240,7 @@
       currentLbIndex = currentList.length - 1;
     }
     updateLightboxContent();
+    setLightboxMode('fit');
   }
 
   function closeLightbox() {
@@ -16573,303 +15385,6 @@
     _origRenderStaging();
     updateSidebarApprovedChips();
   };
-
-  // ==========================================================
-  // ĐỒNG BỘ QUA GITHUB ACTIONS (CÁCH 1 — ONLINE 100% TRÊN GITHUB PAGES)
-  // ==========================================================
-  const GH_OWNER = 'havanvandn-prog';
-  const GH_REPO = 'webvault-gallery';
-  const GH_WORKFLOW = 'sync-staging-to-vault.yml';
-  const GH_BRANCH = 'main';
-  const GH_TOKEN_STORAGE_KEY = 'webvault_github_pat';
-  let syncPollTimer = null;
-
-  function getSavedGhToken() {
-    try {
-      return (localStorage.getItem(GH_TOKEN_STORAGE_KEY) || '').trim();
-    } catch (e) {
-      return '';
-    }
-  }
-
-  function saveGhToken(token) {
-    try {
-      localStorage.setItem(GH_TOKEN_STORAGE_KEY, token.trim());
-    } catch (e) {}
-  }
-
-  function clearSavedToken() {
-    try {
-      localStorage.removeItem(GH_TOKEN_STORAGE_KEY);
-    } catch (e) {}
-    const input = document.getElementById('syncTokenInput');
-    if (input) input.value = '';
-    renderTokenBoxState();
-    showToast('Đã xóa GitHub Token khỏi trình duyệt.');
-  }
-
-  function toggleTokenEditor(show) {
-    const savedRow = document.getElementById('syncTokenSavedRow');
-    const editor = document.getElementById('syncTokenEditor');
-    if (!savedRow || !editor) return;
-    if (show) {
-      savedRow.style.display = 'none';
-      editor.style.display = 'flex';
-      const input = document.getElementById('syncTokenInput');
-      if (input) input.focus();
-    } else {
-      renderTokenBoxState();
-    }
-  }
-
-  function renderTokenBoxState() {
-    const savedRow = document.getElementById('syncTokenSavedRow');
-    const editor = document.getElementById('syncTokenEditor');
-    if (!savedRow || !editor) return;
-    const hasToken = !!getSavedGhToken();
-    savedRow.style.display = hasToken ? 'flex' : 'none';
-    editor.style.display = hasToken ? 'none' : 'flex';
-  }
-
-  function openSyncModal() {
-    const modal = document.getElementById('syncVaultModal');
-    if (!modal) return;
-    if (syncPollTimer) {
-      clearInterval(syncPollTimer);
-      syncPollTimer = null;
-    }
-
-    const statusBox = document.getElementById('syncStatusBox');
-    if (statusBox) {
-      statusBox.className = 'sync-status-box';
-      statusBox.innerHTML = '';
-    }
-    const zeroCheck = document.getElementById('syncConfirmZeroKeep');
-    if (zeroCheck) zeroCheck.checked = false;
-
-    const btnConfirm = document.getElementById('btnConfirmSync');
-    if (btnConfirm) {
-      btnConfirm.disabled = false;
-      btnConfirm.textContent = 'Xác Nhận Đồng Bộ';
-    }
-
-    renderTokenBoxState();
-    updateSyncPreview();
-    modal.classList.add('active');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeSyncModal() {
-    const modal = document.getElementById('syncVaultModal');
-    if (modal) modal.classList.remove('active');
-    document.body.style.overflow = '';
-    if (syncPollTimer) {
-      clearInterval(syncPollTimer);
-      syncPollTimer = null;
-    }
-  }
-
-  function updateSyncPreview() {
-    const topicList = currentTopic === 'all' ? [] : CANDIDATES.filter(c => c.industry === currentTopic);
-    const topicKeep = topicList.filter(c => !!approvalMap[c.id]).length;
-    const topicDrop = topicList.length - topicKeep;
-
-    const topicBtn = document.querySelector(`.staging-tab-btn[data-industry="${currentTopic}"] .tab-label-text`);
-    const topicLabel = topicBtn ? topicBtn.textContent.trim() : currentTopic;
-
-    const badgeEl = document.getElementById('syncScopeTopicBadge');
-    const descEl = document.getElementById('syncScopeTopicDesc');
-    const optCurrent = document.getElementById('optCardCurrentTopic');
-    const zeroBox = document.getElementById('syncZeroWarnBox');
-    const zeroCheck = document.getElementById('syncConfirmZeroKeep');
-
-    if (currentTopic === 'all') {
-      if (badgeEl) badgeEl.textContent = 'Chưa chọn ngành cụ thể';
-      if (descEl) descEl.innerHTML = 'Vui lòng chọn <b>1 ngành cụ thể</b> ở danh sách bên trái để đồng bộ theo ngành.';
-      if (optCurrent) optCurrent.classList.add('is-disabled');
-      if (zeroBox) zeroBox.classList.remove('active');
-    } else {
-      if (badgeEl) badgeEl.textContent = topicLabel;
-      if (descEl) descEl.innerHTML = `Đẩy <b id="syncTopicKeepCount">${topicKeep}</b> mẫu, xóa <b id="syncTopicDropCount">${topicDrop}</b> mẫu của ngành này (các ngành khác giữ nguyên).`;
-      if (optCurrent) optCurrent.classList.remove('is-disabled');
-      document.getElementById('syncZeroDropCount').textContent = topicDrop;
-      if (topicKeep === 0) {
-        zeroBox.classList.add('active');
-      } else {
-        zeroBox.classList.remove('active');
-        if (zeroCheck) zeroCheck.checked = false;
-      }
-    }
-    updateSyncConfirmButton();
-  }
-
-  function updateSyncConfirmButton() {
-    const btnConfirm = document.getElementById('btnConfirmSync');
-    if (!btnConfirm) return;
-    if (currentTopic === 'all') {
-      btnConfirm.disabled = true;
-      return;
-    }
-    const list = CANDIDATES.filter(c => c.industry === currentTopic);
-    const keepCount = list.filter(c => !!approvalMap[c.id]).length;
-    const zeroConfirmed = !!document.getElementById('syncConfirmZeroKeep')?.checked;
-    btnConfirm.disabled = (list.length === 0) || (keepCount === 0 && !zeroConfirmed);
-  }
-
-  function setSyncStatus(type, htmlMsg) {
-    const box = document.getElementById('syncStatusBox');
-    if (!box) return;
-    box.className = 'sync-status-box active' + (type ? ` is-${type}` : '');
-    box.innerHTML = htmlMsg;
-  }
-
-  async function executeVaultSync() {
-    if (currentTopic === 'all') {
-      setSyncStatus('error', '⚠️ Vui lòng chọn 1 ngành cụ thể ở danh sách bên trái trước khi đồng bộ.');
-      return;
-    }
-    const btnConfirm = document.getElementById('btnConfirmSync');
-    const inputEl = document.getElementById('syncTokenInput');
-    let token = getSavedGhToken();
-    const typedToken = inputEl ? inputEl.value.trim() : '';
-    if (typedToken) {
-      token = typedToken;
-    }
-    if (!token) {
-      setSyncStatus('error', '⚠️ Vui lòng dán <b>Mã khóa GitHub (Token)</b> trước khi đồng bộ.');
-      toggleTokenEditor(true);
-      return;
-    }
-
-    const scope = 'current_topic';
-    const targetIndustry = currentTopic;
-    const scopeCandidates = CANDIDATES.filter(c => c.industry === targetIndustry);
-    const approvedIds = scopeCandidates.filter(c => !!approvalMap[c.id]).map(c => c.id);
-    const deleteUnused = !!document.getElementById('syncDeleteUnusedImages')?.checked;
-
-    if (btnConfirm) {
-      btnConfirm.disabled = true;
-      btnConfirm.textContent = 'Đang gửi lệnh...';
-    }
-    setSyncStatus('', '⏳ Đang kết nối GitHub Actions để xử lý đồng bộ...');
-
-    const dispatchTimeMs = Date.now() - 15000;
-    const apiBase = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}`;
-    const headers = {
-      'Accept': 'application/vnd.github+json',
-      'Authorization': `Bearer ${token}`,
-      'X-GitHub-Api-Version': '2022-11-28',
-      'Content-Type': 'application/json'
-    };
-
-    try {
-      const resp = await fetch(`${apiBase}/dispatches`, {
-        method: 'POST',
-        headers,
-        body: JSON.stringify({
-          ref: GH_BRANCH,
-          inputs: {
-            approved_ids: approvedIds.join(','),
-            scope: scope,
-            industry: targetIndustry,
-            delete_unused_images: deleteUnused ? 'true' : 'false'
-          }
-        })
-      });
-
-      if (!resp.ok) {
-        let detail = '';
-        try {
-          const errJson = await resp.json();
-          detail = errJson.message || '';
-        } catch (e) {}
-        if (resp.status === 401 || resp.status === 403) {
-          throw new Error(`Token không hợp lệ hoặc thiếu quyền <b>workflow / repo</b> (HTTP ${resp.status}${detail ? ': ' + detail : ''}).`);
-        }
-        if (resp.status === 404) {
-          throw new Error(`Không tìm thấy workflow trên GitHub (HTTP 404). Hãy đảm bảo đã push file <code>.github/workflows/${GH_WORKFLOW}</code> lên nhánh <code>${GH_BRANCH}</code>.`);
-        }
-        throw new Error(`Lỗi GitHub API (HTTP ${resp.status}${detail ? ': ' + detail : ''}).`);
-      }
-
-      saveGhToken(token);
-      renderTokenBoxState();
-
-      // Dọn trạng thái tick chọn của các mẫu đã xử lý khỏi localStorage
-      scopeCandidates.forEach(c => { delete approvalMap[c.id]; });
-      try {
-        localStorage.setItem('webvault_staging_approval_v2', JSON.stringify(approvalMap));
-      } catch (e) {}
-      renderStaging();
-
-      const actionsUrl = `https://github.com/${GH_OWNER}/${GH_REPO}/actions`;
-      setSyncStatus('', `🚀 <b>Đã gửi lệnh đồng bộ thành công!</b><br>GitHub Actions đang chuyển <b>${approvedIds.length}</b> mẫu sang Thư viện chính và dọn dữ liệu thừa...<br><a href="${actionsUrl}" target="_blank" rel="noopener noreferrer" style="color:#93c5fd;">Theo dõi tiến trình trên GitHub ↗</a>`);
-
-      if (btnConfirm) btnConfirm.textContent = 'Đang chạy trên GitHub...';
-      pollSyncRunStatus(apiBase, headers, dispatchTimeMs, actionsUrl);
-    } catch (err) {
-      setSyncStatus('error', `❌ ${err.message || 'Không thể gửi lệnh đồng bộ.'}`);
-      if (btnConfirm) {
-        btnConfirm.disabled = false;
-        btnConfirm.textContent = 'Thử Lại Đồng Bộ';
-      }
-    }
-  }
-
-  function pollSyncRunStatus(apiBase, headers, dispatchTimeMs, actionsUrl) {
-    let attempts = 0;
-    const maxAttempts = 40; // ~160 giây
-    if (syncPollTimer) clearInterval(syncPollTimer);
-
-    syncPollTimer = setInterval(async () => {
-      attempts++;
-      try {
-        const res = await fetch(`${apiBase}/runs?per_page=5`, {
-          headers,
-          cache: 'no-store'
-        });
-        if (!res.ok) return;
-        const data = await res.json();
-        const runs = Array.isArray(data.workflow_runs) ? data.workflow_runs : [];
-        const matched = runs.find(r => new Date(r.created_at).getTime() >= dispatchTimeMs);
-
-        if (matched) {
-          const runLink = matched.html_url || actionsUrl;
-          if (matched.status === 'completed') {
-            clearInterval(syncPollTimer);
-            syncPollTimer = null;
-            const btnConfirm = document.getElementById('btnConfirmSync');
-            if (btnConfirm) {
-              btnConfirm.disabled = false;
-              btnConfirm.textContent = 'Xác Nhận Đồng Bộ';
-            }
-            if (matched.conclusion === 'success') {
-              setSyncStatus('success', `✅ <b>Đồng bộ hoàn tất!</b> Kho dữ liệu trên GitHub đã được cập nhật.<br>GitHub Pages cần thêm khoảng <b>15–30 giây</b> để xuất bản lại.<br><div style="display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;"><button type="button" class="btn btn-sync-hub" onclick="window.location.reload()" style="padding:6px 12px; font-size:12px;">🔄 Tải lại Trạm Kiểm Duyệt</button><a href="index.html" class="btn btn-view-hub" style="padding:6px 12px; font-size:12px;">Mở Thư Viện Chính ↗</a><a href="${runLink}" target="_blank" rel="noopener noreferrer" class="btn btn-view-hub" style="padding:6px 12px; font-size:12px;">Xem Log ↗</a></div>`);
-            } else {
-              setSyncStatus('error', `❌ Lệnh chạy trên GitHub kết thúc với trạng thái: <b>${matched.conclusion || 'failed'}</b>. <a href="${runLink}" target="_blank" rel="noopener noreferrer" style="color:#fecaca;">Xem chi tiết lỗi ↗</a>`);
-            }
-          } else {
-            setSyncStatus('', `⚙️ GitHub Actions đang chạy (trạng thái: <b>${matched.status}</b>)...<br><a href="${runLink}" target="_blank" rel="noopener noreferrer" style="color:#93c5fd;">Xem tiến trình trực tiếp ↗</a>`);
-          }
-        }
-      } catch (e) {}
-
-      if (attempts >= maxAttempts && syncPollTimer) {
-        clearInterval(syncPollTimer);
-        syncPollTimer = null;
-        setSyncStatus('', `⏳ Tác vụ vẫn đang xử lý trên GitHub. Bạn có thể kiểm tra kết quả tại <a href="${actionsUrl}" target="_blank" rel="noopener noreferrer" style="color:#93c5fd;">GitHub Actions ↗</a> rồi tải lại trang.`);
-      }
-    }, 4000);
-  }
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      const syncModal = document.getElementById('syncVaultModal');
-      if (syncModal && syncModal.classList.contains('active')) {
-        closeSyncModal();
-      }
-    }
-  });
 
   document.addEventListener('DOMContentLoaded', () => {
     initTopicFromUrl();

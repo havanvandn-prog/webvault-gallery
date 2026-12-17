@@ -1,0 +1,254 @@
+{
+  "pf_added": 0,
+  "pf_skipped": 15,
+  "pf_failed": [
+    [
+      "lac-hong-vien",
+      "https://landing.havanvan.id.vn/lac-hong-vien",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "ilive-vtvcab",
+      "https://Ilive.vtvcab.online",
+      "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://ilive.vtvcab.online/\", waiting until \"networkidle\"\n"
+    ],
+    [
+      "carefreego-jp",
+      "https://www.carefreegojp.com/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "livestream-happyglobal",
+      "https://livestream.happyglobal.click/",
+      "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://livestream.happyglobal.click/\", waiting until \"networkidle\"\n"
+    ],
+    [
+      "niko-garden",
+      "https://www.nikogarden.vn/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "niko-tower",
+      "https://www.nikotower.vn/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "palm-xay-nha-da-nang",
+      "https://landing.havanvan.id.vn/palm",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "amor-spa-da-nang",
+      "https://amorspadanang.com/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "sale-master-pfn",
+      "https://salemaster.pfn.vn/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "3m-pro-shop",
+      "https://3mproshops.vn/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "global-gate-demo",
+      "https://landing.havanvan.id.vn/globalgatedemo",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "x2-doanh-so-nha-thuoc",
+      "https://khoahoc.dotphadoanhsonhathuoc.com/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "ghe-tua-oto-bkt",
+      "https://landing.havanvan.id.vn/ghe-tua-oto-2",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "vinhomes-ha-long-info",
+      "https://www.vinhomeshalong.info/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "blanca-city-vung-tau",
+      "https://landing.havanvan.id.vn/cloneclanca",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "vinhomes-pearl-bay",
+      "https://landing.havanvan.id.vn/democlone",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "ipos-quan-ly-fnb",
+      "https://landing.havanvan.id.vn/van-ipos-2",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "happy-global-tiktok-ads",
+      "https://landing.havanvan.id.vn/happy-global",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "ha-long-xanh-quang-ninh",
+      "https://halongxanh.quangninh.vn",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "greatest-fitness",
+      "https://www.wearegreatest.com/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "ego-pure-thai-doc",
+      "https://landing.havanvan.id.vn/ege-pure",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "poppers-tay-ninh",
+      "https://www.poppertayninh.vn/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "dreamlands-bds",
+      "https://dreamlands.com.vn",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "personal-content-ai",
+      "https://landing.havanvan.id.vn/personal-ver2",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "mt-eastmark-city-1",
+      "https://landing.havanvan.id.vn/mt1",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "mt-eastmark-city-2",
+      "https://landing.havanvan.id.vn/mt2",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "nuoc-hoa-yzs",
+      "https://landing.havanvan.id.vn/nuoc-hoa-yzs",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "mt-eastmark-ver2",
+      "https://landing.havanvan.id.vn/mteastmark-ver2",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "nang-luong-so-gia-trang",
+      "https://landing.havanvan.id.vn/nang-luong-so-2",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "tra-co-may-thao-duoc",
+      "https://landing.havanvan.id.vn/demo-tra-thao-duoc",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "sun-feliza-suites",
+      "https://landing.havanvan.id.vn/sunfeliza",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "the-fullton-ocean-park-3",
+      "https://landing.havanvan.id.vn/the-fullton",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "kjmaloe-canxi-huu-co",
+      "https://landing.havanvan.id.vn/kjmaloe",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "hafood-trung-thu-2025",
+      "https://landing.havanvan.id.vn/haduy-trung-thu-2025",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "viet-minh-global",
+      "https://landing.havanvan.id.vn/viet-minh-global",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "lumiere-prime-hills",
+      "https://landing.havanvan.id.vn/demo-lumiere-prime-hills",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "gia-trang-gatsign",
+      "https://landing.havanvan.id.vn/gia-trang-gatsign",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "camera-vpack",
+      "https://landing.havanvan.id.vn/vpack",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "kieu-by-kita",
+      "https://landing.havanvan.id.vn/ki-ta",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "byealco-giai-bia-ruou",
+      "https://landing.havanvan.id.vn/giai-bia-ruou-demo-final",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "quan-au-manlead",
+      "https://landing.havanvan.id.vn/quan-ao-nam-cao-cap-2",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "nam-ninh-vansuthong",
+      "https://namninh.vansuthongtravel.vn/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "bo-dao-dyna-nhat",
+      "https://www.bodaonhapkhau.com/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "vannie-hair-toc-gia",
+      "https://landing.havanvan.id.vn/toc-gia",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "sach-ghi-nho-smer",
+      "https://landing.havanvan.id.vn/demo-sach-ghi-nho",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "coach-tiktok-ads",
+      "https://www.tiktokagency.vn/coach-tiktok-ads",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "mermar-course",
+      "https://www.mermarcourse.com/",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "ecomobi-idollive",
+      "https://vn.passio.eco/idollive",
+      "Missing end marker for #landing-cards-grid"
+    ],
+    [
+      "new-gate-dental",
+      "https://newgatedental.com",
+      "Missing end marker for #landing-cards-grid"
+    ]
+  ],
+  "wv_added": 64,
+  "wv_skipped": 0,
+  "wv_failed": []
+}

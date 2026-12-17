@@ -80,17 +80,34 @@ def capture_one(context, item, region):
             page.set_default_timeout(35000)
             wait_until = "domcontentloaded" if attempt == 1 else "load"
             page.goto(url, wait_until=wait_until, timeout=35000)
-            page.wait_for_timeout(2500 if attempt == 1 else 4000)
-            super_hydrate(page)
-            ensure_hero_visual(page)
-            page.wait_for_timeout(1200 if attempt == 1 else 2500)
-            capture_smart_clean(page, png_path, viewport_height=900, scroll_delay=350 if attempt == 1 else 550)
-            tri = compress_tri_layer(png_path, slug, WEBP_DIR)
+            time.sleep(3.0 if attempt == 1 else 4.0)
+            page.evaluate("""() => {
+                const selectors = [
+                    'button[aria-label*="Close" i]', 'button[aria-label*="accept" i]',
+                    '.onetrust-close-btn-handler', '#onetrust-accept-btn-handler',
+                    '#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll',
+                    '.cky-btn-accept', '.cookie-accept', '.btn-close-popup',
+                    '.popup-close', '.close-modal', '.mfp-close', '.fancybox-close-small',
+                    '.elementor-popup-modal .dialog-close-button'
+                ];
+                selectors.forEach(sel => {
+                    try { document.querySelectorAll(sel).forEach(btn => { try { btn.click(); } catch(e) {} }); } catch(e) {}
+                });
+                document.querySelectorAll('button, a').forEach(el => {
+                    const txt = (el.innerText || '').trim().toLowerCase();
+                    if (['accept all', 'accept all cookies', 'accept cookies', 'agree', 'got it', 'chấp nhận', 'chấp nhận tất cả', 'đồng ý', 'đóng', 'bỏ qua'].includes(txt)) {
+                        try { el.click(); } catch(e) {}
+                    }
+                });
+            }""")
+            time.sleep(1.0)
+            capture_smart_clean(page, png_path, viewport_height=900, scroll_delay=0.35 if attempt == 1 else 0.55)
+            compress_tri_layer(png_path, slug, WEBP_DIR)
             full_webp = os.path.join(WEBP_DIR, f"{slug}_full.webp")
             v_ok, v_msg = verify_captured_image(full_webp)
             page.close()
             if v_ok:
-                print(f"  [OK  ] {slug:20s} | attempt={attempt} | {v_msg}")
+                print(f"  [OK  ] {slug:20s} | attempt={attempt} | {v_msg}", flush=True)
                 return {
                     "status": "SUCCESS",
                     "region": region,
@@ -111,13 +128,18 @@ def capture_one(context, item, region):
                     "verify_msg": v_msg,
                 }
             else:
-                print(f"  [WARN] {slug:20s} | attempt={attempt} | QA FAIL: {v_msg}")
+                print(f"  [WARN] {slug:20s} | attempt={attempt} | QA FAIL: {v_msg}", flush=True)
         except Exception as e:
-            print(f"  [ERR ] {slug:20s} | attempt={attempt} | {str(e)[:120]}")
+            print(f"  [ERR ] {slug:20s} | attempt={attempt} | {str(e)[:120]}", flush=True)
             try:
                 page.close()
             except Exception:
                 pass
+    # Cleanup failed files
+    for fp in [png_path, os.path.join(WEBP_DIR, f"{slug}_full.webp"), os.path.join(WEBP_DIR, f"{slug}_thumb.webp"), os.path.join(WEBP_DIR, f"{slug}_fb.png")]:
+        if os.path.exists(fp):
+            try: os.remove(fp)
+            except: pass
     return {"status": "FAILED", "region": region, "slug": slug, "url": url}
 
 def main():

@@ -1134,10 +1134,13 @@
 
       <div class="lightbox-zoom-bar" onclick="event.stopPropagation()">
         <button class="zoom-btn" onclick="zoomStep(-1)">−</button>
-        <span class="zoom-level-text" id="lbZoomLevel">Fit 100%</span>
+        <span class="zoom-level-text" id="lbZoomLevel">30%</span>
         <button class="zoom-btn" onclick="zoomStep(1)">+</button>
         <div style="width: 1px; height: 16px; background: rgba(255,255,255,0.15); margin: 0 2px;"></div>
-        <button class="zoom-pill-mode-btn active" id="btnModeFit" onclick="setLightboxMode('fit')">
+        <button class="zoom-pill-mode-btn active" id="btnMode30" onclick="setLightboxMode('custom', 30)">
+          30%
+        </button>
+        <button class="zoom-pill-mode-btn" id="btnModeFit" onclick="setLightboxMode('fit')">
           ⛶ Vừa màn hình
         </button>
         <button class="zoom-pill-mode-btn" id="btnModeFull" onclick="setLightboxMode('full')">
@@ -16322,15 +16325,21 @@
   }
 
   // LIGHTBOX MODAL
-  let currentLbIndex = 0;
-  let currentLbMode = 'fit';
-  let currentCustomWidth = 1360;
   const BASE_FULL_WIDTH = 1360;
+  const DEFAULT_ZOOM_PCT = 30;
+  const ZOOM_MIN_PCT = 15;
+  const ZOOM_MAX_PCT = 250;
+  const ZOOM_STEP_PCT = 10;
+  let currentLbIndex = 0;
+  let currentLbMode = 'custom';
+  let currentZoomPct = DEFAULT_ZOOM_PCT;
+  let currentCustomWidth = Math.round(BASE_FULL_WIDTH * (DEFAULT_ZOOM_PCT / 100));
 
-  function setLightboxMode(mode) {
+  function setLightboxMode(mode, targetPct) {
     const lbBody = document.getElementById('lbBody');
     const wrapper = document.getElementById('lbImgWrapper');
     const levelText = document.getElementById('lbZoomLevel');
+    const btn30 = document.getElementById('btnMode30');
     const fitBtn = document.getElementById('btnModeFit');
     const fullBtn = document.getElementById('btnModeFull');
     if (!lbBody || !wrapper) return;
@@ -16342,51 +16351,51 @@
       wrapper.style.width = '';
       wrapper.style.maxWidth = '';
       if (levelText) levelText.textContent = 'Fit 100%';
+      if (btn30) btn30.classList.remove('active');
       if (fitBtn) fitBtn.classList.add('active');
       if (fullBtn) fullBtn.classList.remove('active');
       lbBody.scrollTop = 0;
       lbBody.scrollLeft = 0;
     } else if (mode === 'full') {
+      currentZoomPct = 100;
       currentCustomWidth = BASE_FULL_WIDTH;
       wrapper.style.width = '100%';
       wrapper.style.maxWidth = '1360px';
       if (levelText) levelText.textContent = '100%';
+      if (btn30) btn30.classList.remove('active');
       if (fitBtn) fitBtn.classList.remove('active');
       if (fullBtn) fullBtn.classList.add('active');
     } else if (mode === 'custom') {
+      if (targetPct !== undefined && !isNaN(targetPct)) {
+        currentZoomPct = Math.min(ZOOM_MAX_PCT, Math.max(ZOOM_MIN_PCT, Math.round(targetPct)));
+      }
+      currentCustomWidth = Math.round(BASE_FULL_WIDTH * (currentZoomPct / 100));
       wrapper.style.maxWidth = 'none';
       wrapper.style.width = `${currentCustomWidth}px`;
-      const pct = Math.round((currentCustomWidth / BASE_FULL_WIDTH) * 100);
-      if (levelText) levelText.textContent = `${pct}%`;
+      if (levelText) levelText.textContent = `${currentZoomPct}%`;
+      if (btn30) btn30.classList.toggle('active', currentZoomPct === 30);
       if (fitBtn) fitBtn.classList.remove('active');
-      if (fullBtn) fullBtn.classList.remove('active');
+      if (fullBtn) fullBtn.classList.toggle('active', currentZoomPct === 100);
     }
   }
 
   function handleImageClick(e) {
     e.stopPropagation();
-    if (currentLbMode === 'fit') {
+    if (currentLbMode === 'full' || (currentLbMode === 'custom' && currentZoomPct >= 100)) {
+      setLightboxMode('custom', DEFAULT_ZOOM_PCT);
+      showToast(`⛶ Đã thu về tỷ lệ ${DEFAULT_ZOOM_PCT}%`);
+    } else {
       setLightboxMode('full');
       showToast('🔍 Đã mở Full Size (100%)');
-    } else {
-      setLightboxMode('fit');
-      showToast('⛶ Đã thu về Vừa Khung Hình');
     }
   }
 
   function zoomStep(delta) {
-    if (currentLbMode === 'fit') {
-      currentCustomWidth = BASE_FULL_WIDTH;
-    }
-    const step = 200;
-    let newWidth = currentCustomWidth + (delta * step);
-    if (newWidth < 450) {
-      setLightboxMode('fit');
-      return;
-    }
-    if (newWidth > 3600) newWidth = 3600;
-    currentCustomWidth = newWidth;
-    setLightboxMode('custom');
+    const basePct = currentLbMode === 'fit'
+      ? DEFAULT_ZOOM_PCT
+      : (currentLbMode === 'full' ? 100 : currentZoomPct);
+    const nextPct = Math.min(ZOOM_MAX_PCT, Math.max(ZOOM_MIN_PCT, basePct + delta * ZOOM_STEP_PCT));
+    setLightboxMode('custom', nextPct);
   }
 
   function openLightbox(id) {
@@ -16399,7 +16408,7 @@
     const modal = document.getElementById('lightboxModal');
     modal.classList.add('active');
     document.body.style.overflow = 'hidden';
-    setLightboxMode('fit');
+    setLightboxMode(currentLbMode, currentZoomPct);
   }
 
   function updateLightboxContent() {
@@ -16549,7 +16558,7 @@
       currentLbIndex = 0;
     }
     updateLightboxContent();
-    setLightboxMode('fit');
+    setLightboxMode(currentLbMode, currentZoomPct);
   }
 
   function prevLightbox() {
@@ -16560,7 +16569,7 @@
       currentLbIndex = currentList.length - 1;
     }
     updateLightboxContent();
-    setLightboxMode('fit');
+    setLightboxMode(currentLbMode, currentZoomPct);
   }
 
   function closeLightbox() {
@@ -16595,6 +16604,8 @@
       zoomStep(1);
     } else if (e.key === '-' || e.key === '_') {
       zoomStep(-1);
+    } else if (e.key === '3') {
+      setLightboxMode('custom', 30);
     } else if (e.key === '0') {
       setLightboxMode('fit');
     } else if (e.key === '1') {

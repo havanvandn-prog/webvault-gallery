@@ -711,14 +711,26 @@
       border: 1px solid transparent;
     }
     .lightbox-toggle-btn.is-approved {
-      background: rgba(1, 169, 21, 0.2);
-      border-color: rgba(1, 169, 21, 0.4);
-      color: #4ade80;
+      background: linear-gradient(135deg, #16a34a, #15803d);
+      border-color: rgba(74, 222, 128, 0.65);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(22, 163, 74, 0.35);
+    }
+    .lightbox-toggle-btn.is-approved:hover {
+      background: rgba(239, 68, 68, 0.24);
+      border-color: rgba(248, 113, 113, 0.6);
+      color: #fca5a5;
     }
     .lightbox-toggle-btn.is-unselected {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.15);
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      border-color: rgba(251, 146, 60, 0.75);
       color: #fff;
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.38);
+    }
+    .lightbox-toggle-btn.is-unselected:hover {
+      background: linear-gradient(135deg, #fb923c, #f97316);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(249, 115, 22, 0.52);
     }
 
     .lightbox-body {
